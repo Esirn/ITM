@@ -6,7 +6,7 @@
 
 - **主稿：**[ITM_导师汇报_20261010.pptx](ITM_导师汇报_20261010.pptx)，25 页，其中 01–22 为主稿、23–25 为附录。文字、表格、框图可编辑，逐页讲稿也已写入备注。14、15 页嵌入完整动作 MP4。
 - **静态备份：**[PDF](ITM_导师汇报_20261010.pdf)，同布局预览，视频显示为固定中点封面。
-- **备讲：**[汇报逐页讲稿](汇报逐页讲稿.md)、[讨论要点与答疑](讨论要点与答疑.md)。
+- **备讲：**[汇报逐页讲稿](汇报逐页讲稿.md)、[讨论要点与答疑](讨论要点与答疑.md)、[第1、4、6、7、8页详细问答](QA.md)。
 - **动作：**[离线动作对照页](visualizations/offline_review.html)，下载后直接用浏览器打开，无需 uvicorn、网络或数据服务器；六个固定历史例子可选，可切换骨盆居中／原始世界坐标。
 - **图 1：**[中英文生图提示词](Figure1_生图提示词.md)、[可编辑 SVG 框图](figures/Figure1_method.svg)、[PNG](figures/Figure1_method.png)。当前框图也在 PPT 第 5 页。
 - **检查：**[全部页面预览](previews/index.html)、[缩略总览](previews/contact_sheet.png)、[来源](sources/SOURCES.md)、[输入 SHA 清单](sources/source_manifest.json)、[验证报告](sources/verification.json)。
