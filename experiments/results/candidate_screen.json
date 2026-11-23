@@ -1,0 +1,50 @@
+[
+  {
+    "rmse_limit": 1.098393341040403,
+    "separation_m": 0.05,
+    "eligible": 39,
+    "distinct": 33,
+    "total": 320,
+    "fraction": 0.103125,
+    "source_ci95": [
+      0.0375,
+      0.1875
+    ]
+  },
+  {
+    "rmse_limit": 1.098393341040403,
+    "separation_m": 0.1,
+    "eligible": 39,
+    "distinct": 29,
+    "total": 320,
+    "fraction": 0.090625,
+    "source_ci95": [
+      0.03125,
+      0.175
+    ]
+  },
+  {
+    "rmse_limit": 2.196786682080806,
+    "separation_m": 0.05,
+    "eligible": 92,
+    "distinct": 85,
+    "total": 320,
+    "fraction": 0.265625,
+    "source_ci95": [
+      0.14375,
+      0.390625
+    ]
+  },
+  {
+    "rmse_limit": 2.196786682080806,
+    "separation_m": 0.1,
+    "eligible": 92,
+    "distinct": 75,
+    "total": 320,
+    "fraction": 0.23437500000000003,
+    "source_ci95": [
+      0.12187500000000001,
+      0.365625
+    ]
+  }
+]

@@ -1,0 +1,57 @@
+'use strict';
+const root='/analysis-assets/paired-challenges-20261120-v1';
+const inputs='/analysis-assets/observable-text-night-20261106-v1/inputs/';
+const $=id=>document.getElementById(id);
+const labels={transfer:'指定右臂迁移（双采样）',strong:'强基线',m1:'观测反馈',weaker_m1:'弱观测反馈',smooth:'平滑观测反馈',weak_text:'降低文本强度',m2:'旧文本协调',anchor:'仅修正起点',protected:'修正起点＋保护文本增量'};
+const cols={head_acceleration_RMSE_m_s2:'头加速度 RMSE (m/s²)',jerk_absolute_m_s3:'全身 jerk (m/s³)',matching_score:'Matching',wrist_speed:'相对腕速 (m/s)',wrist_above_elbow:'腕高于肘比例',height_contact_horizontal_speed_proxy_m_s:'接触脚速 (m/s)',height_contact_coverage:'接触覆盖率'};
+const edges=[[0,1],[1,4],[4,7],[7,10],[0,2],[2,5],[5,8],[8,11],[0,3],[3,6],[6,9],[9,12],[12,15],[9,13],[13,16],[16,18],[18,20],[9,14],[14,17],[17,19],[19,21]];
+const geo=ITMReviewGeometry;
+let extra,analysis,live,panels=[],frame=0,playing=false,revision=0,seen=-1;
+async function read(url){const res=await fetch(url,{cache:'no-store'});if(!res.ok)throw Error(res.status+' '+url);return res.json();}
+function makeTable(place,rows){const table=document.createElement('table');function line(values){const tr=table.insertRow();for(const value of values)tr.insertCell().textContent=value;}line(['方法','来源数',...Object.values(cols)]);for(const [arm,items] of rows){line([labels[arm],items.length,...Object.keys(cols).map(k=>{const v=items.map(i=>i.metrics[k]).filter(Number.isFinite);return v.length?(v.reduce((a,b)=>a+b,0)/v.length).toFixed(3):'—';})]);}$(place).replaceChildren(table);}
+async function show(){
+ const token=++revision,group=$('group').value,task=live.tasks.find(t=>t.group===group&&t.motion_id===$('mid').value);
+ renderHand(group);
+ const useExtra=extra&&group!=='native';
+ const arms=useExtra?[...live.arms[group],'transfer']:live.arms[group],rows=[...live.rows,...(extra?.rows||[])].filter(r=>r.group===group);
+ const matched=live.tasks.filter(t=>t.group===group&&arms.every(a=>rows.some(r=>r.task_id===t.task_id&&r.arm===a)));
+ makeTable('summary',arms.map(a=>[a,rows.filter(r=>r.arm===a&&matched.some(t=>t.task_id===r.task_id))]));
+ const subset=rows.filter(r=>r.task_id===task.task_id);
+ const all=await Promise.all([read(inputs+task.motion_id+'.json'),...subset.map(r=>read(root+'/'+r.arm+'/'+task.task_id+'.json'))]);
+ if(token!==revision)return;
+ panels=all.map((p,i)=>({...p,name:i?labels[subset[i-1].arm]:'原始示范'}));frame=0;playing=false;$('play').textContent='播放';
+ $('caption').textContent=task.motion_id+' · '+task.caption;$('frame').max=panels[0].motion.length-1;
+ $('panels').replaceChildren(...panels.map(p=>{const fig=document.createElement('figure'),cap=document.createElement('figcaption'),c=document.createElement('canvas');cap.textContent=p.name;c.width=220;c.height=235;fig.append(cap,c);p.canvas=c;return fig;}));
+ makeTable('detail',subset.map(r=>[r.arm,[r]]));draw();
+}
+function draw(){
+ if(!panels.length)return;
+ const v=Number($('view').value),yaw=v===1?Math.PI/2:0,pitch=v===2?Math.PI/2:.12;
+ const paths=panels.map(p=>p.sensor_positions.map(t=>geo.planar(t[4],yaw))),fit=geo.fit(paths.flat(),65,45,{minSpan:.1});
+ panels.forEach((p,i)=>{const ctx=p.canvas.getContext('2d'),pose=p.motion[frame];ctx.clearRect(0,0,220,235);
+ function pos(point){const xy=geo.project([point[0]-pose[0][0],point[1],point[2]-pose[0][2]],yaw,pitch);return [105+xy[0]*79,(v===2?130:224)-xy[1]*79];}
+ ctx.lineWidth=2;ctx.strokeStyle='#265877';for(const [a,b] of edges){ctx.beginPath();ctx.moveTo(...pos(pose[a]));ctx.lineTo(...pos(pose[b]));ctx.stroke();}
+ for(const [pt,color] of [[pose[21],'#bb3549'],[p.sensor_positions[frame][4],'#bf870e']]){ctx.fillStyle=color;ctx.beginPath();ctx.arc(...pos(pt),4,0,Math.PI*2);ctx.fill();}
+ const dots=paths[i].map(q=>fit.point(q));ctx.beginPath();ctx.strokeStyle='#966400';dots.forEach(([x,y],j)=>j?ctx.lineTo(150+x,y+4):ctx.moveTo(150+x,y+4));ctx.stroke();ctx.fillRect(149+dots[frame][0],3+dots[frame][1],3,3);
+ });
+ const series=panels.map((p,i)=>i?{v:p.sensor_curves.head.predicted_acceleration.map(a=>Math.hypot(...a)),valid:p.sensor_curves.head.valid}:{v:p.acceleration.map(a=>Math.hypot(...a[4]))});
+ const palette=['#141b24','#197dac','#ba5b0e','#777777','#984188','#148059','#db354c','#745e19'];
+ const ctx=$('signal').getContext('2d');ctx.clearRect(0,0,900,190);const maximum=Math.max(.01,...series.flatMap(s=>s.v.filter((v,i)=>!s.valid||s.valid[i])));
+ series.forEach((s,j)=>{ctx.strokeStyle=palette[j];ctx.beginPath();let start=true;s.v.forEach((a,i)=>{if(s.valid&&!s.valid[i]){start=true;return;}const x=38+840*i/(s.v.length-1),y=168-145*a/maximum;if(start)ctx.moveTo(x,y);else ctx.lineTo(x,y);start=false;});ctx.stroke();});
+ ctx.fillStyle='#333';ctx.fillText(maximum.toFixed(2),1,24);ctx.fillText('0',10,170);ctx.fillRect(38+840*frame/(series[0].v.length-1),20,1,150);
+ $('legend').replaceChildren(...panels.map((p,i)=>{const el=document.createElement('span');el.style.color=palette[i];el.textContent=(i?p.name:'输入')+'　';return el;}));
+ $('frame').value=frame;
+}
+function choose(){const old=$('mid').value;const ids=live.tasks.filter(t=>t.group===$('group').value).map(t=>t.motion_id);$('mid').replaceChildren(...ids.map(id=>new Option(id,id)));if(ids.includes(old))$('mid').value=old;return show();}
+function renderHand(group){
+ const visible=analysis&&group!=='native';$('inspection').hidden=!visible;if(!visible)return;
+ const t=document.createElement('table');
+ for(const row of [['方法','来源','挥手子句 Matching ↓'],...analysis.summary.filter(r=>r.group===group).map(r=>[labels[r.arm],r.n,r.means.wave_clause_matching.toFixed(3)])]){
+   const tr=t.insertRow();for(const v of row)tr.insertCell().textContent=v;
+ }
+ $('clause-table').replaceChildren(t);$('handplot').src=root+'/right-hand-'+group+'.png';
+}
+async function refresh(){live=await read(root+'/live.json');$('status').textContent=live.status+' · 已保存 '+live.rows.length+' / 80 个输出 · 训练种子 20261012，采样种子 20261112';if(live.status==='completed'&&!extra){const res=await fetch(root+'/transfer.json',{cache:'no-store'});if(res.ok){extra=await res.json();seen=-1;}}if(live.status==='completed'&&!analysis){const res=await fetch(root+'/analysis.json',{cache:'no-store'});if(res.ok){analysis=await res.json();renderHand($('group').value);}}if(!playing&&seen!==live.rows.length){seen=live.rows.length;await choose();}}
+$('group').onchange=choose;$('mid').onchange=show;$('view').onchange=draw;$('frame').oninput=()=>{frame=Number($('frame').value);draw();};$('play').onclick=()=>{playing=!playing;$('play').textContent=playing?'暂停':'播放';};
+setInterval(()=>{if(playing&&panels.length){frame=(frame+1)%panels[0].motion.length;draw();}},50);
+function update(){refresh().catch(e=>$('status').textContent=e.message);}update();setInterval(update,12000);

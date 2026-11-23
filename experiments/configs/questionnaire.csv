@@ -1,0 +1,9 @@
+measure,question,scale
+timing_control,How precisely could you express the intended local timing?,1 very poorly to 7 very precisely
+semantic_control,How precisely could you express the intended full-body action?,1 very poorly to 7 very precisely
+expressiveness,How well could you communicate details that mattered to you?,1 very poorly to 7 very well
+satisfaction,How satisfied were you with the result you chose?,1 very dissatisfied to 7 very satisfied
+useful_diversity,How different were the alternatives you considered acceptable?,1 very similar to 7 very different or no acceptable alternative
+choice_cost,How difficult was it to choose an acceptable candidate?,1 very easy to 7 very difficult or no acceptable alternative
+raw_tlx,Record mental demand; physical demand; temporal demand; effort; frustration; performance separately,0 to 100; higher means greater burden including poorer performance
+comment,Which part of your demonstration or description would you change?,free text

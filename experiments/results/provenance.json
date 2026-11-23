@@ -1,0 +1,20 @@
+{
+  "source_sha256": {
+    "outputs/itm_rework/analysis/publication-test-direct-results-20261023-v2/results.json": "4741652b99323e630dcaaa3c7bdf602bb46b5e76723a53434de0086ab33f8db5",
+    "outputs/itm_rework/analysis/publication-temporal-results-20261019-v1/results.json": "a6667330de820fbd444a2c1b6b0c9f7abac68d9ed300e080292683b670192351",
+    "outputs/itm_rework/analysis/publication-injection-results-20261019-v1/results.json": "01706076fbf4215ea11a4097df1fffb46fd43a1a9049f089d7f00662dcf49ae4",
+    "outputs/itm_rework/analysis/publication-sensor-results-20261020-v1/results.json": "12808a421207e49d592a21597b31058f375de12d9623348f1e669d4280659bd8",
+    "outputs/itm_rework/analysis/publication-multimodality-20261019-v1/summary.json": "2c850508fd0087e83ae06fa6b2eb0db349217689af3ef422db2f495731f286c4",
+    "outputs/itm_rework/analysis/publication-robustness-completed-20261021-v1/results.json": "f5b86308e3688d10ad5b27c4c67a53c97eb0be074a1a06ead141a8c69ef85c9f",
+    "outputs/itm_rework/analysis/overnight-control-20261104-v3/results.json": "5100c450d18ef6b22a8a14e34edd1d155787666aaa00d4d289e28761d7299314",
+    "outputs/itm_rework/data/transpose_sites_inputs_20261104_v1/dataset.json": "3474088948148df983f99247ade8a797c99e70d00885883c789047415ccd4a45",
+    "outputs/itm_rework/data/publication_test_inputs_20261021_v1/dataset.json": "014ae5a880edcfb10a73b61e269e48282b8b7487b1bf67648c8175ca7714c0c4"
+  },
+  "source_counts": {
+    "train": 1280,
+    "val": 157,
+    "test": 512
+  },
+  "python": "3.10.20 (main, Mar 11 2026, 17:46:40) [GCC 14.3.0]",
+  "formal_test_admitted": false
+}
