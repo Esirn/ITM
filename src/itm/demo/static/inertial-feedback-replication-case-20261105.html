@@ -1,0 +1,16 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>观测一致性反馈：模型实验</title>
+<link rel="stylesheet" href="/static/experiment-review.css"><style>.controls{display:flex;flex-wrap:wrap;gap:12px}table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:left;padding:7px;border-bottom:1px solid #dde3e9}.scroll{overflow:auto}#motions{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px}.motion{padding:8px;border:1px solid #ccd8e0;border-radius:6px}.plots{display:grid;grid-template-columns:repeat(auto-fit,minmax(390px,1fr));gap:10px}canvas{max-width:100%}.motion canvas{width:280px}#failure{color:#a81e3c}</style></head><body>
+<header><a href="/">ITM</a><a href="/static/tochi-current-20261105.html">已完成的传感器配置</a><strong>观测反馈候选</strong><span id="status">读取中</span></header><main>
+<section class="card"><h1>输入IMU反馈：控制与动作质量是否共同改善？</h1><p id="progress"></p><p id="failure"></p>
+<p>固定ControlNet式头部模型、1000步DDPM与逐来源噪声。强基线为条件文本CFG；M1分别比较仅头部修正、保持姿态的全身平移、以及同七次算子的末端修正。强度0.25，每次最多5厘米，未进行参数搜索。</p>
+<p>主统计仅用既有32个开发来源；额外001539／012696／002137／014437单独预览。当前子页为一个训练／采样组合；三种子三采样汇总见复核总览。当前不计算FID，不视为正式test或新方法已胜出。</p></section>
+<section class="card"><h2>完整32来源组</h2><div id="summary" class="scroll"></div><div id="effects" class="scroll"></div><p>加速度为给定输入朝向的安装点平移一致性。独立朝向与完整IMU闭环尚未支持。局部误差降低仍需同时检查骨长、jerk、足接触及语义；所有失败保留。</p></section>
+<section class="card controls"><label>范围<select id="scope"><option value="main">主统计32来源</option><option value="preview">额外4条熟悉预览</option></select></label><label>来源<select id="case"></select></label>
+<label><input id="all-arms" type="checkbox">显示全部对照</label><label><input id="world-position" type="checkbox">显示世界位移</label><button id="refresh">刷新</button></section>
+<section class="card"><h2 id="caption"></h2><p id="availability"></p><button id="play">▶ 播放</button><input id="frame" type="range" min="0" value="0"><output id="time"></output><button id="top-view">俯视</button><button id="camera">重置视角</button>
+<div id="motions"></div><div id="per-case" class="scroll"></div><div class="plots">
+<figure><figcaption>头部安装点水平轨迹，与俯视同向</figcaption><canvas id="path" width="800" height="270"></canvas></figure>
+<figure><figcaption>输入与生成恢复的头加速度模长（m/s²）</figcaption><canvas id="signal" width="800" height="270"></canvas></figure>
+<figure><figcaption>头部加速度误差（m/s²）</figcaption><canvas id="error" width="800" height="270"></canvas></figure></div>
+<p>默认比较GT、强CFG、生成中全身平移与末端修正；其他模型可展开。候选动作在两条实现核验或整组完成后发布。末端修正的语义指标来自实际修改后的263特征；没有复用修改前嵌入。</p><div id="feedback-trace" class="scroll"></div></section>
+</main><script src="/static/review-geometry.js"></script><script src="/static/inertial-feedback-replication-case-20261105.js"></script></body></html>

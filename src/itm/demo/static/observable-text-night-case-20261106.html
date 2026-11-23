@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>文本与IMU协调：夜间实验</title>
+<link rel="stylesheet" href="/static/experiment-review.css"><style>.controls{display:flex;flex-wrap:wrap;gap:12px}table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:left;padding:7px;border-bottom:1px solid #dde3e9}.scroll{overflow:auto}#motions{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px}.motion{padding:8px;border:1px solid #ccd8e0;border-radius:6px}.plots{display:grid;grid-template-columns:repeat(auto-fit,minmax(390px,1fr));gap:10px}canvas{max-width:100%}.motion canvas{width:280px}#failure{color:#a81e3c}</style></head><body>
+<header><a href="/">ITM</a><a href="/static/tochi-current-20261105.html">已完成的传感器配置</a><strong>观测反馈候选</strong><span id="status">读取中</span></header><main>
+<section class="card"><h1>文本更新是否破坏IMU观测？</h1><p id="progress"></p><p id="failure"></p>
+<p>冻结头部ControlNet模型与采样噪声。M1修正整体观测误差；M2以同一采样状态的IMU-only预测为参照，只尝试修正加入文本后增加的观测误差。M1×2与M1＋M2都使用两次修正算子。</p><p>先检查固定32来源，再扩至157开发来源。文本编辑和构造冲突单列，不将原动作当成编辑目标；结果不代表正式test。所有候选保留，不按分数删组。</p></section>
+<section class="card"><h2>本组统计</h2><div id="summary" class="scroll"></div><div id="effects" class="scroll"></div><p>加速度为给定输入朝向的安装点平移一致性。独立朝向与完整IMU闭环尚未支持。局部误差降低仍需同时检查骨长、jerk、足接触及语义；所有失败保留。</p></section>
+<section class="card controls"><label>范围<select id="scope"><option value="main">本组主要来源</option><option value="preview">额外熟悉预览</option></select></label><label>来源<select id="case"></select></label>
+<label><input id="all-arms" type="checkbox">显示全部对照</label><label><input id="world-position" type="checkbox">显示世界位移</label><button id="refresh">刷新</button></section>
+<section class="card"><h2 id="caption"></h2><p id="availability"></p><button id="play">▶ 播放</button><input id="frame" type="range" min="0" value="0"><output id="time"></output><button id="top-view">俯视</button><button id="camera">重置视角</button>
+<div id="motions"></div><div id="per-case" class="scroll"></div><div class="plots">
+<figure><figcaption>头部安装点水平轨迹，与俯视同向</figcaption><canvas id="path" width="800" height="270"></canvas></figure>
+<figure><figcaption>输入与生成恢复的头加速度模长（m/s²）</figcaption><canvas id="signal" width="800" height="270"></canvas></figure>
+<figure><figcaption>头部加速度误差（m/s²）</figcaption><canvas id="error" width="800" height="270"></canvas></figure></div>
+<p>默认显示强基线、M1与M1＋M2；全部对照可展开。头轨迹与加速度曲线来自实际输出，语义嵌入重新计算。文本编辑的原动作仅作输入参照。</p><div id="feedback-trace" class="scroll"></div></section>
+</main><script src="/static/review-geometry.js"></script><script src="/static/observable-text-night-case-20261106.js"></script></body></html>

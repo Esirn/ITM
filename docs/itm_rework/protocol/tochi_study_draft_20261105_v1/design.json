@@ -1,0 +1,138 @@
+{
+  "status": "draft_not_preregistered",
+  "actual_participants": 0,
+  "actual_trials": 0,
+  "template_count": 18,
+  "conditions": {
+    "T": "text-only; no sensors worn",
+    "TH": "text+head; head sensor worn",
+    "THF": "text+head+bilateralforearm; three sensors worn"
+  },
+  "proposed_participant_count_range": [
+    24,
+    30
+  ],
+  "sample_size_justification": "Resource estimate only. Final N requires pilot-informed precision/power planning for the frozen analysis.",
+  "primary_outcome": "Blindly rated success of final user-selected motion under a fixed time budget",
+  "primary_contrast": "TH versus T",
+  "planned_secondary_contrast": "THF versus TH",
+  "provisional_task_budget_seconds": 300,
+  "clip_seconds": 6,
+  "reference_assets_status": "pending formative review and source selection",
+  "task_materials": [
+    {
+      "brief_id": "S1",
+      "task_type": "S",
+      "instruction": "角色用右手明确示意对方停下，整体自然稳定。",
+      "reference_status": "brief_only",
+      "model_receives_GT_trajectory": false,
+      "acceptance": [
+        "requested behavior",
+        "specified order/timing where applicable",
+        "explicit preservation requirement where applicable"
+      ]
+    },
+    {
+      "brief_id": "S2",
+      "task_type": "S",
+      "instruction": "角色先略显犹豫，再做一个简短挥手动作。",
+      "reference_status": "brief_only",
+      "model_receives_GT_trajectory": false,
+      "acceptance": [
+        "requested behavior",
+        "specified order/timing where applicable",
+        "explicit preservation requirement where applicable"
+      ]
+    },
+    {
+      "brief_id": "S3",
+      "task_type": "S",
+      "instruction": "角色用左手招呼对方靠近，避免额外走动。",
+      "reference_status": "brief_only",
+      "model_receives_GT_trajectory": false,
+      "acceptance": [
+        "requested behavior",
+        "specified order/timing where applicable",
+        "explicit preservation requirement where applicable"
+      ]
+    },
+    {
+      "brief_id": "K1",
+      "task_type": "K",
+      "instruction": "6秒：先保持1秒，用2秒缓慢下蹲，保持1秒，再用2秒起身；可用舒适的小幅身体示范。",
+      "reference_status": "pending",
+      "model_receives_GT_trajectory": false,
+      "acceptance": [
+        "requested behavior",
+        "specified order/timing where applicable",
+        "explicit preservation requirement where applicable"
+      ]
+    },
+    {
+      "brief_id": "K2",
+      "task_type": "K",
+      "instruction": "6秒：先保持1秒，身体重心缓慢偏向左侧2秒，保持1秒，用2秒回到中间。",
+      "reference_status": "pending",
+      "model_receives_GT_trajectory": false,
+      "acceptance": [
+        "requested behavior",
+        "specified order/timing where applicable",
+        "explicit preservation requirement where applicable"
+      ]
+    },
+    {
+      "brief_id": "K3",
+      "task_type": "K",
+      "instruction": "6秒：先保持1秒，身体用2秒缓慢前倾，保持1秒，再用2秒回正。",
+      "reference_status": "pending",
+      "model_receives_GT_trajectory": false,
+      "acceptance": [
+        "requested behavior",
+        "specified order/timing where applicable",
+        "explicit preservation requirement where applicable"
+      ]
+    },
+    {
+      "brief_id": "E1",
+      "task_type": "E",
+      "instruction": "保留参考中上身起伏的节奏，把腿部行为改为原地交替踏步；参考只供观看，不向模型提供轨迹。",
+      "reference_status": "pending",
+      "model_receives_GT_trajectory": false,
+      "acceptance": [
+        "requested behavior",
+        "specified order/timing where applicable",
+        "explicit preservation requirement where applicable"
+      ]
+    },
+    {
+      "brief_id": "E2",
+      "task_type": "E",
+      "instruction": "保留参考中上身起伏的节奏，把腿部行为改为短暂的侧向小步；参考只供观看，不向模型提供轨迹。",
+      "reference_status": "pending",
+      "model_receives_GT_trajectory": false,
+      "acceptance": [
+        "requested behavior",
+        "specified order/timing where applicable",
+        "explicit preservation requirement where applicable"
+      ]
+    },
+    {
+      "brief_id": "E3",
+      "task_type": "E",
+      "instruction": "保留参考中上身起伏的节奏，把腿部行为改为短暂后退小步；参考只供观看，不向模型提供轨迹。",
+      "reference_status": "pending",
+      "model_receives_GT_trajectory": false,
+      "acceptance": [
+        "requested behavior",
+        "specified order/timing where applicable",
+        "explicit preservation requirement where applicable"
+      ]
+    }
+  ],
+  "analysis_status": "Draft mixed-effects and censored-time analysis; not frozen confirmatory preregistration",
+  "notes": [
+    "Templates contain no actual participant assignment or response.",
+    "18 templates cross all6 condition orders and3 content rotations. Recruitable N24/30 will require balanced allocation with residual imbalance documented; these are not18 real people.",
+    "Real hardware, institutional ethics requirements, consent, participant eligibility, scoring rubric, analysis and finalN remain to be resolved before study."
+  ]
+}

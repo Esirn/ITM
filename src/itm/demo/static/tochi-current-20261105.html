@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TOCHI开发：传感器配置的采样重复</title>
+<style>body{font:15px system-ui;margin:24px;color:#183345;background:#f5f8fa}main{max-width:1450px;margin:auto}section{background:white;padding:18px;margin:16px 0;border-radius:10px}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:8px;border-bottom:1px solid #dae2e7}select,button,a{margin:5px}iframe{width:100%;height:1250px;border:1px solid #ccd9e0}.note{color:#546776}#failure{color:#9d1c36}</style>
+<main><h1>头与头＋双前臂：三训练种子 × 三次采样</h1><p>默认打开已完成的模型输出。采样20261112三种子已完成；20261113／20261114为当前新增队列。每个动作面板均标明GT或模型。</p>
+<p>复用既有8000更新权重与第一次采样，补齐两次采样。新增942条；1280train／157val，保持相同来源、噪声、基座与采样步数。此页是模型技术评价，尚无用户研究数据。</p>
+<section><strong id="status">读取中</strong><p id="failure"></p><p id="progress"></p>
+<p class="note">主汇总只纳入完整的三种子采样轮次。FID先在各157来源组内计算；MDM为同一模型的不同采样，没有三个训练种子。单组完成页可单独查看，不与不平衡组混算。</p>
+<div id="summary"></div><div id="effects"></div></section>
+<section><label>训练种子 <select id="seed"><option>20261012</option><option>20261013</option><option>20261014</option></select></label>
+<label>采样种子 <select id="draw"><option>20261112</option><option>20261113</option><option>20261114</option></select></label>
+<button id="open">查看该组动作</button><a id="new" target="_blank">单独打开</a>
+<p>新组完成前，子页可查看GT、输入及已有对照；完整组包括GT／MDM／头／头＋双前臂。安装点、轨迹、加速度误差与语义指标均可查看。技术核验通过不表示已通过人工动作审阅。</p>
+<iframe id="viewer" title="传感器配置与动作比较"></iframe></section>
+<p><a href="/static/transpose-sites-current-20261104.html">六配置首轮结果</a> · <a href="/static/forearm-replication-20261104-v2.html">已完成的训练稳定性实验</a></p></main>
+<script>
+const $=id=>document.getElementById(id),root='/analysis-assets/tochi-sensor-repeats-20261105-v2',names={head:'头',head_forearms:'头＋双前臂',MDM:'MDM仅文本'};
+const fmt=v=>typeof v==='number'?v.toFixed(4):'待完成';
+function openGroup(){const seed=$('seed').value,draw=$('draw').value;
+ let url='/static/tochi-sensor-output-20261105.html?job='+seed+'-'+draw+'&mode=full';
+ $('viewer').src=url;$('new').href=url;}
+async function refresh(){const res=await fetch(root+'/live.json',{cache:'no-store'});if(!res.ok)throw Error('进度读取失败 '+res.status);const d=await res.json();
+ $('status').textContent=d.status+' · '+d.phase;$('failure').textContent=d.failure?.message||'';
+ let progress='完整新组 '+d.completed_jobs.length+'/6；主汇总采样轮次 '+d.balanced_sampling_draws.join('、');
+ if(d.active_job){const r=await fetch(root+'/'+d.active_job+'/live.json',{cache:'no-store'});if(r.ok){const p=await r.json();progress+='；当前 '+d.active_job+' · '+(p.progress?.samples||0)+'/157';}}
+ $('progress').textContent=progress;
+ $('summary').innerHTML='<table><tr><th>配置</th><th>输出数／来源</th><th>头加速度↓</th><th>左前臂↓</th><th>右前臂↓</th><th>Matching↓</th><th>FID↓</th><th>jerk↓</th></tr>'+(d.summary||[]).map(g=>'<tr><td>'+names[g.arm]+'</td><td>'+g.outputs+'／'+g.sources+'</td>'+['head_acceleration_RMSE_m_s2','left_forearm_acceleration_RMSE_m_s2','right_forearm_acceleration_RMSE_m_s2','matching_score'].map(k=>'<td>'+fmt(g.metrics[k]?.mean)+'</td>').join('')+'<td>'+fmt(g.FID_fullbody)+'</td><td>'+fmt(g.metrics.jerk_absolute_m_s3?.mean)+'</td></tr>').join('')+'</table>';
+}
+$('open').onclick=openGroup;openGroup();refresh().catch(e=>$('failure').textContent=e.message);setInterval(()=>refresh().catch(e=>$('failure').textContent=e.message),15000);
+</script></html>

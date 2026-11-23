@@ -1,0 +1,68 @@
+{
+  "version": "user-confirmed-real-device-inventory-20261105-v1",
+  "recorded_utc": "2026-11-05T03:43:25.163432+00:00",
+  "source": "User reply in this session",
+  "devices": [
+    {
+      "family": "AirPods",
+      "model": "AirPods Pro second generation and other series",
+      "IMU_export_confirmed_by_user": true,
+      "models_other_series": null,
+      "receiver_OS": null,
+      "export_software": null,
+      "actual_export_fields": null
+    },
+    {
+      "family": "WitMotion",
+      "model": "WT901WiFi",
+      "IMU_export_confirmed_by_user": true,
+      "quantity": null,
+      "firmware": null,
+      "actual_export_fields": null
+    }
+  ],
+  "VR_headset_available": false,
+  "professional_creator_pool": "unknown",
+  "actual_real_device_records_received": 0,
+  "actual_study_participants": 0,
+  "current_preparation_conditions": [
+    "text-only",
+    "text+AirPods_head"
+  ],
+  "optional_extension": "text+head+bilateralforearm pending simultaneous sensor count and synchronization verification",
+  "sources": [
+    {
+      "title": "Apple CMHeadphoneMotionManager WWDC23",
+      "url": "https://developer.apple.com/videos/play/wwdc2023/10179/"
+    },
+    {
+      "title": "Apple CMDeviceMotion",
+      "url": "https://developer.apple.com/documentation/coremotion/cmdevicemotion"
+    },
+    {
+      "title": "Apple acceleration units",
+      "url": "https://developer.apple.com/documentation/coremotion/cmacceleration"
+    },
+    {
+      "title": "WT official product",
+      "url": "https://wit-motion.com/index.php/WirelessInclinometer/79.html"
+    },
+    {
+      "title": "WT official Python parser",
+      "url": "https://github.com/WITMOTION/WitWIFI_WT901WIFI/blob/main/Python/901WIFI_python_sdk/device_model.py",
+      "inspected_git_blob_sha": "92d067ca4c44f1af9ea27dd683460ae9a34f1b98"
+    }
+  ],
+  "unresolved": [
+    "Clock and coordinate conventions of actual exports",
+    "Actual ear-side mount and simulator site difference",
+    "WT quantity and simultaneous multi-site readiness",
+    "Participant population, sample size and final study design"
+  ],
+  "notes": [
+    "User-confirmed export availability accepted; not a new export-capability question.",
+    "No new device purchase, data capture, network configuration or recruitment carried out.",
+    "Existing three-condition draft and assignment templates preserved as provisional material.",
+    "Frozen942prediction queue and model identities unchanged."
+  ]
+}

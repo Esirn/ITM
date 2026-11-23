@@ -1,0 +1,1334 @@
+[
+  {
+    "template_id": "order-T-TH-THF-rotation-0",
+    "condition_order": [
+      "T",
+      "TH",
+      "THF"
+    ],
+    "variant": 0,
+    "trials": [
+      {
+        "block_index": 1,
+        "position_in_block": 1,
+        "condition": "T",
+        "task_type": "S",
+        "brief_id": "S1"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 2,
+        "condition": "T",
+        "task_type": "K",
+        "brief_id": "K1"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 3,
+        "condition": "T",
+        "task_type": "E",
+        "brief_id": "E1"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 1,
+        "condition": "TH",
+        "task_type": "K",
+        "brief_id": "K2"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 2,
+        "condition": "TH",
+        "task_type": "E",
+        "brief_id": "E2"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 3,
+        "condition": "TH",
+        "task_type": "S",
+        "brief_id": "S2"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 1,
+        "condition": "THF",
+        "task_type": "E",
+        "brief_id": "E3"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 2,
+        "condition": "THF",
+        "task_type": "S",
+        "brief_id": "S3"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 3,
+        "condition": "THF",
+        "task_type": "K",
+        "brief_id": "K3"
+      }
+    ]
+  },
+  {
+    "template_id": "order-T-TH-THF-rotation-1",
+    "condition_order": [
+      "T",
+      "TH",
+      "THF"
+    ],
+    "variant": 1,
+    "trials": [
+      {
+        "block_index": 1,
+        "position_in_block": 1,
+        "condition": "T",
+        "task_type": "K",
+        "brief_id": "K2"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 2,
+        "condition": "T",
+        "task_type": "E",
+        "brief_id": "E2"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 3,
+        "condition": "T",
+        "task_type": "S",
+        "brief_id": "S2"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 1,
+        "condition": "TH",
+        "task_type": "E",
+        "brief_id": "E3"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 2,
+        "condition": "TH",
+        "task_type": "S",
+        "brief_id": "S3"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 3,
+        "condition": "TH",
+        "task_type": "K",
+        "brief_id": "K3"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 1,
+        "condition": "THF",
+        "task_type": "S",
+        "brief_id": "S1"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 2,
+        "condition": "THF",
+        "task_type": "K",
+        "brief_id": "K1"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 3,
+        "condition": "THF",
+        "task_type": "E",
+        "brief_id": "E1"
+      }
+    ]
+  },
+  {
+    "template_id": "order-T-TH-THF-rotation-2",
+    "condition_order": [
+      "T",
+      "TH",
+      "THF"
+    ],
+    "variant": 2,
+    "trials": [
+      {
+        "block_index": 1,
+        "position_in_block": 1,
+        "condition": "T",
+        "task_type": "E",
+        "brief_id": "E3"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 2,
+        "condition": "T",
+        "task_type": "S",
+        "brief_id": "S3"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 3,
+        "condition": "T",
+        "task_type": "K",
+        "brief_id": "K3"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 1,
+        "condition": "TH",
+        "task_type": "S",
+        "brief_id": "S1"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 2,
+        "condition": "TH",
+        "task_type": "K",
+        "brief_id": "K1"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 3,
+        "condition": "TH",
+        "task_type": "E",
+        "brief_id": "E1"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 1,
+        "condition": "THF",
+        "task_type": "K",
+        "brief_id": "K2"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 2,
+        "condition": "THF",
+        "task_type": "E",
+        "brief_id": "E2"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 3,
+        "condition": "THF",
+        "task_type": "S",
+        "brief_id": "S2"
+      }
+    ]
+  },
+  {
+    "template_id": "order-T-THF-TH-rotation-0",
+    "condition_order": [
+      "T",
+      "THF",
+      "TH"
+    ],
+    "variant": 0,
+    "trials": [
+      {
+        "block_index": 1,
+        "position_in_block": 1,
+        "condition": "T",
+        "task_type": "S",
+        "brief_id": "S1"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 2,
+        "condition": "T",
+        "task_type": "K",
+        "brief_id": "K1"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 3,
+        "condition": "T",
+        "task_type": "E",
+        "brief_id": "E1"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 1,
+        "condition": "THF",
+        "task_type": "K",
+        "brief_id": "K3"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 2,
+        "condition": "THF",
+        "task_type": "E",
+        "brief_id": "E3"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 3,
+        "condition": "THF",
+        "task_type": "S",
+        "brief_id": "S3"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 1,
+        "condition": "TH",
+        "task_type": "E",
+        "brief_id": "E2"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 2,
+        "condition": "TH",
+        "task_type": "S",
+        "brief_id": "S2"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 3,
+        "condition": "TH",
+        "task_type": "K",
+        "brief_id": "K2"
+      }
+    ]
+  },
+  {
+    "template_id": "order-T-THF-TH-rotation-1",
+    "condition_order": [
+      "T",
+      "THF",
+      "TH"
+    ],
+    "variant": 1,
+    "trials": [
+      {
+        "block_index": 1,
+        "position_in_block": 1,
+        "condition": "T",
+        "task_type": "K",
+        "brief_id": "K2"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 2,
+        "condition": "T",
+        "task_type": "E",
+        "brief_id": "E2"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 3,
+        "condition": "T",
+        "task_type": "S",
+        "brief_id": "S2"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 1,
+        "condition": "THF",
+        "task_type": "E",
+        "brief_id": "E1"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 2,
+        "condition": "THF",
+        "task_type": "S",
+        "brief_id": "S1"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 3,
+        "condition": "THF",
+        "task_type": "K",
+        "brief_id": "K1"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 1,
+        "condition": "TH",
+        "task_type": "S",
+        "brief_id": "S3"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 2,
+        "condition": "TH",
+        "task_type": "K",
+        "brief_id": "K3"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 3,
+        "condition": "TH",
+        "task_type": "E",
+        "brief_id": "E3"
+      }
+    ]
+  },
+  {
+    "template_id": "order-T-THF-TH-rotation-2",
+    "condition_order": [
+      "T",
+      "THF",
+      "TH"
+    ],
+    "variant": 2,
+    "trials": [
+      {
+        "block_index": 1,
+        "position_in_block": 1,
+        "condition": "T",
+        "task_type": "E",
+        "brief_id": "E3"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 2,
+        "condition": "T",
+        "task_type": "S",
+        "brief_id": "S3"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 3,
+        "condition": "T",
+        "task_type": "K",
+        "brief_id": "K3"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 1,
+        "condition": "THF",
+        "task_type": "S",
+        "brief_id": "S2"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 2,
+        "condition": "THF",
+        "task_type": "K",
+        "brief_id": "K2"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 3,
+        "condition": "THF",
+        "task_type": "E",
+        "brief_id": "E2"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 1,
+        "condition": "TH",
+        "task_type": "K",
+        "brief_id": "K1"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 2,
+        "condition": "TH",
+        "task_type": "E",
+        "brief_id": "E1"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 3,
+        "condition": "TH",
+        "task_type": "S",
+        "brief_id": "S1"
+      }
+    ]
+  },
+  {
+    "template_id": "order-TH-T-THF-rotation-0",
+    "condition_order": [
+      "TH",
+      "T",
+      "THF"
+    ],
+    "variant": 0,
+    "trials": [
+      {
+        "block_index": 1,
+        "position_in_block": 1,
+        "condition": "TH",
+        "task_type": "S",
+        "brief_id": "S2"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 2,
+        "condition": "TH",
+        "task_type": "K",
+        "brief_id": "K2"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 3,
+        "condition": "TH",
+        "task_type": "E",
+        "brief_id": "E2"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 1,
+        "condition": "T",
+        "task_type": "K",
+        "brief_id": "K1"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 2,
+        "condition": "T",
+        "task_type": "E",
+        "brief_id": "E1"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 3,
+        "condition": "T",
+        "task_type": "S",
+        "brief_id": "S1"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 1,
+        "condition": "THF",
+        "task_type": "E",
+        "brief_id": "E3"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 2,
+        "condition": "THF",
+        "task_type": "S",
+        "brief_id": "S3"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 3,
+        "condition": "THF",
+        "task_type": "K",
+        "brief_id": "K3"
+      }
+    ]
+  },
+  {
+    "template_id": "order-TH-T-THF-rotation-1",
+    "condition_order": [
+      "TH",
+      "T",
+      "THF"
+    ],
+    "variant": 1,
+    "trials": [
+      {
+        "block_index": 1,
+        "position_in_block": 1,
+        "condition": "TH",
+        "task_type": "K",
+        "brief_id": "K3"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 2,
+        "condition": "TH",
+        "task_type": "E",
+        "brief_id": "E3"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 3,
+        "condition": "TH",
+        "task_type": "S",
+        "brief_id": "S3"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 1,
+        "condition": "T",
+        "task_type": "E",
+        "brief_id": "E2"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 2,
+        "condition": "T",
+        "task_type": "S",
+        "brief_id": "S2"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 3,
+        "condition": "T",
+        "task_type": "K",
+        "brief_id": "K2"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 1,
+        "condition": "THF",
+        "task_type": "S",
+        "brief_id": "S1"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 2,
+        "condition": "THF",
+        "task_type": "K",
+        "brief_id": "K1"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 3,
+        "condition": "THF",
+        "task_type": "E",
+        "brief_id": "E1"
+      }
+    ]
+  },
+  {
+    "template_id": "order-TH-T-THF-rotation-2",
+    "condition_order": [
+      "TH",
+      "T",
+      "THF"
+    ],
+    "variant": 2,
+    "trials": [
+      {
+        "block_index": 1,
+        "position_in_block": 1,
+        "condition": "TH",
+        "task_type": "E",
+        "brief_id": "E1"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 2,
+        "condition": "TH",
+        "task_type": "S",
+        "brief_id": "S1"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 3,
+        "condition": "TH",
+        "task_type": "K",
+        "brief_id": "K1"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 1,
+        "condition": "T",
+        "task_type": "S",
+        "brief_id": "S3"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 2,
+        "condition": "T",
+        "task_type": "K",
+        "brief_id": "K3"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 3,
+        "condition": "T",
+        "task_type": "E",
+        "brief_id": "E3"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 1,
+        "condition": "THF",
+        "task_type": "K",
+        "brief_id": "K2"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 2,
+        "condition": "THF",
+        "task_type": "E",
+        "brief_id": "E2"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 3,
+        "condition": "THF",
+        "task_type": "S",
+        "brief_id": "S2"
+      }
+    ]
+  },
+  {
+    "template_id": "order-TH-THF-T-rotation-0",
+    "condition_order": [
+      "TH",
+      "THF",
+      "T"
+    ],
+    "variant": 0,
+    "trials": [
+      {
+        "block_index": 1,
+        "position_in_block": 1,
+        "condition": "TH",
+        "task_type": "S",
+        "brief_id": "S2"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 2,
+        "condition": "TH",
+        "task_type": "K",
+        "brief_id": "K2"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 3,
+        "condition": "TH",
+        "task_type": "E",
+        "brief_id": "E2"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 1,
+        "condition": "THF",
+        "task_type": "K",
+        "brief_id": "K3"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 2,
+        "condition": "THF",
+        "task_type": "E",
+        "brief_id": "E3"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 3,
+        "condition": "THF",
+        "task_type": "S",
+        "brief_id": "S3"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 1,
+        "condition": "T",
+        "task_type": "E",
+        "brief_id": "E1"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 2,
+        "condition": "T",
+        "task_type": "S",
+        "brief_id": "S1"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 3,
+        "condition": "T",
+        "task_type": "K",
+        "brief_id": "K1"
+      }
+    ]
+  },
+  {
+    "template_id": "order-TH-THF-T-rotation-1",
+    "condition_order": [
+      "TH",
+      "THF",
+      "T"
+    ],
+    "variant": 1,
+    "trials": [
+      {
+        "block_index": 1,
+        "position_in_block": 1,
+        "condition": "TH",
+        "task_type": "K",
+        "brief_id": "K3"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 2,
+        "condition": "TH",
+        "task_type": "E",
+        "brief_id": "E3"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 3,
+        "condition": "TH",
+        "task_type": "S",
+        "brief_id": "S3"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 1,
+        "condition": "THF",
+        "task_type": "E",
+        "brief_id": "E1"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 2,
+        "condition": "THF",
+        "task_type": "S",
+        "brief_id": "S1"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 3,
+        "condition": "THF",
+        "task_type": "K",
+        "brief_id": "K1"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 1,
+        "condition": "T",
+        "task_type": "S",
+        "brief_id": "S2"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 2,
+        "condition": "T",
+        "task_type": "K",
+        "brief_id": "K2"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 3,
+        "condition": "T",
+        "task_type": "E",
+        "brief_id": "E2"
+      }
+    ]
+  },
+  {
+    "template_id": "order-TH-THF-T-rotation-2",
+    "condition_order": [
+      "TH",
+      "THF",
+      "T"
+    ],
+    "variant": 2,
+    "trials": [
+      {
+        "block_index": 1,
+        "position_in_block": 1,
+        "condition": "TH",
+        "task_type": "E",
+        "brief_id": "E1"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 2,
+        "condition": "TH",
+        "task_type": "S",
+        "brief_id": "S1"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 3,
+        "condition": "TH",
+        "task_type": "K",
+        "brief_id": "K1"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 1,
+        "condition": "THF",
+        "task_type": "S",
+        "brief_id": "S2"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 2,
+        "condition": "THF",
+        "task_type": "K",
+        "brief_id": "K2"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 3,
+        "condition": "THF",
+        "task_type": "E",
+        "brief_id": "E2"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 1,
+        "condition": "T",
+        "task_type": "K",
+        "brief_id": "K3"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 2,
+        "condition": "T",
+        "task_type": "E",
+        "brief_id": "E3"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 3,
+        "condition": "T",
+        "task_type": "S",
+        "brief_id": "S3"
+      }
+    ]
+  },
+  {
+    "template_id": "order-THF-T-TH-rotation-0",
+    "condition_order": [
+      "THF",
+      "T",
+      "TH"
+    ],
+    "variant": 0,
+    "trials": [
+      {
+        "block_index": 1,
+        "position_in_block": 1,
+        "condition": "THF",
+        "task_type": "S",
+        "brief_id": "S3"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 2,
+        "condition": "THF",
+        "task_type": "K",
+        "brief_id": "K3"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 3,
+        "condition": "THF",
+        "task_type": "E",
+        "brief_id": "E3"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 1,
+        "condition": "T",
+        "task_type": "K",
+        "brief_id": "K1"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 2,
+        "condition": "T",
+        "task_type": "E",
+        "brief_id": "E1"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 3,
+        "condition": "T",
+        "task_type": "S",
+        "brief_id": "S1"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 1,
+        "condition": "TH",
+        "task_type": "E",
+        "brief_id": "E2"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 2,
+        "condition": "TH",
+        "task_type": "S",
+        "brief_id": "S2"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 3,
+        "condition": "TH",
+        "task_type": "K",
+        "brief_id": "K2"
+      }
+    ]
+  },
+  {
+    "template_id": "order-THF-T-TH-rotation-1",
+    "condition_order": [
+      "THF",
+      "T",
+      "TH"
+    ],
+    "variant": 1,
+    "trials": [
+      {
+        "block_index": 1,
+        "position_in_block": 1,
+        "condition": "THF",
+        "task_type": "K",
+        "brief_id": "K1"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 2,
+        "condition": "THF",
+        "task_type": "E",
+        "brief_id": "E1"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 3,
+        "condition": "THF",
+        "task_type": "S",
+        "brief_id": "S1"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 1,
+        "condition": "T",
+        "task_type": "E",
+        "brief_id": "E2"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 2,
+        "condition": "T",
+        "task_type": "S",
+        "brief_id": "S2"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 3,
+        "condition": "T",
+        "task_type": "K",
+        "brief_id": "K2"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 1,
+        "condition": "TH",
+        "task_type": "S",
+        "brief_id": "S3"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 2,
+        "condition": "TH",
+        "task_type": "K",
+        "brief_id": "K3"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 3,
+        "condition": "TH",
+        "task_type": "E",
+        "brief_id": "E3"
+      }
+    ]
+  },
+  {
+    "template_id": "order-THF-T-TH-rotation-2",
+    "condition_order": [
+      "THF",
+      "T",
+      "TH"
+    ],
+    "variant": 2,
+    "trials": [
+      {
+        "block_index": 1,
+        "position_in_block": 1,
+        "condition": "THF",
+        "task_type": "E",
+        "brief_id": "E2"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 2,
+        "condition": "THF",
+        "task_type": "S",
+        "brief_id": "S2"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 3,
+        "condition": "THF",
+        "task_type": "K",
+        "brief_id": "K2"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 1,
+        "condition": "T",
+        "task_type": "S",
+        "brief_id": "S3"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 2,
+        "condition": "T",
+        "task_type": "K",
+        "brief_id": "K3"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 3,
+        "condition": "T",
+        "task_type": "E",
+        "brief_id": "E3"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 1,
+        "condition": "TH",
+        "task_type": "K",
+        "brief_id": "K1"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 2,
+        "condition": "TH",
+        "task_type": "E",
+        "brief_id": "E1"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 3,
+        "condition": "TH",
+        "task_type": "S",
+        "brief_id": "S1"
+      }
+    ]
+  },
+  {
+    "template_id": "order-THF-TH-T-rotation-0",
+    "condition_order": [
+      "THF",
+      "TH",
+      "T"
+    ],
+    "variant": 0,
+    "trials": [
+      {
+        "block_index": 1,
+        "position_in_block": 1,
+        "condition": "THF",
+        "task_type": "S",
+        "brief_id": "S3"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 2,
+        "condition": "THF",
+        "task_type": "K",
+        "brief_id": "K3"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 3,
+        "condition": "THF",
+        "task_type": "E",
+        "brief_id": "E3"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 1,
+        "condition": "TH",
+        "task_type": "K",
+        "brief_id": "K2"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 2,
+        "condition": "TH",
+        "task_type": "E",
+        "brief_id": "E2"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 3,
+        "condition": "TH",
+        "task_type": "S",
+        "brief_id": "S2"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 1,
+        "condition": "T",
+        "task_type": "E",
+        "brief_id": "E1"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 2,
+        "condition": "T",
+        "task_type": "S",
+        "brief_id": "S1"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 3,
+        "condition": "T",
+        "task_type": "K",
+        "brief_id": "K1"
+      }
+    ]
+  },
+  {
+    "template_id": "order-THF-TH-T-rotation-1",
+    "condition_order": [
+      "THF",
+      "TH",
+      "T"
+    ],
+    "variant": 1,
+    "trials": [
+      {
+        "block_index": 1,
+        "position_in_block": 1,
+        "condition": "THF",
+        "task_type": "K",
+        "brief_id": "K1"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 2,
+        "condition": "THF",
+        "task_type": "E",
+        "brief_id": "E1"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 3,
+        "condition": "THF",
+        "task_type": "S",
+        "brief_id": "S1"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 1,
+        "condition": "TH",
+        "task_type": "E",
+        "brief_id": "E3"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 2,
+        "condition": "TH",
+        "task_type": "S",
+        "brief_id": "S3"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 3,
+        "condition": "TH",
+        "task_type": "K",
+        "brief_id": "K3"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 1,
+        "condition": "T",
+        "task_type": "S",
+        "brief_id": "S2"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 2,
+        "condition": "T",
+        "task_type": "K",
+        "brief_id": "K2"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 3,
+        "condition": "T",
+        "task_type": "E",
+        "brief_id": "E2"
+      }
+    ]
+  },
+  {
+    "template_id": "order-THF-TH-T-rotation-2",
+    "condition_order": [
+      "THF",
+      "TH",
+      "T"
+    ],
+    "variant": 2,
+    "trials": [
+      {
+        "block_index": 1,
+        "position_in_block": 1,
+        "condition": "THF",
+        "task_type": "E",
+        "brief_id": "E2"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 2,
+        "condition": "THF",
+        "task_type": "S",
+        "brief_id": "S2"
+      },
+      {
+        "block_index": 1,
+        "position_in_block": 3,
+        "condition": "THF",
+        "task_type": "K",
+        "brief_id": "K2"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 1,
+        "condition": "TH",
+        "task_type": "S",
+        "brief_id": "S1"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 2,
+        "condition": "TH",
+        "task_type": "K",
+        "brief_id": "K1"
+      },
+      {
+        "block_index": 2,
+        "position_in_block": 3,
+        "condition": "TH",
+        "task_type": "E",
+        "brief_id": "E1"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 1,
+        "condition": "T",
+        "task_type": "K",
+        "brief_id": "K3"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 2,
+        "condition": "T",
+        "task_type": "E",
+        "brief_id": "E3"
+      },
+      {
+        "block_index": 3,
+        "position_in_block": 3,
+        "condition": "T",
+        "task_type": "S",
+        "brief_id": "S3"
+      }
+    ]
+  }
+]
