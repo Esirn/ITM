@@ -46,3 +46,7 @@ python scripts/restore_git_archive_snapshots.py --apply
 6. 最新交接/证据索引、投稿推进和原始三任务书。
 
 各提交只纳入所属文件，完整本地产物不移动。完成后核查工作区、暂存区、忽略命中、SHA与提交范围；论文LaTeX不在本轮改动范围。
+
+## 2026-11-23 六份重复采样计划
+
+`protocol/tochi_sensor_repeats_20261105_v1/` 下六个训练种子与采样种子组合各有一份约 250 MiB 的冻结计划。仓库在各组合原目录保存对应的 `plan.json.gz`，首次归档时逐份核对了解压数据和原文件的 SHA-256。已有工作区继续使用原 `plan.json`。新检出需要运行旧协议时，在相应种子组合目录执行 `gzip -dk plan.json.gz` 即可恢复原始字节。

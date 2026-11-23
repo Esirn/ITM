@@ -32,3 +32,10 @@ checkpoints/
 !/docs/itm_rework/method/training_sufficiency_run_20261008_v1/code/run_mdm_training_sufficiency_bounded.py
 !/docs/itm_rework/method/training_sufficiency_run_20261008_v1/code/test_mdm_training_sufficiency.py
 !/docs/itm_rework/method/training_sufficiency_run_20261008_v2/code_before_native_fix/mdm_training_sufficiency.py
+
+# Local execution artifacts and exact JSON counterparts of the six gzip archives.
+/docs/itm_rework/protocol/**/*.pt
+/docs/itm_rework/protocol/**/*.log
+/docs/itm_rework/protocol/**/*.pid
+/docs/itm_rework/protocol/tochi_sensor_repeats_20261105_v1/2026101[234]-2026111[34]/plan.json
+/playground/**/profile/
