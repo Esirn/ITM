@@ -1,0 +1,27 @@
+{
+  "version": "sensor-representation-visualization-20261103-v1",
+  "source": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/sensor-representation-audit-20261103-v1/numeric_delivery.json",
+    "sha256": "eaf1f531adc8ba7c905bb5931c6fe7fb910f2a0e041bd9856638119607dea9ce"
+  },
+  "expected_artifacts": [
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/sensor-representation-20261103.html",
+      "sha256": "7d39b25136327834a4db065efccec369327bd71261527c0575973b2bab262d32"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/sensor-representation-20261103.js",
+      "sha256": "19f57c540fb00e6c054c61c84429149ecf6e67c3b51c3c6873b88023f3569820"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/review-geometry.js",
+      "sha256": "84b2c8f59d29383ce8ef9ad0d5905e8c5bc413d4c8ba3db3179a7df38d921345"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/check_sensor_representation_20261103.cjs",
+      "sha256": "6f701c942bcc29fa0a3d77f9bef8ffdca4cecce5190b4cef8803bd7103f75cdd"
+    }
+  ],
+  "model_generations": 0,
+  "training_updates": 0
+}

@@ -1,0 +1,1528 @@
+{
+  "version": "publication-direct-text-edits-20261102-v2",
+  "edit_plan": {
+    "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_text_edits_20261020_v1/plan.json",
+    "sha256": "a6d2b6883ecf8ba8443803a43ac9f43de9042e6fc9066d387cd4d56c8b9823f0"
+  },
+  "training_plan": {
+    "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_direct_formal_20261016_v1/plan.json",
+    "sha256": "ed97504b00d2cbed96e3c2361b5d746fe95acdcacb37bc5b89092d006038f418"
+  },
+  "examples": [
+    {
+      "motion_id": "000382",
+      "caption": "a person standing in place claps their hands and then places arms back down at their sides.",
+      "caption_index": 0,
+      "frames": 94,
+      "source_group_id": "AMASS/BMLmovi/Subject_59_F_MoSh/Subject_59_F_20_poses.npz",
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/000382.npz",
+        "sha256": "c56505984b50db7a776d6c763b082f923692b26388e03e365cafebee16cddffe"
+      },
+      "caption_source": {
+        "path": "/home/a200/0proj/datasets/all/texts/000382.txt",
+        "sha256": "7bbe4f6366e2f5ae9ef18b7bd1e59c4cf149b4303dc274aa261785b2dfdb200e"
+      },
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "stand/VERB",
+        "in/ADP",
+        "place/NOUN",
+        "clap/NOUN",
+        "their/DET",
+        "hand/NOUN",
+        "and/CCONJ",
+        "then/ADV",
+        "place/VERB",
+        "arm/NOUN",
+        "back/ADV",
+        "down/ADV",
+        "at/ADP",
+        "their/DET",
+        "side/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "caption_length": 19,
+      "original_token_count": 17,
+      "acceleration_RMS_m_s2": 0.1887594894671099,
+      "orientation_RMS_from_initial_deg": 2.7159951781005107,
+      "normalized_reference_distance_RMS": 0.043993964744370374,
+      "semantic_review": "original_B0_coarse_review",
+      "input_compatibility": {
+        "root_XZ_excursion_from_start_m": 0.014314557425677776,
+        "root_height_range_m": 0.008031964302062988,
+        "minimum_root_height_m": 0.9205217957496643
+      }
+    },
+    {
+      "motion_id": "003839",
+      "caption": "the hands are met at the middle of the waist shaking and go back down to the side of the body.",
+      "caption_index": 0,
+      "frames": 66,
+      "source_group_id": "AMASS/BMLmovi/Subject_9_F_MoSh/Subject_9_F_17_poses.npz",
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/003839.npz",
+        "sha256": "6a0625ef9a17addc760241f19064a72159b6f4df8cbd05f79259e2eaf24613fa"
+      },
+      "caption_source": {
+        "path": "/home/a200/0proj/datasets/all/texts/003839.txt",
+        "sha256": "c01bd22e427df5a75dddcf4b80dda33788bbec137fb2ffad24b6c3c8aafe86bf"
+      },
+      "tokens": [
+        "sos/OTHER",
+        "the/DET",
+        "hand/NOUN",
+        "are/AUX",
+        "meet/VERB",
+        "at/ADP",
+        "the/DET",
+        "middle/NOUN",
+        "of/ADP",
+        "the/DET",
+        "waist/NOUN",
+        "shaking/NOUN",
+        "and/CCONJ",
+        "go/VERB",
+        "back/ADV",
+        "down/ADV",
+        "to/ADP",
+        "the/DET",
+        "side/NOUN",
+        "of/ADP",
+        "the/DET",
+        "eos/OTHER"
+      ],
+      "caption_length": 22,
+      "original_token_count": 21,
+      "acceleration_RMS_m_s2": 0.2652982843017471,
+      "orientation_RMS_from_initial_deg": 5.752948507559577,
+      "normalized_reference_distance_RMS": 0.06895454958846219,
+      "semantic_review": "pending_review_dataset_annotation",
+      "input_compatibility": {
+        "root_XZ_excursion_from_start_m": 0.016015151515603065,
+        "root_height_range_m": 0.0033725500106811523,
+        "minimum_root_height_m": 1.0360820293426514
+      }
+    },
+    {
+      "motion_id": "005212",
+      "caption": "a person claps his hands in front of his chest.",
+      "caption_index": 0,
+      "frames": 81,
+      "source_group_id": "AMASS/BMLmovi/Subject_71_F_MoSh/Subject_71_F_8_poses.npz",
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/005212.npz",
+        "sha256": "61f551d2de23ab14a3a4c25347b47905be6de22376d4a39acdc542429623b1f0"
+      },
+      "caption_source": {
+        "path": "/home/a200/0proj/datasets/all/texts/005212.txt",
+        "sha256": "21800f8a2a2f2e85ba7854c1318681ba541c528e90a7cd91de15c4a92415da95"
+      },
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "clap/VERB",
+        "his/DET",
+        "hand/NOUN",
+        "in/ADP",
+        "front/NOUN",
+        "of/ADP",
+        "his/DET",
+        "chest/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "caption_length": 12,
+      "original_token_count": 10,
+      "acceleration_RMS_m_s2": 0.2092230796642659,
+      "orientation_RMS_from_initial_deg": 3.1299945035241343,
+      "normalized_reference_distance_RMS": 0.048847420089527124,
+      "semantic_review": "pending_review_dataset_annotation",
+      "input_compatibility": {
+        "root_XZ_excursion_from_start_m": 0.02245510183274746,
+        "root_height_range_m": 0.006333112716674805,
+        "minimum_root_height_m": 0.9213612675666809
+      }
+    },
+    {
+      "motion_id": "007645",
+      "caption": "a person stands in a t-pose",
+      "caption_index": 0,
+      "frames": 59,
+      "source_group_id": "AMASS/ACCAD/Male2General_c3d/male2 Calibration_poses.npz",
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/007645.npz",
+        "sha256": "c3324c52f72684cfd6b8240d476e30dfeb2bfca918099d51163faeadbb477cf0"
+      },
+      "caption_source": {
+        "path": "/home/a200/0proj/datasets/all/texts/007645.txt",
+        "sha256": "2cd862409a01020c936655a3a0d064ee0daad3e84b04ec9f1a39e8bdd3be0a26"
+      },
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "stand/VERB",
+        "in/ADP",
+        "a/DET",
+        "tpose/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "caption_length": 8,
+      "original_token_count": 6,
+      "acceleration_RMS_m_s2": 0.16907285368404348,
+      "orientation_RMS_from_initial_deg": 4.61563226828323,
+      "normalized_reference_distance_RMS": 0.048273264382079066,
+      "semantic_review": "pending_review_dataset_annotation",
+      "input_compatibility": {
+        "root_XZ_excursion_from_start_m": 0.006099669262766838,
+        "root_height_range_m": 0.0009505152702331543,
+        "minimum_root_height_m": 0.9466312527656555
+      }
+    },
+    {
+      "motion_id": "007770",
+      "caption": "a person folds his arms in front of him.",
+      "caption_index": 1,
+      "frames": 58,
+      "source_group_id": "AMASS/BMLmovi/Subject_24_F_MoSh/Subject_24_F_3_poses.npz",
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/007770.npz",
+        "sha256": "da22d379d7cbdd8ba37775ee93a9d971e9b90a5218f4f875e02bd968f434ed6c"
+      },
+      "caption_source": {
+        "path": "/home/a200/0proj/datasets/all/texts/007770.txt",
+        "sha256": "55fc6997e8af28513dd7e00ee41a068847e53489f65130a71a7f2376f823b90e"
+      },
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "fold/VERB",
+        "his/DET",
+        "arm/NOUN",
+        "in/ADP",
+        "front/NOUN",
+        "of/ADP",
+        "him/PRON",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "caption_length": 11,
+      "original_token_count": 9,
+      "acceleration_RMS_m_s2": 0.22811596310322255,
+      "orientation_RMS_from_initial_deg": 3.5611070652913317,
+      "normalized_reference_distance_RMS": 0.05458559688591069,
+      "semantic_review": "pending_review_dataset_annotation",
+      "input_compatibility": {
+        "root_XZ_excursion_from_start_m": 0.031225183978676796,
+        "root_height_range_m": 0.009550034999847412,
+        "minimum_root_height_m": 0.9873718023300171
+      }
+    },
+    {
+      "motion_id": "008496",
+      "caption": "a person raise both their hands and claps.",
+      "caption_index": 0,
+      "frames": 78,
+      "source_group_id": "AMASS/BMLmovi/Subject_70_F_MoSh/Subject_70_F_16_poses.npz",
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/008496.npz",
+        "sha256": "710292e118c17ce926069fee9dceaa5781afe8c32f2b273e84feda16bfde6c2d"
+      },
+      "caption_source": {
+        "path": "/home/a200/0proj/datasets/all/texts/008496.txt",
+        "sha256": "49abd988155183424e405833da89aa9b2bd835922d73d731f23ce17138c16179"
+      },
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "raise/VERB",
+        "both/CCONJ",
+        "their/DET",
+        "hand/NOUN",
+        "and/CCONJ",
+        "clap/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "caption_length": 10,
+      "original_token_count": 8,
+      "acceleration_RMS_m_s2": 0.18150483764267963,
+      "orientation_RMS_from_initial_deg": 4.928096686444849,
+      "normalized_reference_distance_RMS": 0.05191609912424908,
+      "semantic_review": "pending_review_dataset_annotation",
+      "input_compatibility": {
+        "root_XZ_excursion_from_start_m": 0.017384933307766914,
+        "root_height_range_m": 0.00325930118560791,
+        "minimum_root_height_m": 0.9078684449195862
+      }
+    },
+    {
+      "motion_id": "010165",
+      "caption": "a figure stretches their biceps and shoulders by crossing one arm over the other",
+      "caption_index": 0,
+      "frames": 92,
+      "source_group_id": "AMASS/BMLmovi/Subject_82_F_MoSh/Subject_82_F_1_poses.npz",
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/010165.npz",
+        "sha256": "1be06def0913dc42e07b91149dd2f6f6c1e6f1ad7aee6305c1c3d0ddda0ef0d4"
+      },
+      "caption_source": {
+        "path": "/home/a200/0proj/datasets/all/texts/010165.txt",
+        "sha256": "41de8a1783e33a303dcab3477f619f64462e966ee24c490a2c9ad2db79abc575"
+      },
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "figure/NOUN",
+        "stretch/VERB",
+        "their/DET",
+        "bicep/NOUN",
+        "and/CCONJ",
+        "shoulder/NOUN",
+        "by/ADP",
+        "cross/VERB",
+        "one/NUM",
+        "arm/NOUN",
+        "over/ADP",
+        "the/DET",
+        "other/ADJ",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "caption_length": 16,
+      "original_token_count": 14,
+      "acceleration_RMS_m_s2": 0.20960019388978568,
+      "orientation_RMS_from_initial_deg": 8.77716005161804,
+      "normalized_reference_distance_RMS": 0.07699570686552774,
+      "semantic_review": "not_visually_certified_dataset_annotation",
+      "input_compatibility": {
+        "root_XZ_excursion_from_start_m": 0.015158222988247871,
+        "root_height_range_m": 0.012294888496398926,
+        "minimum_root_height_m": 1.019952416419983
+      }
+    },
+    {
+      "motion_id": "011698",
+      "caption": "a person starts with arms crossed then drops them to their sides.",
+      "caption_index": 0,
+      "frames": 53,
+      "source_group_id": "AMASS/BMLmovi/Subject_33_F_MoSh/Subject_33_F_4_poses.npz",
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/011698.npz",
+        "sha256": "e6ff0c31509adf9559b896ff0412dcc5b928b44de062424bf545722e42648e77"
+      },
+      "caption_source": {
+        "path": "/home/a200/0proj/datasets/all/texts/011698.txt",
+        "sha256": "c2deeb61ff2afdf44df66cc78714bdac443ff5d4a2295b54adcdf5cc2537456c"
+      },
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "start/VERB",
+        "with/ADP",
+        "arm/NOUN",
+        "cross/VERB",
+        "then/ADV",
+        "drop/VERB",
+        "them/PRON",
+        "to/ADP",
+        "their/DET",
+        "side/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "caption_length": 14,
+      "original_token_count": 12,
+      "acceleration_RMS_m_s2": 0.22879261454546337,
+      "orientation_RMS_from_initial_deg": 4.114978181538648,
+      "normalized_reference_distance_RMS": 0.056958932533671416,
+      "semantic_review": "pending_review_dataset_annotation",
+      "input_compatibility": {
+        "root_XZ_excursion_from_start_m": 0.023874470964074135,
+        "root_height_range_m": 0.002860546112060547,
+        "minimum_root_height_m": 0.9595617651939392
+      }
+    }
+  ],
+  "prompts": [
+    {
+      "variant": "clap",
+      "caption": "a person claps his hands in front of his chest.",
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "clap/VERB",
+        "his/DET",
+        "hand/NOUN",
+        "in/ADP",
+        "front/NOUN",
+        "of/ADP",
+        "his/DET",
+        "chest/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "caption_length": 12,
+      "original_token_count": 10,
+      "annotation": {
+        "path": "/home/a200/0proj/datasets/all/texts/005212.txt",
+        "sha256": "21800f8a2a2f2e85ba7854c1318681ba541c528e90a7cd91de15c4a92415da95"
+      },
+      "original_motion_id": "005212"
+    },
+    {
+      "variant": "wave",
+      "caption": "a person waves with right hand.",
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "wave/VERB",
+        "with/ADP",
+        "right/ADJ",
+        "hand/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "caption_length": 8,
+      "original_token_count": 6,
+      "annotation": {
+        "path": "/home/a200/0proj/datasets/all/texts/004731.txt",
+        "sha256": "ea85996111f45e804c65f3b94f3b084e6a9dc1aaefe5903f34079c0e51c6b083"
+      },
+      "original_motion_id": "004731"
+    },
+    {
+      "variant": "tpose",
+      "caption": "a person stands in a t-pose",
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "stand/VERB",
+        "in/ADP",
+        "a/DET",
+        "tpose/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "caption_length": 8,
+      "original_token_count": 6,
+      "annotation": {
+        "path": "/home/a200/0proj/datasets/all/texts/007645.txt",
+        "sha256": "2cd862409a01020c936655a3a0d064ee0daad3e84b04ec9f1a39e8bdd3be0a26"
+      },
+      "original_motion_id": "007645"
+    }
+  ],
+  "models": [
+    {
+      "arm": "simple_text_imu",
+      "training_seed": 20261012,
+      "sampling_seed": 0,
+      "id": "simple_text_imu-20261012-0",
+      "checkpoint": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/checkpoints/simple_text_imu/8000.pt",
+        "sha256": "4762a6a250c3103248f203e8448839ee17cb2484e4cb7c81f1c0db9367603c17"
+      },
+      "originals": {
+        "000382": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/000382.npz",
+          "sha256": "d4bdac9e278b56d9dfca7b744500b34253bac425dc627cb07c340bea38e38606"
+        },
+        "003839": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/003839.npz",
+          "sha256": "25e1913b4e6de32b43b45544f5d3459419448a88b7a22db52a091f8a48b1f765"
+        },
+        "005212": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/005212.npz",
+          "sha256": "83e0c6e5b8b11932d204e1a8ff1c57b1834b13600c6406b000b1fadb4a2730b4"
+        },
+        "007645": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/007645.npz",
+          "sha256": "01e0530361c81f0cb6a6595e9293c955edd816c9f03923ff02e4d1ca003d9747"
+        },
+        "007770": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/007770.npz",
+          "sha256": "60a0d380ca6d1fabac6bc61fc88388dabc196d5d281d6cede90c510f6561f79c"
+        },
+        "008496": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/008496.npz",
+          "sha256": "48b186d571dba7e76afb8829010410aeec065d51feb3341216f66cec1e3c8254"
+        },
+        "010165": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/010165.npz",
+          "sha256": "dd2ee411c7c910d0b82dbc65b8a6faa983b5f6810cf02001bc90121762327525"
+        },
+        "011698": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/011698.npz",
+          "sha256": "5c8b3936c2e9bc0359cd88212ad79de222413503aebe952d9cbcba5d1ec1f3b0"
+        }
+      },
+      "parity": {
+        "001539": {
+          "input": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/001539.npz",
+            "sha256": "d011e609aa8df4d6154b4ed9e348b2b4768c776de70ab42b062cb0bc89b0eb37"
+          },
+          "source": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/001539.npz",
+            "sha256": "076e5818555806345d35d55499c5a36c80a70a4eeca0107d658ec83e0c85f1c4"
+          }
+        },
+        "002137": {
+          "input": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/002137.npz",
+            "sha256": "a86b9c62d728c17cfcf3a9bd716eca9950c939561ab2a80ac2193d66b4d430a4"
+          },
+          "source": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/002137.npz",
+            "sha256": "e445a4f40779ee95308434dc14a5986c7f54cca2169b6e2647ba1d00a6160537"
+          }
+        },
+        "014437": {
+          "input": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/014437.npz",
+            "sha256": "3ba20ea8b1af17e56779a4588e297baa060d539b59f19efd96421f1a34775f79"
+          },
+          "source": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/014437.npz",
+            "sha256": "2c166074056f11041aa6002f15fdd7c4836c098212b4d71911ad6ec0ae090a23"
+          }
+        },
+        "012696": {
+          "input": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/012696.npz",
+            "sha256": "30ccd36ba6a7b26b0a1b77e0228dbe2d8790f7941310077e726e846732ea2cc7"
+          },
+          "source": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/012696.npz",
+            "sha256": "872a2909e85285e6fa83b0c14b0f946463b43b1321656d778477122f63482a00"
+          }
+        }
+      }
+    },
+    {
+      "arm": "simple_text_imu",
+      "training_seed": 20261013,
+      "sampling_seed": 0,
+      "id": "simple_text_imu-20261013-0",
+      "checkpoint": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/checkpoints/simple_text_imu/8000.pt",
+        "sha256": "691519c700efbdc434a95dee3345e25dd401ec84a64becb85d5bab562b1ca7aa"
+      },
+      "originals": {
+        "000382": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_text_imu/8000/000382.npz",
+          "sha256": "0a080ae4fcd8771d64750c2aafc8d85711dbe301d8ad7bf33202ff3b9a8fe261"
+        },
+        "003839": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_text_imu/8000/003839.npz",
+          "sha256": "25ea68d539ece3ebc42a1293d4ae528e3bf18513b5f42193802737e62c93fbd0"
+        },
+        "005212": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_text_imu/8000/005212.npz",
+          "sha256": "aa47f29509a942661a9ddaedee1393276655349e8f285a84517cc51b37e6aef0"
+        },
+        "007645": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_text_imu/8000/007645.npz",
+          "sha256": "4f5ed47b32b9be7032001069d632922d66dd824b97ea33818987b80e1e216730"
+        },
+        "007770": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_text_imu/8000/007770.npz",
+          "sha256": "8f4752edcaf8dfde28b948da123b68703eb7625c25c9c3141b37cdcc2f877404"
+        },
+        "008496": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_text_imu/8000/008496.npz",
+          "sha256": "0c32942815b8868c703e73cb22a1da8640efe19afd8517c2ecd2ad0d729ca50c"
+        },
+        "010165": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_text_imu/8000/010165.npz",
+          "sha256": "9a101e1c20f03b02f720743c4d06d595b7914f0eeb9448c4f2372b2d122959fa"
+        },
+        "011698": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_text_imu/8000/011698.npz",
+          "sha256": "8af6d350881cbc03d41f41916c7ed4f6092521881710ccccd9ee917a85339f5e"
+        }
+      },
+      "parity": {
+        "001539": {
+          "input": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/001539.npz",
+            "sha256": "d011e609aa8df4d6154b4ed9e348b2b4768c776de70ab42b062cb0bc89b0eb37"
+          },
+          "source": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_text_imu/8000/001539.npz",
+            "sha256": "8c8f18121c7f886d518dd26b41d7b857a36cf63b33f4ff7a493efd5a8ddb699b"
+          }
+        },
+        "002137": {
+          "input": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/002137.npz",
+            "sha256": "a86b9c62d728c17cfcf3a9bd716eca9950c939561ab2a80ac2193d66b4d430a4"
+          },
+          "source": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_text_imu/8000/002137.npz",
+            "sha256": "a8d38cb0c0e7558ef8eb4008b5496a0849a4d9269f529e9d362396861d5a06ae"
+          }
+        },
+        "014437": {
+          "input": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/014437.npz",
+            "sha256": "3ba20ea8b1af17e56779a4588e297baa060d539b59f19efd96421f1a34775f79"
+          },
+          "source": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_text_imu/8000/014437.npz",
+            "sha256": "21d857d9f83f771dadceb48eb1e01db833b5d77d291c25108036c1df374293f4"
+          }
+        },
+        "012696": {
+          "input": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/012696.npz",
+            "sha256": "30ccd36ba6a7b26b0a1b77e0228dbe2d8790f7941310077e726e846732ea2cc7"
+          },
+          "source": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_text_imu/8000/012696.npz",
+            "sha256": "f644a0963d0a0d92011e9805a1703c47e2564a141d4dd50bd7a557e01a91b90d"
+          }
+        }
+      }
+    },
+    {
+      "arm": "simple_text_imu",
+      "training_seed": 20261014,
+      "sampling_seed": 0,
+      "id": "simple_text_imu-20261014-0",
+      "checkpoint": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/checkpoints/simple_text_imu/8000.pt",
+        "sha256": "db4e56a9a978645191c2c2b02bd662e3a364ec8d4f2682d3f01aa577d7e96b67"
+      },
+      "originals": {
+        "000382": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_text_imu/8000/000382.npz",
+          "sha256": "3aaff3aed8cdfbb59b4be7004ed3ed3a86f080dcdca8859001e3e15a7775a1d1"
+        },
+        "003839": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_text_imu/8000/003839.npz",
+          "sha256": "2f37ec0991a9dd5d24969e70f269b52ebeff1117d234b2461e3d8a57501eecc1"
+        },
+        "005212": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_text_imu/8000/005212.npz",
+          "sha256": "72ddb6bc73325fbfa48e33600ce3cc8cfd89e201a7ac7d7a9a90ff46041a1f4c"
+        },
+        "007645": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_text_imu/8000/007645.npz",
+          "sha256": "fe62ab797fb3c2d3159ce375a43447871e32c82673a268066bae0caeaf532f02"
+        },
+        "007770": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_text_imu/8000/007770.npz",
+          "sha256": "e026f5b6c9365ac19f230988a4b3e7d6a4ecbf1cba9e285ef03c425ee34722be"
+        },
+        "008496": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_text_imu/8000/008496.npz",
+          "sha256": "d3906ab34934383101b8271358632d5cba4407040b0290473b2191b285c88934"
+        },
+        "010165": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_text_imu/8000/010165.npz",
+          "sha256": "73c8cf580e0b9d7e46338b4344150812f221a7a039f2b096d8e3a260cb85aad0"
+        },
+        "011698": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_text_imu/8000/011698.npz",
+          "sha256": "c1c0a0e100ba5b7ec7353c674f85cdccc1722904c52001554d96452cf2c0a7a0"
+        }
+      },
+      "parity": {
+        "001539": {
+          "input": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/001539.npz",
+            "sha256": "d011e609aa8df4d6154b4ed9e348b2b4768c776de70ab42b062cb0bc89b0eb37"
+          },
+          "source": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_text_imu/8000/001539.npz",
+            "sha256": "17282b8172961df2bf423338a2ed3277de48ab0010ec7825f2af54d606299843"
+          }
+        },
+        "002137": {
+          "input": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/002137.npz",
+            "sha256": "a86b9c62d728c17cfcf3a9bd716eca9950c939561ab2a80ac2193d66b4d430a4"
+          },
+          "source": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_text_imu/8000/002137.npz",
+            "sha256": "a6b7aa355e0d6307ae29d25de3e959e4c956e740c0f0a91e592cd74e891652c8"
+          }
+        },
+        "014437": {
+          "input": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/014437.npz",
+            "sha256": "3ba20ea8b1af17e56779a4588e297baa060d539b59f19efd96421f1a34775f79"
+          },
+          "source": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_text_imu/8000/014437.npz",
+            "sha256": "f6b53e12b62cc07925f96d455a63b9a9aa8364bb810d54dab75d02ca1b7b7987"
+          }
+        },
+        "012696": {
+          "input": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/012696.npz",
+            "sha256": "30ccd36ba6a7b26b0a1b77e0228dbe2d8790f7941310077e726e846732ea2cc7"
+          },
+          "source": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_text_imu/8000/012696.npz",
+            "sha256": "4cd706956f0710d0fc7bb29fe53652908295e6814bcc8413dd1185091d0c7791"
+          }
+        }
+      }
+    },
+    {
+      "arm": "simple_imu_only",
+      "training_seed": 20261012,
+      "sampling_seed": 0,
+      "id": "simple_imu_only-20261012-0",
+      "checkpoint": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/checkpoints/simple_imu_only/8000.pt",
+        "sha256": "2891a959b05ace915e0f86dfdf0f0f6ec3d23a4634c2032527d7678b2f2d8d8d"
+      },
+      "originals": {
+        "000382": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/000382.npz",
+          "sha256": "b50367362318b8c4ea7586ec0b5794c8bc3865d230faddbfc1290ee7c5448e46"
+        },
+        "003839": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/003839.npz",
+          "sha256": "ff30ff530fbd02edbed75fb2f925fa400c3ce19323177e8b30788916f7ba98e5"
+        },
+        "005212": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/005212.npz",
+          "sha256": "d66a22f59ac0cb2bf1312310d370ff426be85fd12704c7ee4dabe4baa5a318c9"
+        },
+        "007645": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/007645.npz",
+          "sha256": "fa5ed8862d227f220b4e9c9cccbcc1338da37461326e5bab72d5872a42ef214c"
+        },
+        "007770": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/007770.npz",
+          "sha256": "b842631e9e8536f4a6b24b1f3ee3f74a0447c39ac75ebec8f0d1f3dcfa39baf4"
+        },
+        "008496": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/008496.npz",
+          "sha256": "18ea6905c2530485c45abc942b63d391fe6b04bd6cc5c205755e6a5f8815a0c9"
+        },
+        "010165": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/010165.npz",
+          "sha256": "72c1a14d2c370e47fce54935ef23747540d575905e23b1e261ffd9c3bbfd14db"
+        },
+        "011698": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/011698.npz",
+          "sha256": "5102cacf9a0b11092aa2533d7acb6a8403e6a75d9c27c26ed67464d2703e3b1f"
+        }
+      },
+      "parity": {
+        "001539": {
+          "input": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/001539.npz",
+            "sha256": "d011e609aa8df4d6154b4ed9e348b2b4768c776de70ab42b062cb0bc89b0eb37"
+          },
+          "source": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/001539.npz",
+            "sha256": "2760aeaeddddb0c826f6a51d22961fd6afaeb74c42e9f905cf9456cf1384e821"
+          }
+        },
+        "002137": {
+          "input": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/002137.npz",
+            "sha256": "a86b9c62d728c17cfcf3a9bd716eca9950c939561ab2a80ac2193d66b4d430a4"
+          },
+          "source": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/002137.npz",
+            "sha256": "7fb9605edae067c2845f6fe6824515068292d4690c8f39ce1d205a43a04c5d94"
+          }
+        },
+        "014437": {
+          "input": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/014437.npz",
+            "sha256": "3ba20ea8b1af17e56779a4588e297baa060d539b59f19efd96421f1a34775f79"
+          },
+          "source": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/014437.npz",
+            "sha256": "537c389a238cc829964ab1877ade91094399a9aa9fa5be9de711ce58b70f2780"
+          }
+        },
+        "012696": {
+          "input": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/012696.npz",
+            "sha256": "30ccd36ba6a7b26b0a1b77e0228dbe2d8790f7941310077e726e846732ea2cc7"
+          },
+          "source": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/012696.npz",
+            "sha256": "c9a733d842af985b314f4ff03dd3c411b9d615eaa411afeef921ae5f6dcd0097"
+          }
+        }
+      }
+    },
+    {
+      "arm": "simple_imu_only",
+      "training_seed": 20261013,
+      "sampling_seed": 0,
+      "id": "simple_imu_only-20261013-0",
+      "checkpoint": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/checkpoints/simple_imu_only/8000.pt",
+        "sha256": "f5e589b53d81dcb493a838478745a50dc30f013d08dd1c0a689014d444f2dbb3"
+      },
+      "originals": {
+        "000382": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_imu_only/8000/000382.npz",
+          "sha256": "287befde8fd430df3f6004beaebf252ab997a093e9eb07ef2fd63c6e4f91a699"
+        },
+        "003839": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_imu_only/8000/003839.npz",
+          "sha256": "9c31f4425955f2900c304956d58b114e9e3ad71f13d88dc00aa1bbde848b3826"
+        },
+        "005212": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_imu_only/8000/005212.npz",
+          "sha256": "d2e47dc43343d47bc47d9c104778dad7c7012fc547d4100711e51fc314ab8300"
+        },
+        "007645": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_imu_only/8000/007645.npz",
+          "sha256": "513b2a737fa50f01165d44fb0948d94cb37ca1082e2d4bf99974f626e83f08dd"
+        },
+        "007770": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_imu_only/8000/007770.npz",
+          "sha256": "59159c921fb6de4e2ecee3137586d991be161af6a7fe088dad3de40a7b9a2c59"
+        },
+        "008496": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_imu_only/8000/008496.npz",
+          "sha256": "b34ebe0bc13c4254f99f3c1c644b57cf125892ba8794a5d3cb901683b7280b34"
+        },
+        "010165": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_imu_only/8000/010165.npz",
+          "sha256": "2de7e47ca80116569d9f655949f63348514507c4c665b3873a725739ee5c143e"
+        },
+        "011698": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_imu_only/8000/011698.npz",
+          "sha256": "5a53c46bc78487810270b5f80d3f04c117d3d1eb9d76811432b719b05d685f0c"
+        }
+      },
+      "parity": {
+        "001539": {
+          "input": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/001539.npz",
+            "sha256": "d011e609aa8df4d6154b4ed9e348b2b4768c776de70ab42b062cb0bc89b0eb37"
+          },
+          "source": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_imu_only/8000/001539.npz",
+            "sha256": "765965bc18eac429bab02b9436c9b4ba93afd8a8d02b045acba2d74399051f48"
+          }
+        },
+        "002137": {
+          "input": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/002137.npz",
+            "sha256": "a86b9c62d728c17cfcf3a9bd716eca9950c939561ab2a80ac2193d66b4d430a4"
+          },
+          "source": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_imu_only/8000/002137.npz",
+            "sha256": "8115e9cff80b78a5ce42c6710cae4fda41c8bc925b43d550cd4be0b40aa5f58e"
+          }
+        },
+        "014437": {
+          "input": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/014437.npz",
+            "sha256": "3ba20ea8b1af17e56779a4588e297baa060d539b59f19efd96421f1a34775f79"
+          },
+          "source": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_imu_only/8000/014437.npz",
+            "sha256": "79582f5ac599f3990c47a3a53dffe3f4d5444b79d9b6c4e01e028a9b1d5cc632"
+          }
+        },
+        "012696": {
+          "input": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/012696.npz",
+            "sha256": "30ccd36ba6a7b26b0a1b77e0228dbe2d8790f7941310077e726e846732ea2cc7"
+          },
+          "source": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_imu_only/8000/012696.npz",
+            "sha256": "54e1a02612a193bb1ef987b2734fa49b0750432af69034d2f7ba36e34dd88d55"
+          }
+        }
+      }
+    },
+    {
+      "arm": "simple_imu_only",
+      "training_seed": 20261014,
+      "sampling_seed": 0,
+      "id": "simple_imu_only-20261014-0",
+      "checkpoint": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/checkpoints/simple_imu_only/8000.pt",
+        "sha256": "c2910b75ffef1b36e7cbcd594dde27ced80542fda8b867a290b17c7d974e241f"
+      },
+      "originals": {
+        "000382": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_imu_only/8000/000382.npz",
+          "sha256": "2ecfc825c95ed6405befd532d75c101e0c0d8b5b6e266c5b26cf0d1bdb3ec45b"
+        },
+        "003839": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_imu_only/8000/003839.npz",
+          "sha256": "fb678f5fe7348f7ee5f6f4a0a50dcf2edf482ad534ace26b9979c3f2c2261ebd"
+        },
+        "005212": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_imu_only/8000/005212.npz",
+          "sha256": "2f90d10dd078fac8739a129b993570149b3ebec580b06af5df2f172cde5f76f2"
+        },
+        "007645": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_imu_only/8000/007645.npz",
+          "sha256": "54a2432220ba1820ce9e018d498f269f83ed45dd57d5d572247d84738f224426"
+        },
+        "007770": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_imu_only/8000/007770.npz",
+          "sha256": "8e7e568abf8dcc4752d97034c8bac71fb03a01c45f5aaa0355ab0c08da9c83ae"
+        },
+        "008496": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_imu_only/8000/008496.npz",
+          "sha256": "80c5c77e39d5cfa8e8b62830171a70f66cff9c99e18c93544edcdab6cdf03db1"
+        },
+        "010165": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_imu_only/8000/010165.npz",
+          "sha256": "25020c3afc5cab0f8aa657435567ae055ea4f1dd87bec065a72923b47512e8e1"
+        },
+        "011698": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_imu_only/8000/011698.npz",
+          "sha256": "ea7e42f6140e325f6f758fefdefc16e24d731763a08ceaaa02e76dcb577b4d8a"
+        }
+      },
+      "parity": {
+        "001539": {
+          "input": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/001539.npz",
+            "sha256": "d011e609aa8df4d6154b4ed9e348b2b4768c776de70ab42b062cb0bc89b0eb37"
+          },
+          "source": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_imu_only/8000/001539.npz",
+            "sha256": "55c48398cf18ef7d3bb54e12e04d4a0627126d3301bf79064ba8c09124403f50"
+          }
+        },
+        "002137": {
+          "input": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/002137.npz",
+            "sha256": "a86b9c62d728c17cfcf3a9bd716eca9950c939561ab2a80ac2193d66b4d430a4"
+          },
+          "source": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_imu_only/8000/002137.npz",
+            "sha256": "3bd6b48895660104ea5322d900d911220d56028a7997acfc0e626739c06529dd"
+          }
+        },
+        "014437": {
+          "input": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/014437.npz",
+            "sha256": "3ba20ea8b1af17e56779a4588e297baa060d539b59f19efd96421f1a34775f79"
+          },
+          "source": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_imu_only/8000/014437.npz",
+            "sha256": "12c124c0f3899289595977f7daeefe4a573636a32b32b0d37c1749cf2b5d13a8"
+          }
+        },
+        "012696": {
+          "input": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/012696.npz",
+            "sha256": "30ccd36ba6a7b26b0a1b77e0228dbe2d8790f7941310077e726e846732ea2cc7"
+          },
+          "source": {
+            "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_imu_only/8000/012696.npz",
+            "sha256": "85fd74d1ab4ef0c2d41e68cbbc035788bd5943b7d886ac30eb6934a5643db392"
+          }
+        }
+      }
+    }
+  ],
+  "expected_artifacts": [
+    {
+      "path": "/home/a200/0proj/ITM/scripts/run_publication_direct_text_edits_20261102_v2.py",
+      "sha256": "9188a234297d5e4c38d044378767965075a03fc49751a58c4541c63ce6445141"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_text_edits_20261020_v1/plan.json",
+      "sha256": "a6d2b6883ecf8ba8443803a43ac9f43de9042e6fc9066d387cd4d56c8b9823f0"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_direct_formal_20261016_v1/plan.json",
+      "sha256": "ed97504b00d2cbed96e3c2361b5d746fe95acdcacb37bc5b89092d006038f418"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-text-edits-20261020-v1/completion_delivery.json",
+      "sha256": "34d5a7d7a84423fad4b7f620c49157786011ed83c1309280bbd33b65887b3991"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-text-edits-20261020-v1/live.json",
+      "sha256": "56112f61497d012995253bd71dcc04a0be7cb2f53189c92ca557ab9639b263c7"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/publication_text_edit_metrics.py",
+      "sha256": "c561b4c7f18fb213b930e77beebbfdf9ac143cc31659f9045ff34e1a466020d2"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/run_publication_test_direct_20261023.py",
+      "sha256": "b3893793d25e96d3b019addb41b40435288ba747213a08ae0074630f14e789c9"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/publication_direct_baselines.py",
+      "sha256": "cd63e1002089ec32c49e478ca722da90fd9ed050de02bd324a6932b2257b5343"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/baseline_test_common_20261102.py",
+      "sha256": "18de14f643b889cb57a0619b273b7e4ffbcabdff7921c4558c9bab06e819531e"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/run_publication_injection_full_v2.py",
+      "sha256": "42d14e42ef87438d89c19025760b44f2714f6a0f048a581128e84900e4a3dd00"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/evaluate_head_semantics.py",
+      "sha256": "9d8ff48c641dc2f175da4e9b7db023d460209a55cfc22f183bdc88deb24252c9"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/direct-text-edits-20261102-v2.html",
+      "sha256": "3ec8f74623ee352603913d8ad339f52b9408bb436047d552c0d8c76a34e390fe"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/direct-text-edits-20261102-v2.js",
+      "sha256": "3a62de89609615c674c04b159a00c5b7427564b08b907dd88fc9f886258b6fc3"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/check_direct_text_edits_20261102_v2.cjs",
+      "sha256": "9ff6ac23ad35c0bbba86f54515fb1356ebdac1fcecceb2ed6a567565c2e992fd"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/tests/test_direct_text_edits_20261102.py",
+      "sha256": "e403c0cc4b69f8e838567dc1b4eb8133d660cb7eab598cab5c91cc73713f13b0"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/protocol/direct_text_edit_device_diagnostic_20261102.json",
+      "sha256": "8847b62e6431a101b60fdf23de0f6b940a02e474167a55ec6a5f63a9f653e7c3"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/protocol/direct_text_edit_activation_diagnostic_20261102.json",
+      "sha256": "37fe5b708852654e2e33381c61e907e13d76eba80d969437127b8d68f4baf409"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/checkpoints/simple_text_imu/8000.pt",
+      "sha256": "4762a6a250c3103248f203e8448839ee17cb2484e4cb7c81f1c0db9367603c17"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/000382.npz",
+      "sha256": "d4bdac9e278b56d9dfca7b744500b34253bac425dc627cb07c340bea38e38606"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/003839.npz",
+      "sha256": "25e1913b4e6de32b43b45544f5d3459419448a88b7a22db52a091f8a48b1f765"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/005212.npz",
+      "sha256": "83e0c6e5b8b11932d204e1a8ff1c57b1834b13600c6406b000b1fadb4a2730b4"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/007645.npz",
+      "sha256": "01e0530361c81f0cb6a6595e9293c955edd816c9f03923ff02e4d1ca003d9747"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/007770.npz",
+      "sha256": "60a0d380ca6d1fabac6bc61fc88388dabc196d5d281d6cede90c510f6561f79c"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/008496.npz",
+      "sha256": "48b186d571dba7e76afb8829010410aeec065d51feb3341216f66cec1e3c8254"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/010165.npz",
+      "sha256": "dd2ee411c7c910d0b82dbc65b8a6faa983b5f6810cf02001bc90121762327525"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/011698.npz",
+      "sha256": "5c8b3936c2e9bc0359cd88212ad79de222413503aebe952d9cbcba5d1ec1f3b0"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/001539.npz",
+      "sha256": "d011e609aa8df4d6154b4ed9e348b2b4768c776de70ab42b062cb0bc89b0eb37"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/001539.npz",
+      "sha256": "076e5818555806345d35d55499c5a36c80a70a4eeca0107d658ec83e0c85f1c4"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/002137.npz",
+      "sha256": "a86b9c62d728c17cfcf3a9bd716eca9950c939561ab2a80ac2193d66b4d430a4"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/002137.npz",
+      "sha256": "e445a4f40779ee95308434dc14a5986c7f54cca2169b6e2647ba1d00a6160537"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/014437.npz",
+      "sha256": "3ba20ea8b1af17e56779a4588e297baa060d539b59f19efd96421f1a34775f79"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/014437.npz",
+      "sha256": "2c166074056f11041aa6002f15fdd7c4836c098212b4d71911ad6ec0ae090a23"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/012696.npz",
+      "sha256": "30ccd36ba6a7b26b0a1b77e0228dbe2d8790f7941310077e726e846732ea2cc7"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/012696.npz",
+      "sha256": "872a2909e85285e6fa83b0c14b0f946463b43b1321656d778477122f63482a00"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/checkpoints/simple_text_imu/8000.pt",
+      "sha256": "691519c700efbdc434a95dee3345e25dd401ec84a64becb85d5bab562b1ca7aa"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_text_imu/8000/000382.npz",
+      "sha256": "0a080ae4fcd8771d64750c2aafc8d85711dbe301d8ad7bf33202ff3b9a8fe261"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_text_imu/8000/003839.npz",
+      "sha256": "25ea68d539ece3ebc42a1293d4ae528e3bf18513b5f42193802737e62c93fbd0"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_text_imu/8000/005212.npz",
+      "sha256": "aa47f29509a942661a9ddaedee1393276655349e8f285a84517cc51b37e6aef0"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_text_imu/8000/007645.npz",
+      "sha256": "4f5ed47b32b9be7032001069d632922d66dd824b97ea33818987b80e1e216730"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_text_imu/8000/007770.npz",
+      "sha256": "8f4752edcaf8dfde28b948da123b68703eb7625c25c9c3141b37cdcc2f877404"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_text_imu/8000/008496.npz",
+      "sha256": "0c32942815b8868c703e73cb22a1da8640efe19afd8517c2ecd2ad0d729ca50c"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_text_imu/8000/010165.npz",
+      "sha256": "9a101e1c20f03b02f720743c4d06d595b7914f0eeb9448c4f2372b2d122959fa"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_text_imu/8000/011698.npz",
+      "sha256": "8af6d350881cbc03d41f41916c7ed4f6092521881710ccccd9ee917a85339f5e"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_text_imu/8000/001539.npz",
+      "sha256": "8c8f18121c7f886d518dd26b41d7b857a36cf63b33f4ff7a493efd5a8ddb699b"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_text_imu/8000/002137.npz",
+      "sha256": "a8d38cb0c0e7558ef8eb4008b5496a0849a4d9269f529e9d362396861d5a06ae"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_text_imu/8000/014437.npz",
+      "sha256": "21d857d9f83f771dadceb48eb1e01db833b5d77d291c25108036c1df374293f4"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_text_imu/8000/012696.npz",
+      "sha256": "f644a0963d0a0d92011e9805a1703c47e2564a141d4dd50bd7a557e01a91b90d"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/checkpoints/simple_text_imu/8000.pt",
+      "sha256": "db4e56a9a978645191c2c2b02bd662e3a364ec8d4f2682d3f01aa577d7e96b67"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_text_imu/8000/000382.npz",
+      "sha256": "3aaff3aed8cdfbb59b4be7004ed3ed3a86f080dcdca8859001e3e15a7775a1d1"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_text_imu/8000/003839.npz",
+      "sha256": "2f37ec0991a9dd5d24969e70f269b52ebeff1117d234b2461e3d8a57501eecc1"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_text_imu/8000/005212.npz",
+      "sha256": "72ddb6bc73325fbfa48e33600ce3cc8cfd89e201a7ac7d7a9a90ff46041a1f4c"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_text_imu/8000/007645.npz",
+      "sha256": "fe62ab797fb3c2d3159ce375a43447871e32c82673a268066bae0caeaf532f02"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_text_imu/8000/007770.npz",
+      "sha256": "e026f5b6c9365ac19f230988a4b3e7d6a4ecbf1cba9e285ef03c425ee34722be"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_text_imu/8000/008496.npz",
+      "sha256": "d3906ab34934383101b8271358632d5cba4407040b0290473b2191b285c88934"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_text_imu/8000/010165.npz",
+      "sha256": "73c8cf580e0b9d7e46338b4344150812f221a7a039f2b096d8e3a260cb85aad0"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_text_imu/8000/011698.npz",
+      "sha256": "c1c0a0e100ba5b7ec7353c674f85cdccc1722904c52001554d96452cf2c0a7a0"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_text_imu/8000/001539.npz",
+      "sha256": "17282b8172961df2bf423338a2ed3277de48ab0010ec7825f2af54d606299843"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_text_imu/8000/002137.npz",
+      "sha256": "a6b7aa355e0d6307ae29d25de3e959e4c956e740c0f0a91e592cd74e891652c8"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_text_imu/8000/014437.npz",
+      "sha256": "f6b53e12b62cc07925f96d455a63b9a9aa8364bb810d54dab75d02ca1b7b7987"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_text_imu/8000/012696.npz",
+      "sha256": "4cd706956f0710d0fc7bb29fe53652908295e6814bcc8413dd1185091d0c7791"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/checkpoints/simple_imu_only/8000.pt",
+      "sha256": "2891a959b05ace915e0f86dfdf0f0f6ec3d23a4634c2032527d7678b2f2d8d8d"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/000382.npz",
+      "sha256": "b50367362318b8c4ea7586ec0b5794c8bc3865d230faddbfc1290ee7c5448e46"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/003839.npz",
+      "sha256": "ff30ff530fbd02edbed75fb2f925fa400c3ce19323177e8b30788916f7ba98e5"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/005212.npz",
+      "sha256": "d66a22f59ac0cb2bf1312310d370ff426be85fd12704c7ee4dabe4baa5a318c9"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/007645.npz",
+      "sha256": "fa5ed8862d227f220b4e9c9cccbcc1338da37461326e5bab72d5872a42ef214c"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/007770.npz",
+      "sha256": "b842631e9e8536f4a6b24b1f3ee3f74a0447c39ac75ebec8f0d1f3dcfa39baf4"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/008496.npz",
+      "sha256": "18ea6905c2530485c45abc942b63d391fe6b04bd6cc5c205755e6a5f8815a0c9"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/010165.npz",
+      "sha256": "72c1a14d2c370e47fce54935ef23747540d575905e23b1e261ffd9c3bbfd14db"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/011698.npz",
+      "sha256": "5102cacf9a0b11092aa2533d7acb6a8403e6a75d9c27c26ed67464d2703e3b1f"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/001539.npz",
+      "sha256": "2760aeaeddddb0c826f6a51d22961fd6afaeb74c42e9f905cf9456cf1384e821"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/002137.npz",
+      "sha256": "7fb9605edae067c2845f6fe6824515068292d4690c8f39ce1d205a43a04c5d94"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/014437.npz",
+      "sha256": "537c389a238cc829964ab1877ade91094399a9aa9fa5be9de711ce58b70f2780"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/012696.npz",
+      "sha256": "c9a733d842af985b314f4ff03dd3c411b9d615eaa411afeef921ae5f6dcd0097"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/checkpoints/simple_imu_only/8000.pt",
+      "sha256": "f5e589b53d81dcb493a838478745a50dc30f013d08dd1c0a689014d444f2dbb3"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_imu_only/8000/000382.npz",
+      "sha256": "287befde8fd430df3f6004beaebf252ab997a093e9eb07ef2fd63c6e4f91a699"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_imu_only/8000/003839.npz",
+      "sha256": "9c31f4425955f2900c304956d58b114e9e3ad71f13d88dc00aa1bbde848b3826"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_imu_only/8000/005212.npz",
+      "sha256": "d2e47dc43343d47bc47d9c104778dad7c7012fc547d4100711e51fc314ab8300"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_imu_only/8000/007645.npz",
+      "sha256": "513b2a737fa50f01165d44fb0948d94cb37ca1082e2d4bf99974f626e83f08dd"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_imu_only/8000/007770.npz",
+      "sha256": "59159c921fb6de4e2ecee3137586d991be161af6a7fe088dad3de40a7b9a2c59"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_imu_only/8000/008496.npz",
+      "sha256": "b34ebe0bc13c4254f99f3c1c644b57cf125892ba8794a5d3cb901683b7280b34"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_imu_only/8000/010165.npz",
+      "sha256": "2de7e47ca80116569d9f655949f63348514507c4c665b3873a725739ee5c143e"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_imu_only/8000/011698.npz",
+      "sha256": "5a53c46bc78487810270b5f80d3f04c117d3d1eb9d76811432b719b05d685f0c"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_imu_only/8000/001539.npz",
+      "sha256": "765965bc18eac429bab02b9436c9b4ba93afd8a8d02b045acba2d74399051f48"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_imu_only/8000/002137.npz",
+      "sha256": "8115e9cff80b78a5ce42c6710cae4fda41c8bc925b43d550cd4be0b40aa5f58e"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_imu_only/8000/014437.npz",
+      "sha256": "79582f5ac599f3990c47a3a53dffe3f4d5444b79d9b6c4e01e028a9b1d5cc632"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261013/artifacts/final/simple_imu_only/8000/012696.npz",
+      "sha256": "54e1a02612a193bb1ef987b2734fa49b0750432af69034d2f7ba36e34dd88d55"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/checkpoints/simple_imu_only/8000.pt",
+      "sha256": "c2910b75ffef1b36e7cbcd594dde27ced80542fda8b867a290b17c7d974e241f"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_imu_only/8000/000382.npz",
+      "sha256": "2ecfc825c95ed6405befd532d75c101e0c0d8b5b6e266c5b26cf0d1bdb3ec45b"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_imu_only/8000/003839.npz",
+      "sha256": "fb678f5fe7348f7ee5f6f4a0a50dcf2edf482ad534ace26b9979c3f2c2261ebd"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_imu_only/8000/005212.npz",
+      "sha256": "2f90d10dd078fac8739a129b993570149b3ebec580b06af5df2f172cde5f76f2"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_imu_only/8000/007645.npz",
+      "sha256": "54a2432220ba1820ce9e018d498f269f83ed45dd57d5d572247d84738f224426"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_imu_only/8000/007770.npz",
+      "sha256": "8e7e568abf8dcc4752d97034c8bac71fb03a01c45f5aaa0355ab0c08da9c83ae"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_imu_only/8000/008496.npz",
+      "sha256": "80c5c77e39d5cfa8e8b62830171a70f66cff9c99e18c93544edcdab6cdf03db1"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_imu_only/8000/010165.npz",
+      "sha256": "25020c3afc5cab0f8aa657435567ae055ea4f1dd87bec065a72923b47512e8e1"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_imu_only/8000/011698.npz",
+      "sha256": "ea7e42f6140e325f6f758fefdefc16e24d731763a08ceaaa02e76dcb577b4d8a"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_imu_only/8000/001539.npz",
+      "sha256": "55c48398cf18ef7d3bb54e12e04d4a0627126d3301bf79064ba8c09124403f50"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_imu_only/8000/002137.npz",
+      "sha256": "3bd6b48895660104ea5322d900d911220d56028a7997acfc0e626739c06529dd"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_imu_only/8000/014437.npz",
+      "sha256": "12c124c0f3899289595977f7daeefe4a573636a32b32b0d37c1749cf2b5d13a8"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261014/artifacts/final/simple_imu_only/8000/012696.npz",
+      "sha256": "85fd74d1ab4ef0c2d41e68cbbc035788bd5943b7d886ac30eb6934a5643db392"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_probe_authorized_20261016_v1/20261012/artifacts/text_cache.npz",
+      "sha256": "8fc110419ad2af2ec0d71e7fd6e159531f90507cd6173e8d874450c2149e5bf6"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/dataset.json",
+      "sha256": "dece7f2a7d0180689586eb607462412bd8d2a63b72504a4fc277702f5787333e"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_text_edits_20261020_v1/text_embeddings.npz",
+      "sha256": "42531a59d598784398ce5dcaeb4ce3c9f43619cda7b66322f0595651b0371b3f"
+    },
+    {
+      "path": "/home/a200/0proj/MotionLab/checkpoints/t2m/text_mot_match/model/finest.tar",
+      "sha256": "881e45bea6fb84b15eca6e7cdd75d602b58a72f2038c223ee96ab75d4f684ada"
+    },
+    {
+      "path": "/home/a200/0proj/MotionLab/checkpoints/t2m/Comp_v6_KLD01/meta/mean.npy",
+      "sha256": "0bdb5ba69a3a9e34d71990db15bc535ebc024c8d95ddb5574196f96058faa7d3"
+    },
+    {
+      "path": "/home/a200/0proj/MotionLab/checkpoints/t2m/Comp_v6_KLD01/meta/std.npy",
+      "sha256": "6a5f7d60301c9465972fc225f8ad0ee8f957e7720431189123eb6d15873a9557"
+    },
+    {
+      "path": "/home/a200/0proj/datasets/all/Mean.npy",
+      "sha256": "26e136555dab04c94a129d446c26e6b9939cbf045fbf77bcf5462c1fb5a2001c"
+    },
+    {
+      "path": "/home/a200/0proj/datasets/all/Std.npy",
+      "sha256": "6565a65ed9b31e23c328829a309e1c482be8b85fd23b43d65451a9b19a917f40"
+    },
+    {
+      "path": "/home/a200/0proj/MotionLab/checkpoints/glove/our_vab_data.npy",
+      "sha256": "73ed9b73ee5bc5ab683661c132b9f98fe305672dffdf70ceeac1bc447543d668"
+    },
+    {
+      "path": "/home/a200/0proj/MotionLab/checkpoints/glove/our_vab_words.pkl",
+      "sha256": "fac88da1be6f00d36b72b88c9745c8ac35a94a7bd6ccf1fa3bab380faf8c2e0d"
+    },
+    {
+      "path": "/home/a200/0proj/MotionLab/checkpoints/glove/our_vab_idx.pkl",
+      "sha256": "d85dce83d2c27a92bb94bb51dc1f55a04fcaa328c359d23eccf648e296c16493"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/000382.npz",
+      "sha256": "c56505984b50db7a776d6c763b082f923692b26388e03e365cafebee16cddffe"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/003839.npz",
+      "sha256": "6a0625ef9a17addc760241f19064a72159b6f4df8cbd05f79259e2eaf24613fa"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/005212.npz",
+      "sha256": "61f551d2de23ab14a3a4c25347b47905be6de22376d4a39acdc542429623b1f0"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/007645.npz",
+      "sha256": "c3324c52f72684cfd6b8240d476e30dfeb2bfca918099d51163faeadbb477cf0"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/007770.npz",
+      "sha256": "da22d379d7cbdd8ba37775ee93a9d971e9b90a5218f4f875e02bd968f434ed6c"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/008496.npz",
+      "sha256": "710292e118c17ce926069fee9dceaa5781afe8c32f2b273e84feda16bfde6c2d"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/010165.npz",
+      "sha256": "1be06def0913dc42e07b91149dd2f6f6c1e6f1ad7aee6305c1c3d0ddda0ef0d4"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/011698.npz",
+      "sha256": "e6ff0c31509adf9559b896ff0412dcc5b928b44de062424bf545722e42648e77"
+    }
+  ],
+  "parity_atol": 2e-05,
+  "device_uuid": "GPU-d37bc466-7ddc-4a40-e1e6-952a58d89004",
+  "predecessor_failure": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_text_edits_authorized_20261102_v1/queue_status.json",
+    "sha256": "1fcb68689279895f06ff1848b67a0233b024b3c2598d6c7c7b017b3d4071b8e4"
+  },
+  "runtime_policy": "Use original CUDA fused Transformer for predictions; CPU evaluator/metrics. CUDA fused GELU differs from CPU math in installedTorch2.5.1; no model or tolerance changes.",
+  "budget": {
+    "absolute_seconds": 1200,
+    "cpu_threads": 2,
+    "training_updates": 0,
+    "new_predictions": 66,
+    "first_failure_stop": true,
+    "automatic_failure_retry": false
+  },
+  "human_semantics_passed": false
+}

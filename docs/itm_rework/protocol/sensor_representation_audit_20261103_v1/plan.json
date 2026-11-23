@@ -1,0 +1,817 @@
+{
+  "version": "sensor-representation-audit-20261103-v1",
+  "examples": [
+    {
+      "motion_id": "000382",
+      "split": "val",
+      "source_group_id": "AMASS/BMLmovi/Subject_59_F_MoSh/Subject_59_F_20_poses.npz",
+      "frames": 94,
+      "text": "a person standing in place claps their hands and then places arms back down at their sides.",
+      "caption_index": 0,
+      "retained_existing_pair": true,
+      "semantic_review": "original_B0_coarse_review",
+      "known_annotation_review_required": false,
+      "training_admissible": false,
+      "benchmark_admissible": false,
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/000382.npz",
+        "sha256": "c56505984b50db7a776d6c763b082f923692b26388e03e365cafebee16cddffe"
+      },
+      "source_pair_artifacts": [
+        {
+          "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/000382/caption.txt",
+          "sha256": "7bbe4f6366e2f5ae9ef18b7bd1e59c4cf149b4303dc274aa261785b2dfdb200e"
+        },
+        {
+          "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/000382/imu.npz",
+          "sha256": "6e8e9bccd30727ba74c3221d44e82ca3a83aa285c031e809f77f8f8ae0742498"
+        },
+        {
+          "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/000382/joints.npy",
+          "sha256": "4751463feb449496f369405d2f59525cd5e371e3d80ac57f7982dcd61dce4816"
+        },
+        {
+          "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/000382/joints_with_endpoint.npy",
+          "sha256": "cae3a1a7f8cc0e113a35c0b498bff4b7236e39c761235f13c1375ef8199675f1"
+        },
+        {
+          "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/000382/motion.npy",
+          "sha256": "b564b9123a2fefe20309329e5557b038b379176bd4b8dc0eb6c6e99e4a75882a"
+        },
+        {
+          "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/000382/source_20hz.npz",
+          "sha256": "f8458cc2be5593d0a626fa38358e85a6d04616bae5c5b1b254d1c7ecf5a274ce"
+        },
+        {
+          "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/000382/source_30hz.npz",
+          "sha256": "ba7a544577aa9e2a0f9ac3207265eef20fa492cbb3dc095d593e67b0517dd697"
+        }
+      ],
+      "source_to_canonical_rotation": [
+        [
+          0.999053673335517,
+          0.0,
+          0.04349434210112757
+        ],
+        [
+          0.0,
+          0.9999999999999999,
+          0.0
+        ],
+        [
+          -0.04349434210112757,
+          0.0,
+          0.999053673335517
+        ]
+      ],
+      "source_origin": [
+        0.2991187572479248,
+        -0.10169363021850586,
+        0.1804489940404892
+      ],
+      "source_shape_beta": [
+        0.7251560091972351,
+        -0.07640441507101059,
+        1.1087688207626343,
+        -1.8758831024169922,
+        1.3964413404464722,
+        -0.23976914584636688,
+        -1.8245446681976318,
+        -2.794189214706421,
+        -0.1660415381193161,
+        -0.2909319996833801
+      ],
+      "local_rotation_scope": "local_rotation preserves source convention; canonical_local_rotation applies Q only to root target, neither is an inference input"
+    },
+    {
+      "motion_id": "000807",
+      "split": "val",
+      "source_group_id": "AMASS/BMLmovi/Subject_20_F_MoSh/Subject_20_F_13_poses.npz",
+      "frames": 82,
+      "text": "the man does 3 jumping jacks.",
+      "caption_index": 0,
+      "retained_existing_pair": false,
+      "semantic_review": "pending_review_dataset_annotation",
+      "known_annotation_review_required": false,
+      "training_admissible": false,
+      "benchmark_admissible": false,
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/000807.npz",
+        "sha256": "9ca0f2c34851975d387d7af8c9f01d5403a2f88d5004665752057b68a3f3f9e1"
+      },
+      "source_pair_artifacts": [
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/000807/caption.txt",
+          "sha256": "5054fb78528fb18f3f48019d941637e2e4bb452f65d9ac613ce54210884abefe"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/000807/imu.npz",
+          "sha256": "d2f05e2031319b04315063d716fbd08ecdd8f91f27534b7b5a3aaf4e06290e67"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/000807/joints.npy",
+          "sha256": "4fca756071899aef162256976c6755d46210c86b2e9aa67ad714c3832a489421"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/000807/joints_with_endpoint.npy",
+          "sha256": "02da9ee40d19f3b6e8c15c4a1b1c596b2a8f22242d08f60b434adb7f5a1709ff"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/000807/motion.npy",
+          "sha256": "4e975fe2e3acdc0aa1e24b129cedfad25cda80dabaeea05f68a1296370a89baa"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/000807/source_20hz.npz",
+          "sha256": "3be7242d7ea31ce1f93ac68a64916f5cb46383cd27b8b6bba62440577321ccd9"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/000807/source_30hz.npz",
+          "sha256": "26d382e7dc10fea96880997a2c6290ff439f4c02717af22400c0b37f1ed20367"
+        }
+      ],
+      "source_to_canonical_rotation": [
+        [
+          0.9999358642271076,
+          0.0,
+          0.01132552128546298
+        ],
+        [
+          0.0,
+          0.9999999999999999,
+          0.0
+        ],
+        [
+          -0.01132552128546298,
+          0.0,
+          0.9999358642271076
+        ]
+      ],
+      "source_origin": [
+        0.06397675722837448,
+        -0.04321479797363281,
+        0.3631604015827179
+      ],
+      "source_shape_beta": [
+        1.0689656734466553,
+        0.989212155342102,
+        1.343517780303955,
+        0.8967658281326294,
+        -1.5301755666732788,
+        -0.9867892265319824,
+        0.9679050445556641,
+        -0.36289432644844055,
+        -1.8249545097351074,
+        1.1059255599975586
+      ],
+      "local_rotation_scope": "local_rotation preserves source convention; canonical_local_rotation applies Q only to root target, neither is an inference input"
+    },
+    {
+      "motion_id": "002107",
+      "split": "val",
+      "source_group_id": "AMASS/CMU/136/136_13_poses.npz",
+      "frames": 196,
+      "text": "a person is walking down a path moving slight going towards the left side.",
+      "caption_index": 0,
+      "retained_existing_pair": false,
+      "semantic_review": "pending_review_dataset_annotation",
+      "known_annotation_review_required": false,
+      "training_admissible": false,
+      "benchmark_admissible": false,
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/002107.npz",
+        "sha256": "4c7b579e43126048de097af715a8c0ecb2b8ac089b8d7c6b5efb253757b9cbf1"
+      },
+      "source_pair_artifacts": [
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/002107/caption.txt",
+          "sha256": "9fc8c15151087ca97b0877989256b19fa25050e7e00005cd3c0b8d742214579a"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/002107/imu.npz",
+          "sha256": "6426f0a46ae77103d192c4cca873ccd88a1b659d00eb20b5cb9637dfd5ab6745"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/002107/joints.npy",
+          "sha256": "75cfa26c1442309191a3a51456c1b1d55bf7a0d445e15b552d8b4c29eddf9896"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/002107/joints_with_endpoint.npy",
+          "sha256": "adecd32871243ebbb1859235515bc7014c0523739040c1d674e99e9790497d05"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/002107/motion.npy",
+          "sha256": "8997f489c38cd848920435dcc1b9013d3f1d6bdead2f3d521077cfc52c8d08f1"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/002107/source_20hz.npz",
+          "sha256": "a47918ce25b71b67c795891d2b3a005f8fd7ecc9425a5de2c3cee9a9184d23bd"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/002107/source_30hz.npz",
+          "sha256": "7523fa1ff34dced85fb6f78cf32d65b0497c702f3e929c567b95a85ffc9cff65"
+        }
+      ],
+      "source_to_canonical_rotation": [
+        [
+          0.9988934404195143,
+          -0.0,
+          -0.04703078445939417
+        ],
+        [
+          0.0,
+          0.9999999999999999,
+          -0.0
+        ],
+        [
+          0.04703078445939417,
+          0.0,
+          0.9988934404195143
+        ]
+      ],
+      "source_origin": [
+        -0.32571467757225037,
+        -0.05588710308074951,
+        -3.140014886856079
+      ],
+      "source_shape_beta": [
+        -0.012647259049117565,
+        0.5143020749092102,
+        0.5677230954170227,
+        0.9750750660896301,
+        -1.0774238109588623,
+        0.14092577993869781,
+        0.20662528276443481,
+        -0.37302544713020325,
+        0.8155379295349121,
+        0.026107944548130035
+      ],
+      "local_rotation_scope": "local_rotation preserves source convention; canonical_local_rotation applies Q only to root target, neither is an inference input"
+    },
+    {
+      "motion_id": "002590",
+      "split": "val",
+      "source_group_id": "AMASS/BMLmovi/Subject_23_F_MoSh/Subject_23_F_20_poses.npz",
+      "frames": 140,
+      "text": "a person walks right, then left, then right again, facing perpendicular to their walking dorection and crossing over their feet with each stride.",
+      "caption_index": 0,
+      "retained_existing_pair": false,
+      "semantic_review": "pending_review_dataset_annotation",
+      "known_annotation_review_required": false,
+      "training_admissible": false,
+      "benchmark_admissible": false,
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/002590.npz",
+        "sha256": "57217dffed74cb9ee8d34df8a89659252328efd3bc2e21ddc770bcd5ad582746"
+      },
+      "source_pair_artifacts": [
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/002590/caption.txt",
+          "sha256": "0d2e0938a004008ec000d8af8e246ee33967c6b65554028ee02ef05605dddd43"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/002590/imu.npz",
+          "sha256": "06149f66b98f94e1dcf9f4bdc273b404a43f7e315d2d09bbf6a9f2dab8af6215"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/002590/joints.npy",
+          "sha256": "b094dfa042339c514eee889f781cd1e506fe338e454f6e9e166e2df9e23c8e86"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/002590/joints_with_endpoint.npy",
+          "sha256": "c16590f2abcd173833b60e99de101b67502b4d6b2d7d62d5dfe9c413ead09a50"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/002590/motion.npy",
+          "sha256": "3b988a515548764fcffc6812a1e2a78fb07b8e5de4b5563cb02366f8c6d49467"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/002590/source_20hz.npz",
+          "sha256": "094fd9201fefc251459acda831a8557748e698107ccdf87d4685ae0ca4036c2b"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/002590/source_30hz.npz",
+          "sha256": "e25b1756f405334ed03c7ea3af26e68edea97b989d7e6d2df905b1c6cf3d2133"
+        }
+      ],
+      "source_to_canonical_rotation": [
+        [
+          0.9893247034951955,
+          -0.0,
+          -0.14572793505070794
+        ],
+        [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        [
+          0.14572793505070794,
+          0.0,
+          0.9893247034951955
+        ]
+      ],
+      "source_origin": [
+        0.30319082736968994,
+        -0.047611236572265625,
+        -0.016764147207140923
+      ],
+      "source_shape_beta": [
+        0.9061107635498047,
+        1.4385385513305664,
+        1.4986003637313843,
+        1.9685550928115845,
+        1.4118192195892334,
+        3.1860854625701904,
+        1.328437089920044,
+        -0.4217276871204376,
+        0.5728663206100464,
+        -1.3164126873016357
+      ],
+      "local_rotation_scope": "local_rotation preserves source convention; canonical_local_rotation applies Q only to root target, neither is an inference input"
+    },
+    {
+      "motion_id": "002646",
+      "split": "val",
+      "source_group_id": "AMASS/CMU/22_23_Rory/22_06_poses.npz",
+      "frames": 83,
+      "text": "someone walks forward raising his hand also moving",
+      "caption_index": 0,
+      "retained_existing_pair": false,
+      "semantic_review": "pending_review_dataset_annotation",
+      "known_annotation_review_required": false,
+      "training_admissible": false,
+      "benchmark_admissible": false,
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/002646.npz",
+        "sha256": "8c4ec3cd08918ce5d17eb70c12b2a0f890941f6ac4ec79e8c23c469dcc34ed7e"
+      },
+      "source_pair_artifacts": [
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/002646/caption.txt",
+          "sha256": "d97f518009c5e4e7d65941ad680abcb4e9f1db2be908faed42e3c2c0b053476b"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/002646/imu.npz",
+          "sha256": "e4d37fe32d16666e4e386e37a287e23345da0df7a83d085f819cf0801fae2b4c"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/002646/joints.npy",
+          "sha256": "c9eff6c702aee94533402186d2e0e5926eaceec48f5534dbecd98868fe9aae7a"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/002646/joints_with_endpoint.npy",
+          "sha256": "d14bc94e7a44e5a4577eb7b58a898a5004fd5aa6b8f7767d18f68f722bd7ded8"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/002646/motion.npy",
+          "sha256": "b91bcf27c7d327919b861967934462038b6d7fb0b929ac5d583e7c30f813bf18"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/002646/source_20hz.npz",
+          "sha256": "c26e5e25303638674ae411522da6244e6412f9bd50f515120669aa66136bdcf9"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/002646/source_30hz.npz",
+          "sha256": "a3487fcbb933e360d9879b7105e3541728903025cb3428317d0ff2e98a830207"
+        }
+      ],
+      "source_to_canonical_rotation": [
+        [
+          0.06178766458180224,
+          -0.0,
+          -0.9980893168978049
+        ],
+        [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        [
+          0.9980893168978049,
+          0.0,
+          0.06178766458180224
+        ]
+      ],
+      "source_origin": [
+        -0.8624287247657776,
+        -0.03687399625778198,
+        -0.7600083947181702
+      ],
+      "source_shape_beta": [
+        -0.33314990997314453,
+        1.2453011274337769,
+        -0.1773252934217453,
+        -0.057907287031412125,
+        0.38636064529418945,
+        -0.26614275574684143,
+        0.8065828680992126,
+        -0.26082077622413635,
+        0.7227115035057068,
+        0.20418547093868256
+      ],
+      "local_rotation_scope": "local_rotation preserves source convention; canonical_local_rotation applies Q only to root target, neither is an inference input"
+    },
+    {
+      "motion_id": "003066",
+      "split": "val",
+      "source_group_id": "AMASS/ACCAD/Male1General_c3d/General A10 -  Lie Down to Crouch_poses.npz",
+      "frames": 150,
+      "text": "a figure lying on its back pulls up its legs and raises its torso, then using hands and arms pushes itself to a crouching position on both feet with arms resting on legs and hands relaxed between legs.",
+      "caption_index": 1,
+      "retained_existing_pair": false,
+      "semantic_review": "pending_review_dataset_annotation",
+      "known_annotation_review_required": false,
+      "training_admissible": false,
+      "benchmark_admissible": false,
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/003066.npz",
+        "sha256": "d3fe9fbb40525e8da58490327ec25e2c26722cf1f938a1c67c1d81f3f0c6e1cf"
+      },
+      "source_pair_artifacts": [
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/003066/caption.txt",
+          "sha256": "22618f6f215a01fef4ecbb9ec5791d29ade57ae742c99e92ef5f3c173205d2ed"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/003066/imu.npz",
+          "sha256": "a1de49425995b13164cca2b2e1ee672c02c1d51be98feb0bd274e2be82210360"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/003066/joints.npy",
+          "sha256": "aebaab3fb953297eb9d589f9f0cc564ea701510db981c0a458b2db114afbc83c"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/003066/joints_with_endpoint.npy",
+          "sha256": "a168d11f0c4b358b3bbde8f21b6c92b6c23a5c97786bbba463b4b8744f9a4aca"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/003066/motion.npy",
+          "sha256": "4e45de31f3113a7e501ecd1c2489336c080043d5ca545bff82fb251bc483d350"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/003066/source_20hz.npz",
+          "sha256": "5b88b71bdfdfc43cbd7c1ecd281757ec93547db3a58d40fa3f84ca7362998979"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/003066/source_30hz.npz",
+          "sha256": "38447781ec4097f54fb1c8b1406a2cf0f5c68c4d65921c2e10745913f334eb65"
+        }
+      ],
+      "source_to_canonical_rotation": [
+        [
+          -0.9987145255123957,
+          0.0,
+          0.05068822871782326
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.05068822871782326,
+          0.0,
+          -0.9987145255123957
+        ]
+      ],
+      "source_origin": [
+        0.03516233339905739,
+        -0.04215099662542343,
+        0.2843277156352997
+      ],
+      "source_shape_beta": [
+        -1.2793834209442139,
+        0.03862331435084343,
+        2.328810214996338,
+        1.2690372467041016,
+        0.7602073550224304,
+        1.076033115386963,
+        -0.13857369124889374,
+        -0.6682740449905396,
+        1.272533893585205,
+        0.5003640651702881
+      ],
+      "local_rotation_scope": "local_rotation preserves source convention; canonical_local_rotation applies Q only to root target, neither is an inference input"
+    },
+    {
+      "motion_id": "003360",
+      "split": "val",
+      "source_group_id": "AMASS/BMLmovi/Subject_39_F_MoSh/Subject_39_F_13_poses.npz",
+      "frames": 167,
+      "text": "a person steps sideways to their right, then they step sideways to their left, and they step sidewise right back to their original spot.",
+      "caption_index": 1,
+      "retained_existing_pair": false,
+      "semantic_review": "pending_review_dataset_annotation",
+      "known_annotation_review_required": false,
+      "training_admissible": false,
+      "benchmark_admissible": false,
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/003360.npz",
+        "sha256": "d2c18f32845fea23b46c10ed53b1c789a3c5257500b787abdd898948d5ffa533"
+      },
+      "source_pair_artifacts": [
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/003360/caption.txt",
+          "sha256": "3b56e2a5e2b6756fe5a6b2616c12e154759872cd7b40a8eef34973f363eca01a"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/003360/imu.npz",
+          "sha256": "a57adf28d2d51b90064fc64947207e890e3cba77258550475514c09fed5cdf21"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/003360/joints.npy",
+          "sha256": "69e03a4b7eb9f89caacde80dc75fd1efcbc8438d64232dc497378c4243e5e056"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/003360/joints_with_endpoint.npy",
+          "sha256": "6e67fe1ff1e934e364b451d379be738e1d4b8337ec89af394a23444e7bed8ce5"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/003360/motion.npy",
+          "sha256": "4995f99da04f9011fc887a37325def55de776d377fab4d2345b54c46ce7c9429"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/003360/source_20hz.npz",
+          "sha256": "dd42bc9e613888ec7d5159bed33ebd9f11ccf7dfe035014a6c9c67bca54b788b"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/003360/source_30hz.npz",
+          "sha256": "c0ddf4108e460d514d57b1dfb79ceae83d2aff440c201591280f09b8f6fd77da"
+        }
+      ],
+      "source_to_canonical_rotation": [
+        [
+          0.9997135299134713,
+          0.0,
+          0.023934454410889778
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.023934454410889778,
+          0.0,
+          0.9997135299134713
+        ]
+      ],
+      "source_origin": [
+        -0.038158759474754333,
+        -0.016333401203155518,
+        0.2285277247428894
+      ],
+      "source_shape_beta": [
+        1.3123995065689087,
+        -0.4928891062736511,
+        0.7020233273506165,
+        -1.0081874132156372,
+        0.6380807161331177,
+        -1.9088772535324097,
+        0.17921575903892517,
+        -1.3776274919509888,
+        -0.10364073514938354,
+        -0.4249064028263092
+      ],
+      "local_rotation_scope": "local_rotation preserves source convention; canonical_local_rotation applies Q only to root target, neither is an inference input"
+    },
+    {
+      "motion_id": "003839",
+      "split": "val",
+      "source_group_id": "AMASS/BMLmovi/Subject_9_F_MoSh/Subject_9_F_17_poses.npz",
+      "frames": 66,
+      "text": "the hands are met at the middle of the waist shaking and go back down to the side of the body.",
+      "caption_index": 0,
+      "retained_existing_pair": false,
+      "semantic_review": "pending_review_dataset_annotation",
+      "known_annotation_review_required": false,
+      "training_admissible": false,
+      "benchmark_admissible": false,
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/003839.npz",
+        "sha256": "6a0625ef9a17addc760241f19064a72159b6f4df8cbd05f79259e2eaf24613fa"
+      },
+      "source_pair_artifacts": [
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/003839/caption.txt",
+          "sha256": "c01bd22e427df5a75dddcf4b80dda33788bbec137fb2ffad24b6c3c8aafe86bf"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/003839/imu.npz",
+          "sha256": "9231aa606e357c903496faea6290e2f3d1f804000d2287229e0124885bc74b17"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/003839/joints.npy",
+          "sha256": "54619c3d7e4d83c5bba7c36d2dfce50650ac8df013498fd5fcbf8aaf4657a82d"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/003839/joints_with_endpoint.npy",
+          "sha256": "fb51408ce8318493a7b0360ddb4f969ec59b6590d01d5d99afacaf87d20b32f2"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/003839/motion.npy",
+          "sha256": "6f6f82d0810caa96c5ba26a888a3b14c007e342c261b8538a3bdaabd60dc1366"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/003839/source_20hz.npz",
+          "sha256": "91d5c3f90bf09a79ff604f4f2925498188cca82a1220065a339e1a85a6f39a34"
+        },
+        {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/003839/source_30hz.npz",
+          "sha256": "3aad902e33ad0b78846a907b2bd63705bb977cac9af3bfb3c1d856431792e8db"
+        }
+      ],
+      "source_to_canonical_rotation": [
+        [
+          0.9993888322677271,
+          -0.0,
+          -0.03495657217961598
+        ],
+        [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        [
+          0.03495657217961598,
+          0.0,
+          0.9993888322677271
+        ]
+      ],
+      "source_origin": [
+        0.241463303565979,
+        -0.24326378107070923,
+        0.3303609788417816
+      ],
+      "source_shape_beta": [
+        -1.318786859512329,
+        0.7529173493385315,
+        -0.7522112727165222,
+        -0.7669311165809631,
+        -0.8124518990516663,
+        0.8729509711265564,
+        0.585112452507019,
+        -0.19871379435062408,
+        -1.0257622003555298,
+        -1.0842398405075073
+      ],
+      "local_rotation_scope": "local_rotation preserves source convention; canonical_local_rotation applies Q only to root target, neither is an inference input"
+    }
+  ],
+  "expected_artifacts": [
+    {
+      "path": "/home/a200/0proj/ITM/scripts/run_sensor_representation_audit_20261103.py",
+      "sha256": "26a4eb45cbbd72e419f138e42721035569e2fbd8a36ac3f1238c2cea987010f7"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_multimodality_20261019_v1/plan.json",
+      "sha256": "4d9531b28a79181ff7ef5b351ea3fd0e15df0b28f87a8d16330ecd3b44694fbe"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_test_imuposer_20261102_v1/plan.json",
+      "sha256": "e206c59fc9fb2ea9304d2f6993fdd2eb77eb58077d64b77869b1c52c524641ac"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/data/standard_imu.py",
+      "sha256": "3f4a6549374bd620ae9f3440cc4a7cf51942e4478c5dafeeaa9ae3582fb1b9a7"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/data/canonical_pair.py",
+      "sha256": "be46e954797cf6533f27a0ea5a96b8156b853ad324c27ad07a34165bdc7457ba"
+    },
+    {
+      "path": "/home/a200/0relatedworks/IMUPoser/src/imuposer/smpl/basicmodel_m_lbs_10_207_0_v1.0.0.pkl",
+      "sha256": "0e8c0bbbbc635dcb166ed29c303fb4bef16ea5f623e5a89263495a9e403575bd"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/000382.npz",
+      "sha256": "c56505984b50db7a776d6c763b082f923692b26388e03e365cafebee16cddffe"
+    },
+    {
+      "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/000382/source_20hz.npz",
+      "sha256": "f8458cc2be5593d0a626fa38358e85a6d04616bae5c5b1b254d1c7ecf5a274ce"
+    },
+    {
+      "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/000382/source_30hz.npz",
+      "sha256": "ba7a544577aa9e2a0f9ac3207265eef20fa492cbb3dc095d593e67b0517dd697"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/000807.npz",
+      "sha256": "9ca0f2c34851975d387d7af8c9f01d5403a2f88d5004665752057b68a3f3f9e1"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/000807/source_20hz.npz",
+      "sha256": "3be7242d7ea31ce1f93ac68a64916f5cb46383cd27b8b6bba62440577321ccd9"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/000807/source_30hz.npz",
+      "sha256": "26d382e7dc10fea96880997a2c6290ff439f4c02717af22400c0b37f1ed20367"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/002107.npz",
+      "sha256": "4c7b579e43126048de097af715a8c0ecb2b8ac089b8d7c6b5efb253757b9cbf1"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/002107/source_20hz.npz",
+      "sha256": "a47918ce25b71b67c795891d2b3a005f8fd7ecc9425a5de2c3cee9a9184d23bd"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/002107/source_30hz.npz",
+      "sha256": "7523fa1ff34dced85fb6f78cf32d65b0497c702f3e929c567b95a85ffc9cff65"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/002590.npz",
+      "sha256": "57217dffed74cb9ee8d34df8a89659252328efd3bc2e21ddc770bcd5ad582746"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/002590/source_20hz.npz",
+      "sha256": "094fd9201fefc251459acda831a8557748e698107ccdf87d4685ae0ca4036c2b"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/002590/source_30hz.npz",
+      "sha256": "e25b1756f405334ed03c7ea3af26e68edea97b989d7e6d2df905b1c6cf3d2133"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/002646.npz",
+      "sha256": "8c4ec3cd08918ce5d17eb70c12b2a0f890941f6ac4ec79e8c23c469dcc34ed7e"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/002646/source_20hz.npz",
+      "sha256": "c26e5e25303638674ae411522da6244e6412f9bd50f515120669aa66136bdcf9"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/002646/source_30hz.npz",
+      "sha256": "a3487fcbb933e360d9879b7105e3541728903025cb3428317d0ff2e98a830207"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/003066.npz",
+      "sha256": "d3fe9fbb40525e8da58490327ec25e2c26722cf1f938a1c67c1d81f3f0c6e1cf"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/003066/source_20hz.npz",
+      "sha256": "5b88b71bdfdfc43cbd7c1ecd281757ec93547db3a58d40fa3f84ca7362998979"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/003066/source_30hz.npz",
+      "sha256": "38447781ec4097f54fb1c8b1406a2cf0f5c68c4d65921c2e10745913f334eb65"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/003360.npz",
+      "sha256": "d2c18f32845fea23b46c10ed53b1c789a3c5257500b787abdd898948d5ffa533"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/003360/source_20hz.npz",
+      "sha256": "dd42bc9e613888ec7d5159bed33ebd9f11ccf7dfe035014a6c9c67bca54b788b"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/003360/source_30hz.npz",
+      "sha256": "c0ddf4108e460d514d57b1dfb79ceae83d2aff440c201591280f09b8f6fd77da"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/003839.npz",
+      "sha256": "6a0625ef9a17addc760241f19064a72159b6f4df8cbd05f79259e2eaf24613fa"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/003839/source_20hz.npz",
+      "sha256": "91d5c3f90bf09a79ff604f4f2925498188cca82a1220065a339e1a85a6f39a34"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/new_pairs/val/003839/source_30hz.npz",
+      "sha256": "3aad902e33ad0b78846a907b2bd63705bb977cac9af3bfb3c1d856431792e8db"
+    }
+  ],
+  "variants": [
+    "constant20",
+    "sine20_0p5Hz"
+  ],
+  "leaf_joint": 15,
+  "head_vertex": 411,
+  "gates": {
+    "source_acceleration_atol": 0.002,
+    "source_orientation_atol": 2e-05,
+    "paired_acceleration_atol": 0.002,
+    "paired_orientation_atol": 2e-05,
+    "joint_invariance_atol_m": 2e-05,
+    "feature_invariance_atol": 0.0002
+  },
+  "budget": {
+    "cpu_threads": 2,
+    "absolute_seconds": 1200,
+    "FK_calls": 32,
+    "source_frames_per_call": 300,
+    "model_generations": 0,
+    "training_updates": 0,
+    "first_failure_stop": true,
+    "automatic_failure_retry": false
+  },
+  "notes": [
+    "GT-only mechanism experiment, not a request to review GT semantics. Eight firstID sources from the already frozenMM32 development panel, no selection by output quality.",
+    "First re-run cached30Hz SMPL poses/shape/translation through the same sensor mounts and smoothing, then canonicalQ and30->20Hz bridge. Never overwrite caches or train a model.",
+    "Then change only localSMPL head joint15: constant+20deg or20deg*sin(2pi*0.5Hz*t) about declared localY. All other rotations, shape, translation, clocks and canonicalQ fixed.",
+    "Head is a leaf in the22/24-joint SMPL tree. Changing its own rotation can change head orientation and mounted vertex411 while leaving all22 joint positions and position-derivedHumanML263 unchanged.",
+    "HumanML263 IK rotations are derived from bone directions, not the originalSMPL segment orientations. The counterexample tests information loss, not that a particular generated pose failed.",
+    "Input acceleration originally synthesized at30Hz then resampled20Hz. The20Hz counterexample compares its own base and altered signals under the identical20Hz operator, not directly against30Hz-derived input.",
+    "GT shape/translation/canonicalQ used only for this GT audit. No claim of an admissible predicted-motion decoder using GT shape, root or a fitted per-example transform.",
+    "Passing the source signal chain does not certify generated sensor consistency. A failed invertibility check keeps mounted orientation/acceleration scores unsupported; joint proxies remain separate."
+  ]
+}

@@ -1,0 +1,2129 @@
+{
+  "version": "publication-resources-20261103-v2",
+  "examples": [
+    {
+      "motion_id": "006504",
+      "caption": "a person throws something with their right arm.",
+      "caption_index": 1,
+      "frames": 64,
+      "source_group_id": "AMASS/BioMotionLab_NTroje/rub093/0023_throwing_hard2_poses.npz",
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/006504.npz",
+        "sha256": "3cd019de5adb6aaafb25868cbff0d92b7298323856f4fff8c5e7e1fed5729e95"
+      },
+      "caption_source": {
+        "path": "/home/a200/0proj/datasets/all/texts/006504.txt",
+        "sha256": "02bc8be9c595cd72f7dc231a93ecc2edc2c782a7e45c52e70aae2be99ba1894e"
+      },
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "throw/VERB",
+        "something/PRON",
+        "with/ADP",
+        "their/DET",
+        "right/ADJ",
+        "arm/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "caption_length": 10,
+      "original_token_count": 8,
+      "acceleration_RMS_m_s2": 2.617976033844907,
+      "orientation_RMS_from_initial_deg": 13.436963019206964,
+      "normalized_reference_distance_RMS": 0.5335151930516672,
+      "semantic_review": "pending_review_dataset_annotation",
+      "target_frames": 64
+    },
+    {
+      "motion_id": "002059",
+      "caption": "a person is jumping small jumps.",
+      "caption_index": 0,
+      "frames": 132,
+      "source_group_id": "AMASS/BMLmovi/Subject_13_F_MoSh/Subject_13_F_21_poses.npz",
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/002059.npz",
+        "sha256": "742e8813719f398a8fadc854497489ec5960bb65c3fb7aba9b8b7b429b7d564b"
+      },
+      "caption_source": {
+        "path": "/home/a200/0proj/datasets/all/texts/002059.txt",
+        "sha256": "1423969fd6daaa162ad930fcf491c908f2dc97cada3e4ae9835786e9300faa2b"
+      },
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "is/AUX",
+        "jump/VERB",
+        "small/ADJ",
+        "jump/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "caption_length": 8,
+      "original_token_count": 6,
+      "acceleration_RMS_m_s2": 8.5680285586139,
+      "orientation_RMS_from_initial_deg": 9.689022287489454,
+      "normalized_reference_distance_RMS": 0.8711672569954853,
+      "semantic_review": "pending_review_dataset_annotation",
+      "target_frames": 128
+    },
+    {
+      "motion_id": "002107",
+      "caption": "a person is walking down a path moving slight going towards the left side.",
+      "caption_index": 0,
+      "frames": 196,
+      "source_group_id": "AMASS/CMU/136/136_13_poses.npz",
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/002107.npz",
+        "sha256": "4c7b579e43126048de097af715a8c0ecb2b8ac089b8d7c6b5efb253757b9cbf1"
+      },
+      "caption_source": {
+        "path": "/home/a200/0proj/datasets/all/texts/002107.txt",
+        "sha256": "9fc8c15151087ca97b0877989256b19fa25050e7e00005cd3c0b8d742214579a"
+      },
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "is/AUX",
+        "walk/VERB",
+        "down/ADP",
+        "a/DET",
+        "path/NOUN",
+        "move/VERB",
+        "slight/ADJ",
+        "go/VERB",
+        "towards/ADP",
+        "the/DET",
+        "left/ADJ",
+        "side/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "caption_length": 16,
+      "original_token_count": 14,
+      "acceleration_RMS_m_s2": 1.0694065409499092,
+      "orientation_RMS_from_initial_deg": 22.282861762718827,
+      "normalized_reference_distance_RMS": 0.2642789687829578,
+      "semantic_review": "pending_review_dataset_annotation",
+      "target_frames": 196
+    }
+  ],
+  "models": [
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "checkpoint": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_reference_ablation_authorized_20261014_v1/20261012/artifacts/absolute/checkpoint-8000.pt",
+        "sha256": "22cdef19875418339cbcc1b34905a9db9a6509d6006c2485a951fe26d5f978eb"
+      },
+      "family": "mdm",
+      "references": {
+        "002059": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/absolute-20261012-20261112/artifacts/002059.npz",
+          "sha256": "7ca5bfd97bfb98b82c8bd7a3ad9cb4634d60781b702cc8889bca44bfcee456a3"
+        },
+        "002107": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/absolute-20261012-20261112/artifacts/002107.npz",
+          "sha256": "909ed3c79b1415a6fba272f8c94119d66bfc60465ea306369baf68ae75215bf4"
+        },
+        "006504": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/absolute-20261012-20261112/artifacts/006504.npz",
+          "sha256": "eb96a1ef3113d08fd1bfa48e3d99ecaa8f45e6adec6d0404ff57a861698917a1"
+        }
+      },
+      "python": "/home/a200/miniconda3/envs/itm/bin/python"
+    },
+    {
+      "arm": "controlnet",
+      "training_seed": 20261012,
+      "checkpoint": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_controlnet_formal_authorized_20261015_v1/20261012/artifacts/controlnet/checkpoint-8000.pt",
+        "sha256": "cd69647dba081e5cebd2a6f7bd04116875152544f9c8d14494261a608316a394"
+      },
+      "family": "mdm",
+      "references": {
+        "002059": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_controlnet_full_authorized_20261016_v1/controlnet-20261012-20261112/artifacts/002059.npz",
+          "sha256": "ab2d17a4c290233ae4e697af37506aafee9ae351365e5b52fce6ce5b92ddbfa3"
+        },
+        "002107": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_controlnet_full_authorized_20261016_v1/controlnet-20261012-20261112/artifacts/002107.npz",
+          "sha256": "6b69e9fe6e878729d25508321999849d494677a8fb79c04e27121c39f873fb89"
+        },
+        "006504": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_controlnet_full_authorized_20261016_v1/controlnet-20261012-20261112/artifacts/006504.npz",
+          "sha256": "b8617a29e1a4ccea086a43bc6709903da90def864ea19328a1adaacfbaa76a30"
+        }
+      },
+      "python": "/home/a200/miniconda3/envs/itm/bin/python"
+    },
+    {
+      "arm": "frozen_copy",
+      "training_seed": 20261012,
+      "checkpoint": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_frozen_copy_formal_authorized_20261016_v1/20261012/artifacts/frozen_copy/checkpoint-8000.pt",
+        "sha256": "eb09f58cec8e2a115d7d018186dcd575792c11a281a00853d16d75ddd1ff95ef"
+      },
+      "family": "mdm",
+      "references": {
+        "002059": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_frozen_copy_full_authorized_20261016_v1/frozen_copy-20261012-20261112/artifacts/002059.npz",
+          "sha256": "21fec0f743f7641acc737b03cac82a2bd6531119ef2278dd365aad006829fb4f"
+        },
+        "002107": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_frozen_copy_full_authorized_20261016_v1/frozen_copy-20261012-20261112/artifacts/002107.npz",
+          "sha256": "a8eb3aa6392d280870c894c3a0df6f24a426007a7b907cc981fed06c1ffe66d5"
+        },
+        "006504": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_frozen_copy_full_authorized_20261016_v1/frozen_copy-20261012-20261112/artifacts/006504.npz",
+          "sha256": "3e7813fb1ea3cda17b5efb6f47ee86bfe282b2897d69a81ca3918673bc06992a"
+        }
+      },
+      "python": "/home/a200/miniconda3/envs/itm/bin/python"
+    },
+    {
+      "arm": "simple_text_imu",
+      "family": "direct",
+      "training_seed": 20261012,
+      "checkpoint": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/checkpoints/simple_text_imu/8000.pt",
+        "sha256": "4762a6a250c3103248f203e8448839ee17cb2484e4cb7c81f1c0db9367603c17"
+      },
+      "python": "/home/a200/miniconda3/envs/itm/bin/python",
+      "references": {
+        "006504": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/006504.npz",
+          "sha256": "f84c742d2dd4567fe25206b02b9dc4407ae1988ec6c2c9b0ad30119b24d1f6c3"
+        },
+        "002059": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/002059.npz",
+          "sha256": "c30116e0759c03ffc1008f1a43a9fb5ecc4f981b500a802b5dd8e170391e3c22"
+        },
+        "002107": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/002107.npz",
+          "sha256": "52e1c0fa2d55b8d62d2f0a6f86d89fe1c94a7ba75a0438e88c72848000f6c0e4"
+        }
+      }
+    },
+    {
+      "arm": "simple_imu_only",
+      "family": "direct",
+      "training_seed": 20261012,
+      "checkpoint": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/checkpoints/simple_imu_only/8000.pt",
+        "sha256": "2891a959b05ace915e0f86dfdf0f0f6ec3d23a4634c2032527d7678b2f2d8d8d"
+      },
+      "python": "/home/a200/miniconda3/envs/itm/bin/python",
+      "references": {
+        "006504": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/006504.npz",
+          "sha256": "2a6074e8b35fc6e14cfbc85bc426206e016762e37a7bea0f793b782b26e002e8"
+        },
+        "002059": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/002059.npz",
+          "sha256": "a195b6dd7602afc6228d7dc381fc48d88847e9fe07b6d500b42d8902be491b74"
+        },
+        "002107": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/002107.npz",
+          "sha256": "b309a0d23035cfb7d95029e6d005e8f7750a43379335433b3eba818277ccd42c"
+        }
+      }
+    },
+    {
+      "arm": "imuposer",
+      "family": "pose",
+      "training_seed": 20261012,
+      "checkpoint": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_imuposer_formal_authorized_20261017_v2/20261012/artifacts/checkpoints/8000.pt",
+        "sha256": "182650cce49290d4a2276cc0b3f215a47345f9a296b88831ab938cc0408b1393"
+      },
+      "python": "/home/a200/miniconda3/envs/itm/bin/python",
+      "references": {
+        "006504": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_imuposer_formal_authorized_20261017_v2/20261012/artifacts/final/8000/006504.npz",
+          "sha256": "fe95495d4b5420a3b04b6346dd4d8717cbf9b9dfe38a54d6a9410c5d0fe6cc89"
+        },
+        "002059": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_imuposer_formal_authorized_20261017_v2/20261012/artifacts/final/8000/002059.npz",
+          "sha256": "a02440333c8b358e56acd1538dc96d7a1985fcd3d54edfb44339fd32bf7689b9"
+        },
+        "002107": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_imuposer_formal_authorized_20261017_v2/20261012/artifacts/final/8000/002107.npz",
+          "sha256": "3271691a5b49d44e3fc7e596beece497dbf05976fb92f0f8d7c7d40a83dd65ab"
+        }
+      }
+    },
+    {
+      "arm": "motionlab_text",
+      "training_seed": null,
+      "checkpoint": {
+        "path": "/home/a200/mount/a40/relatedworks/MotionLab/checkpoints/motionflow/motionflow.ckpt",
+        "sha256": "4137a5d1b488329f603aff89bb677336ab4092d578b15c007a1ea7acfb23657f"
+      },
+      "family": "motionlab",
+      "python": "/home/a200/miniconda3/envs/rfmotion/bin/python",
+      "references": {
+        "006504": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261012/artifacts/final/8000/motionlab_text-20261112/006504.npz",
+          "sha256": "78cba34626b69911ff32366706091a61239f4477a77d1be82f91a2aaf371cc70"
+        },
+        "002059": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261012/artifacts/final/8000/motionlab_text-20261112/002059.npz",
+          "sha256": "b54c3aaba88ff7ab933bde19f8d61709a8072372ac87d7887eac3f2c0e84a659"
+        },
+        "002107": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261012/artifacts/final/8000/motionlab_text-20261112/002107.npz",
+          "sha256": "5afea5fa9aeea6b6967a62bed0b103315dcb65915ae1cf9ee566afd5f1d01bc8"
+        }
+      }
+    },
+    {
+      "arm": "motionlab_imu",
+      "training_seed": 20261012,
+      "checkpoint": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261012/artifacts/checkpoints/8000.pt",
+        "sha256": "26d33a3cf3c7a08fcebfc0705ae630a25bf53387f415fbd09780ff406d206987"
+      },
+      "family": "motionlab",
+      "python": "/home/a200/miniconda3/envs/rfmotion/bin/python",
+      "references": {
+        "006504": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261012/artifacts/final/8000/motionlab_imu-20261112/006504.npz",
+          "sha256": "d162d76bce799d2f5a458a3e359ec03d612d0a8456478181d49728af0e87ccfe"
+        },
+        "002059": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261012/artifacts/final/8000/motionlab_imu-20261112/002059.npz",
+          "sha256": "4ca97563e6fb1b40c17622a1eb09ab86d1a2b2aea073e2c80d99ac9cd68bdb49"
+        },
+        "002107": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261012/artifacts/final/8000/motionlab_imu-20261112/002107.npz",
+          "sha256": "2d480d5f47b5b7ecdc1f7a11dcc7fd85717d9db217d0fc32f89f3f9d8b13fb10"
+        }
+      }
+    }
+  ],
+  "mdm_plan": {
+    "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_multimodality_20261019_v1/plan.json",
+    "sha256": "4d9531b28a79181ff7ef5b351ea3fd0e15df0b28f87a8d16330ecd3b44694fbe"
+  },
+  "direct_plan": {
+    "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_direct_formal_20261016_v1/plan.json",
+    "sha256": "ed97504b00d2cbed96e3c2361b5d746fe95acdcacb37bc5b89092d006038f418"
+  },
+  "pose_plan": {
+    "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_test_imuposer_20261102_v1/plan.json",
+    "sha256": "e206c59fc9fb2ea9304d2f6993fdd2eb77eb58077d64b77869b1c52c524641ac"
+  },
+  "motionlab_plan": {
+    "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_test_motionlab_20261102_v2/plan.json",
+    "sha256": "f464cacf848e242e017a990cca52542a7ed19243ccce967aa3c3c5a63574021f"
+  },
+  "expected_artifacts": [
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_head_full_20261014_v1/plan.json",
+      "sha256": "05e9c5b26bd711f79df58d71a62b9ba866082b618ec3f4922dab368a292c43d9"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-head-full-20261014-v1/completion_delivery.json",
+      "sha256": "b052a142426123a4b8be3461d66d1c1ef7dbb33ef3d58150e9c66aaad96cff93"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_controlnet_full_20261016_v1/plan.json",
+      "sha256": "082eafbf6c76df329e71e06a4c561e7f9a4c40de9da233dc3bea0278974717cf"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-controlnet-full-20261016-v1/completion_delivery.json",
+      "sha256": "014460a6b1089ec30cdb2723522cba81400e1ccdc4a01ec9d75eaf1a3327fc30"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_frozen_copy_full_20261016_v1/plan.json",
+      "sha256": "17406294a858ca99d83892958959658d31bba58eb44a75c66b0d73f5469091e9"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-frozen-copy-full-20261016-v1/completion_delivery.json",
+      "sha256": "c64ba55be9473ba96ddbfb977f09f738c4e655bc33d389995c65e500cdcf238b"
+    },
+    {
+      "path": "/home/a200/0proj/MotionLab/checkpoints/t2m/text_mot_match/model/finest.tar",
+      "sha256": "881e45bea6fb84b15eca6e7cdd75d602b58a72f2038c223ee96ab75d4f684ada"
+    },
+    {
+      "path": "/home/a200/0proj/MotionLab/checkpoints/t2m/Comp_v6_KLD01/meta/mean.npy",
+      "sha256": "0bdb5ba69a3a9e34d71990db15bc535ebc024c8d95ddb5574196f96058faa7d3"
+    },
+    {
+      "path": "/home/a200/0proj/MotionLab/checkpoints/t2m/Comp_v6_KLD01/meta/std.npy",
+      "sha256": "6a5f7d60301c9465972fc225f8ad0ee8f957e7720431189123eb6d15873a9557"
+    },
+    {
+      "path": "/home/a200/0proj/datasets/all/Mean.npy",
+      "sha256": "26e136555dab04c94a129d446c26e6b9939cbf045fbf77bcf5462c1fb5a2001c"
+    },
+    {
+      "path": "/home/a200/0proj/datasets/all/Std.npy",
+      "sha256": "6565a65ed9b31e23c328829a309e1c482be8b85fd23b43d65451a9b19a917f40"
+    },
+    {
+      "path": "/home/a200/0proj/MotionLab/checkpoints/glove/our_vab_data.npy",
+      "sha256": "73ed9b73ee5bc5ab683661c132b9f98fe305672dffdf70ceeac1bc447543d668"
+    },
+    {
+      "path": "/home/a200/0proj/MotionLab/checkpoints/glove/our_vab_words.pkl",
+      "sha256": "fac88da1be6f00d36b72b88c9745c8ac35a94a7bd6ccf1fa3bab380faf8c2e0d"
+    },
+    {
+      "path": "/home/a200/0proj/MotionLab/checkpoints/glove/our_vab_idx.pkl",
+      "sha256": "d85dce83d2c27a92bb94bb51dc1f55a04fcaa328c359d23eccf648e296c16493"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/run_publication_multimodality.py",
+      "sha256": "c97f47e9c539ecaa037857442c3936f63b09edf8bc88950264c3e84211a13df2"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/publication_multimodality_metrics.py",
+      "sha256": "eb85bcd1d022aca7517674520de2eb2b632ab0806e8211abc1f070bdaa46e529"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/mdm_ric_only_runtime.py",
+      "sha256": "815e68ec07f69575cececc4ceebae5de117f3bf0a86cefaa7e7e2145078c316a"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/run_publication_injection_full_v2.py",
+      "sha256": "42d14e42ef87438d89c19025760b44f2714f6a0f048a581128e84900e4a3dd00"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/run_mdm_correction_worker.py",
+      "sha256": "d65e327219ad07e0c83dfe51d764418ce4331dfe629c6a9f937c1b72b5f0a5e1"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/analyze_head_condition_contribution.py",
+      "sha256": "5d7384f84ad2319735b574cf0d3f7c1748f959a105d0c3746bc9a46deb708523"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/check_publication_multimodality_frontend.cjs",
+      "sha256": "f389573d21e81f6e97122495f00d24e6336cc18da757fdb17e5ce632ac4c411a"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/mdm_controlnet_baseline.py",
+      "sha256": "abcd2dde6843dce8b519507504e7b0abbabfa803712792532e354bed8bd6f327"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/mdm_sampling.py",
+      "sha256": "def8c1bf77446e652be1216fa20485a00474b1884071e2305fc204ee1f0a3e68"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/multimodality-review.html",
+      "sha256": "3dc7ee2277984a4ba797491a879d86a3c1fcefd6996d87e8fc8ec5b21711a5fa"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/multimodality-review.js",
+      "sha256": "196ca329e967e06156c83895a8526677c960e60486e01eafc896dc02467e438c"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/review-geometry.js",
+      "sha256": "84b2c8f59d29383ce8ef9ad0d5905e8c5bc413d4c8ba3db3179a7df38d921345"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/tests/test_publication_multimodality.py",
+      "sha256": "c3c06758a0ac34a76782f9b0f26ea58fa5660dfa48ca7a464c3981fc43d85b5e"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/protocol/publication_injection_ric_runtime_20261019_v2/receipt.json",
+      "sha256": "78763b88d524dc5154fbbbd468b259cb9fe1d67b3ca35081d49b838bf20cabe9"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/humanml/utils/metrics.py",
+      "sha256": "ed520163e5cb9b73de92b364a50624436f89da7afc7fda43ec368d810f6ba76a"
+    },
+    {
+      "path": "/home/a200/0relatedworks/motion-diffusion-model/data_loaders/humanml/utils/metrics.py",
+      "sha256": "ed520163e5cb9b73de92b364a50624436f89da7afc7fda43ec368d810f6ba76a"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/ACTIVE_HEAD_METHOD_20261015.json",
+      "sha256": "5396aaaf3ae099100044ac5fef11c18d54b5b31c0cb55becb2ab4a85850f1fde"
+    },
+    {
+      "path": "/home/a200/.cache/clip/ViT-B-32.pt",
+      "sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/evaluate_head_semantics.py",
+      "sha256": "9d8ff48c641dc2f175da4e9b7db023d460209a55cfc22f183bdc88deb24252c9"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/itm_contended_gpu_preflight.py",
+      "sha256": "1c5f088521731df4e71578c150d318081ca3ec372d8192a8f44915836ecd5e90"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/run_expanded_canonical_training.py",
+      "sha256": "a3fc74574e07c16cea22c684719631ceeb2c30b155643ec6425cbd3e63b26ff4"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/run_publication_head_ablation.py",
+      "sha256": "4002935ad8ce483288aacb5cb5c0755e3a310911dda63b7ca8bdf5abb0cf1712"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/train_mdm_imu_control.py",
+      "sha256": "14e7bee3de0d5b60815c7550f7e6787fb7d844e12c224fef8b33987177ea8f89"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/backbones/__init__.py",
+      "sha256": "de079343cf02cfe6b5850dba85c2b7b14f08cdc380b25d1ba2704f1b97020c3f"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/backbones/base.py",
+      "sha256": "d0d763cd1e764a4b25a125b0d3c2a6751f249d286b3927cfe01582ddceb58e38"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/backbones/hymotion.py",
+      "sha256": "42c9d463d9ff02e0c4d60714acb736588086435e7ef0d05ae8403aeffb70a240"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/backbones/mdm.py",
+      "sha256": "a5a21ae34d1d947775484f514472594276f641ec98c20899d52aa24a241d93f8"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/backbones/motionlab.py",
+      "sha256": "5a0176302ba56f2159ed4b836ebae77981e1c387b905993b8964cb7094083440"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/data/__init__.py",
+      "sha256": "8530e3fdbea92515321f08a17f98213b9646b3aa1d37fed2e8819d101e2466a2"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/data/amass_bridge.py",
+      "sha256": "b4dbaa7f63e8c2e4f55c8e5f44aeeb14e0e5c864da8c548494399ced1c58f004"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/data/canonical_pair.py",
+      "sha256": "be46e954797cf6533f27a0ea5a96b8156b853ad324c27ad07a34165bdc7457ba"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/data/caption_time.py",
+      "sha256": "643e13290d14dfc6fde8e4067071739da17183123414b8db9263a7dc3674e082"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/data/dataset.py",
+      "sha256": "6385144e217bb52dd369c55262522ab154fda7109110fab6b86f772adf7fda2c"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/data/humanml.py",
+      "sha256": "180b5ba8b75dfae23a5a020fd912fb31aa99b9086a51645c82ff7591e186fc94"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/data/humanml_clock.py",
+      "sha256": "0729a9ebe2598fe9b96f708971d92bce56bde4cd4a14e22491ea5b5e2d247d12"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/data/humanml_torch.py",
+      "sha256": "41473f5d4c53b3d114497f7ede6f2c544e9c8b17918388f3f89e520e01ede186"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/data/hymotion.py",
+      "sha256": "64442cfac5e00065a5bdb0b4d26b46f74340d9dcb6961e4be49f67fefff020de"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/data/imu_cache.py",
+      "sha256": "d63bf730f7269812cca0c9b5fc42e57a29e2cea43aa3a2184b7c3bfa1dc0b86b"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/data/manifest.py",
+      "sha256": "57944991653eda1e00ba9c49fd05b210d1bf80429608f9be3685eea09f38c571"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/data/nymeria.py",
+      "sha256": "1a9567b4f6762bbdced5f9998e22e3ce477711c071f0c78067ffa22d72df1308"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/data/observation.py",
+      "sha256": "5b82785d95152ce246c07f82d491679ed7e9aa9fbc95e1befc97d7e057898df9"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/data/physical_time.py",
+      "sha256": "001a8e37ab86bf086902896fcf68d0204d23628d2387a27671413b5477b663e3"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/data/random_plan.py",
+      "sha256": "5e2f8aed3669c97ca58c9d726f5da515bb409c2ace21a86965ad433ca0275c3a"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/data/smpl_fitting.py",
+      "sha256": "ad252075f4997536bca13661570275cbe79413e8390978b1d73f0f467a3d1a4e"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/data/standard_imu.py",
+      "sha256": "3f4a6549374bd620ae9f3440cc4a7cf51942e4478c5dafeeaa9ae3582fb1b9a7"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/data/static_imu.py",
+      "sha256": "011681bb6ee65af6c3130c5deba6849858836fd00f72b7b25eb8df683ad46131"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/data/synthetic_imu.py",
+      "sha256": "f2084b017fb54e12c8e92bac4dbfa3af8fecd74231632099032376aa441ec5bf"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/data/text_embeddings.py",
+      "sha256": "2096454499b51bfa92b6c460c79726a88e6f6488a7647813e4e5d1015720c89a"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/metrics/canonical_b0.py",
+      "sha256": "a3d8d42cc9391f34308f8b3e3246fe7b1dbf80c29b2466222e6ea1b68b820364"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/metrics/humanml_semantics.py",
+      "sha256": "71f05736c8c65cfb4c4aaf8e507d5099ae4c22ee44af167a8e3be82e3b2acdba"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/metrics/sensor_relative.py",
+      "sha256": "d47e19edfb9de0633258abe1385d33bf07250fd89e31fcbaa8300129697d4f00"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/__init__.py",
+      "sha256": "240181afb683d2570e5292c4a10b5f414fa8662f5ed461df23b83c17eebdc5ad"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/flexible_imu_poser.py",
+      "sha256": "73d7beacb5c2070ce13047c872242bd0efdd6ac0618c110715bd6ca1828ef018"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/hymotion_imu_adapter.py",
+      "sha256": "3cfe1928e87ba51383d70445aea9149a654c8719bb957bae27d9c8731b189942"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/mdm_canonical_conditions.py",
+      "sha256": "d78f53dcaa388eddcec1ef8eeb819bb9a14297780de6430e9e35ffe1f449ba4a"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/mdm_caption_conditions.py",
+      "sha256": "fdfef2453bfd6ff1b187fe363a309c8ddc4c12652009d5d94572263de2676e39"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/mdm_conditions.py",
+      "sha256": "95a53db85de8f60dc96461ab55eb430bb153d462502f7df4ad2a89f0be89a2a0"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/mdm_correction.py",
+      "sha256": "2f7d86f44c574e56c97cfe1430ca1238bab381c03d65c52883cddbb4c1cf3ba4"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/mdm_correction_limits.py",
+      "sha256": "747bd74c20e4214f964dbc6cc93fcf1d3e39fc143b29116ec6e8d0fbcd470b36"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/mdm_feature_balance.py",
+      "sha256": "cbe2d2760ebdb96f9d034556bd61ccbb0d6648377a53d6bc1231a1d7f62ef29f"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/mdm_imu_control.py",
+      "sha256": "2165efead5f5d7f05b910bc6f32c66948be9e455426de6b1cd7011e835befad2"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/mdm_imu_main_knockout.py",
+      "sha256": "018b8059e8add5fc865729594e6a68509ca9aeacc8e7beff4aafaf72598b8852"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/mdm_native_training_sufficiency.py",
+      "sha256": "e2bc82d00a85c0f301a999c52b05b7c7453d7d134b311127d5db75911735d63d"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/mdm_prefix_mechanism.py",
+      "sha256": "7d523acc3fe6d10aaf0fc2693193814c4663455bddc6f08c45caf964a61d23b1"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/mdm_run_limits.py",
+      "sha256": "cf339ae8d8a6b4d76946281fa0be974ca2a7b4462a781a6d70aebb3c1dfc7f76"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/mdm_sampling_alignment.py",
+      "sha256": "935fab60133ffeb597625c5e6e8a1ab9f19d6a98ce9f683965de4e2a09d343f3"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/mdm_state_diagnostic.py",
+      "sha256": "c10bbbda26d461b7f5893d4216cb05b7937cf1d61385ba077056422ae1e939d4"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/mdm_suffix_history_factorial.py",
+      "sha256": "4366f6f422338924884a1a6eecc0e98e6d71161ea07e9ab6fc06772c144830a7"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/mdm_suffix_switch.py",
+      "sha256": "861a9cd73e0ed8f2677bafef4a870db40ce5ebe63845034718fd8702fc5666ab"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/mdm_training_provenance.py",
+      "sha256": "57b5bc125fccac87b2f6a67f429cc72a0d1b32358b93ee4e3e30341439df4c11"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/mdm_training_sufficiency.py",
+      "sha256": "d51bd7a18c3b9505e56109cc61284dae807bfef0f30e9a3fe31f4d4fe583c6df"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/motionlab_imu_adapter.py",
+      "sha256": "3c319f315f6eac806faf2ae7de97a3eaba6d3db70d5ed9eff22cec79f5abf957"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/semantic_response.py",
+      "sha256": "39a4b3512639d0c7eca1382b4ee9bc048e35fb316de2b70d7a0e248712c00c06"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/sensor_relative_supervision.py",
+      "sha256": "0dbd50839626796220132a9a4641aa09961aa15521f474d7cbccc3491bf72362"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/torch_frame_baseline.py",
+      "sha256": "3e3c543ca91c5d71f05951fd32999d1f7e05b3e6689de889bd6d88dcf0b7c0de"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/torch_temporal_baseline.py",
+      "sha256": "ce5a373dcfe02048364f37295f81583a3df09bf477b4fabc2416db912cc6de66"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/tests/test_publication_head_ablation.py",
+      "sha256": "d2f22a23da6cd66a3eb7c6199d0ae1197bea228ed6fb50813a0807945ca76c72"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/run_publication_imuposer.py",
+      "sha256": "9e1bc8ee07bea62ee67c7665706ec565b42b5259610ac993881b092a20d6b8ab"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/publication_imuposer.py",
+      "sha256": "ac9a686c74c345d1ca0db50afc811fa9542a627228f0da7956fe1dd22e4298be"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/tests/test_publication_imuposer.py",
+      "sha256": "dd7f6f7e859fbd6067a6fd2f99aff0cbe386f03171cfb3cd44b7a63067989664"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/observe_publication_imuposer.py",
+      "sha256": "8fc3163ae64444dc495e7e0e1eed6bf2c6025821d052147cdb5d3c0ca275f15f"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/check_publication_imuposer_frontend.cjs",
+      "sha256": "787e7caa9ef016336d4230b4ddfc42b0bdcfda6b9169443b000d476f5df3b8a1"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/run_imuposer_pipeline.py",
+      "sha256": "5ce8fa835b1e3d2df46a0f59b90761157c898d0da2217df5b63d93c56c0dd317"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/imuposer-review.html",
+      "sha256": "99b50a57c7574cfdb1fc6f8cd237deaba2cda0aed47c3e4a78f0e2a790894bb6"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/imuposer-review.js",
+      "sha256": "4c463e678dd5c7f885daa9ecbf2825249a6d5173379f2e7b326e53a5126b70ac"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/imuposer_20261017_v2/snapshot.json",
+      "sha256": "22dddfa55024fae0ef004717f32a058b1134034a3170cef0d93e305d5bcab0d7"
+    },
+    {
+      "path": "/home/a200/0relatedworks/IMUPoser/src/imuposer/smpl/basicmodel_m_lbs_10_207_0_v1.0.0.pkl",
+      "sha256": "0e8c0bbbbc635dcb166ed29c303fb4bef16ea5f623e5a89263495a9e403575bd"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/protocol/publication_imuposer_interface_20261016_v1/audit.json",
+      "sha256": "896f689d578eb729b8da5077b8cbc5a5d5b25c1cf47569aa00428440b09bbfd2"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_head_reference_ablation_20261014_v1/plan.json",
+      "sha256": "40ce20c2fe04a5bb43ad69cb2176f81a89ce05add0efd129c7d653280293445a"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-direct-formal-20261016-v1/completion_delivery.json",
+      "sha256": "418f3a9c495b4371a90fbb0a1f05ddf171b6671ef2b0685bcf12365ca055df39"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-frozen-copy-full-20261016-v1/live.json",
+      "sha256": "e80179de0e058de48f280ab9f0afeb1bfec07ba750ea56fe52ab2a93b4a2b4ea"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-direct-formal-20261016-v1/live.json",
+      "sha256": "0c4fd5ef9dd91cc4168d035e0e73b7b8bf129631eef55e1cde036d0cb0b4f8ea"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/imuposer_20261017_v2/imuposer/config.py",
+      "sha256": "54f51b82815c8873274786057f91fae652dc28020964b7b50700c9f8f485f355"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/imuposer_20261017_v2/imuposer/__init__.py",
+      "sha256": "48a02a55f448f80cbd3e880ebd0b87205c62f3e64b95e657877b7edc71d88239"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/imuposer_20261017_v2/imuposer/smpl/__init__.py",
+      "sha256": "f94dc92ffef7446b3b3afcc5cac3736b869587b63c7ca156c231ea0aca6e4712"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/imuposer_20261017_v2/imuposer/smpl/parametricModel.py",
+      "sha256": "275441939d8abdb95cd58c0f9b4ee1d36111a1b9a767432c45788c9ba1ca57e0"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/imuposer_20261017_v2/imuposer/smpl/smpl_vert_segmentation.py",
+      "sha256": "03e680a605c7176c1abba9ae26f104d1294a01b1accecda141aed5d4a20181a2"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/imuposer_20261017_v2/imuposer/math/__init__.py",
+      "sha256": "1bc6ca9838707e7c71429ae07246b9d60afa0952429828cd614deb2101a93f55"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/imuposer_20261017_v2/imuposer/math/general.py",
+      "sha256": "dde398a12d98265a1d5ecf8db2f11259a63e0bbbeb3da924dae70e5681893c98"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/imuposer_20261017_v2/imuposer/math/angular.py",
+      "sha256": "57f3757df2eb5da22684397b326217eeb590fcee22576459c506dd263877909d"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/imuposer_20261017_v2/imuposer/math/spatial.py",
+      "sha256": "dc0557443f41cb1e4213b5f4175c70798a2489c6dd186071be896e349915fc99"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/imuposer_20261017_v2/imuposer/models/LSTMs/RNN.py",
+      "sha256": "513de4770fea869997e95771236ab0911e1ad589cbf12df02f189e04a3ae31e4"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/imuposer_20261017_v2/LICENSE",
+      "sha256": "c3499b169236ccecee08549871f27c20ab90a493341f6c6a940a657d0ec1fcc1"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/imuposer_20261017_v2/reference/IMUPoser_Model.py",
+      "sha256": "e9c7207c9fa1e3f77c1c344c4684964a5e4d8a50f8944b1c8dd25c1467f03f24"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/run_publication_test_imuposer_20261102.py",
+      "sha256": "920cfa51b0060c9ea927ee7c0a86c6d28681d4ed8629aad40bdbee3006bb520a"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_test_main_20261021_v1/plan.json",
+      "sha256": "742ccbd5cff6ae6821af64bddcd6c287f2f10b6913685d184ff876f8d1a603ff"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_imuposer_formal_20261017_v2/plan.json",
+      "sha256": "cb27ee2c85e922ff65c9a7b95d678f3fceb885c3a0cdfb61f860971897c93edd"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/baseline_test_common_20261102.py",
+      "sha256": "18de14f643b889cb57a0619b273b7e4ffbcabdff7921c4558c9bab06e819531e"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/test-baselines-20261102.js",
+      "sha256": "663c75988c1cec2862e01856413914acec74014f0ef0e5648e61f3c0d7b7e58d"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/test-imuposer-20261102.html",
+      "sha256": "f6063b13fc50aaa2234e044e111a155c986649e992e089d7dd146400ce5fe160"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/check_publication_test_baselines_20261102.cjs",
+      "sha256": "6700b8177280c5103aa4d42a87c37f4db84340c5062946c9c12c08ba47b99cf9"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/tests/test_baseline_test_common_20261102.py",
+      "sha256": "ada5a683fd96bded8d88d245b8ac355bc19c8c169eaba63a8a1ba9ca0002fc12"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-test-direct-results-20261023-v2/completion_delivery.json",
+      "sha256": "7872e0da9354add85dc72f2cd642c1e4a2889879a9c80aea5af99d69147d92fc"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-test-direct-results-20261023-v2/results.json",
+      "sha256": "4741652b99323e630dcaaa3c7bdf602bb46b5e76723a53434de0086ab33f8db5"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_imuposer_formal_authorized_20261017_v2/20261012/artifacts/checkpoints/8000.pt",
+      "sha256": "182650cce49290d4a2276cc0b3f215a47345f9a296b88831ab938cc0408b1393"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_imuposer_formal_authorized_20261017_v2/20261013/artifacts/checkpoints/8000.pt",
+      "sha256": "7f9a45d94c84d81f08e3863dc3246d6800610d476bbbb461a4b48f651fb42779"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_imuposer_formal_authorized_20261017_v2/20261014/artifacts/checkpoints/8000.pt",
+      "sha256": "af7f982c663e544c5112e47d953cf70586c20db9307fc920d94871cf9c83e7b8"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/001539.npz",
+      "sha256": "d011e609aa8df4d6154b4ed9e348b2b4768c776de70ab42b062cb0bc89b0eb37"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_imuposer_formal_authorized_20261017_v2/20261012/artifacts/final/8000/001539.npz",
+      "sha256": "95c543317722348612b3b053ba81d489213d9778d8dc1c7495dc50fe767e6f08"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/002137.npz",
+      "sha256": "a86b9c62d728c17cfcf3a9bd716eca9950c939561ab2a80ac2193d66b4d430a4"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_imuposer_formal_authorized_20261017_v2/20261012/artifacts/final/8000/002137.npz",
+      "sha256": "02904548a8f127f1fcc7bb5d94234bdcdc04cfdd63afae22f76ed65840e746a1"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/014437.npz",
+      "sha256": "3ba20ea8b1af17e56779a4588e297baa060d539b59f19efd96421f1a34775f79"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_imuposer_formal_authorized_20261017_v2/20261012/artifacts/final/8000/014437.npz",
+      "sha256": "2cbaeab3cab588af64170a3c2e8500505655b76eeb8a83b80e0344d98be110b7"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/012696.npz",
+      "sha256": "30ccd36ba6a7b26b0a1b77e0228dbe2d8790f7941310077e726e846732ea2cc7"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_imuposer_formal_authorized_20261017_v2/20261012/artifacts/final/8000/012696.npz",
+      "sha256": "85ce9ede324da1991241a0e1fd54b85e08b8a67dea17cf8c3fc6a3f35f4c8474"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_imuposer_formal_authorized_20261017_v2/20261013/artifacts/final/8000/001539.npz",
+      "sha256": "3f669df7c6c5f88971f91306ef79e68eeb6af0f222daa81c9fac0ca1b039aba3"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_imuposer_formal_authorized_20261017_v2/20261013/artifacts/final/8000/002137.npz",
+      "sha256": "bbd25fbe28d04bb55f8d6ccd40dd03156529fe7f73f25cf7aeaf73e5441dbd35"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_imuposer_formal_authorized_20261017_v2/20261013/artifacts/final/8000/014437.npz",
+      "sha256": "d46073608bceba12dd22228e18c31b54a30af9754d82e06a6e444e87d0588745"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_imuposer_formal_authorized_20261017_v2/20261013/artifacts/final/8000/012696.npz",
+      "sha256": "ff46c7f047c8d61ae19508e338b3a7f2e9db36b52c13b8eeb18095337971d06b"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_imuposer_formal_authorized_20261017_v2/20261014/artifacts/final/8000/001539.npz",
+      "sha256": "8d5d1f3680d53d1c13a957d298bbffdf248f9d2ab2423690cb11f8ee9d06e851"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_imuposer_formal_authorized_20261017_v2/20261014/artifacts/final/8000/002137.npz",
+      "sha256": "4a6384cf7691129d58c72e0290ea9d38fe78c9fdc62b59af49f1fc6fb1a1847d"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_imuposer_formal_authorized_20261017_v2/20261014/artifacts/final/8000/014437.npz",
+      "sha256": "b599ffb651515516e43a03ff7be28710964d0131136493ede9114f4ce0439054"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_imuposer_formal_authorized_20261017_v2/20261014/artifacts/final/8000/012696.npz",
+      "sha256": "84976565001b902dabfe4d05c2e25654e9c993cd9db2d8b19803f17addfb7d75"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/run_publication_motionlab_v3.py",
+      "sha256": "850c72dc7e076ee6d947d97553dfb6b3a25bebb3d03e99343000c530545f8872"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/publication_motionlab_runtime_v2.py",
+      "sha256": "d166680633392b419a5af75144d8efd517a80e55c1691023708727170bccb699"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/publication_motionlab.py",
+      "sha256": "c9b6c44b759098cb6123d837f0a27987ab8d0838c9f235cb40cfc1675e0c5631"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/tests/test_publication_motionlab.py",
+      "sha256": "083d02e1e65e69974af006171d86e81613c4dfdcaff983bd78c135e90084daad"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/observe_publication_motionlab_v3.py",
+      "sha256": "bf12d9272475ada77780ccf1764f9c233dd7c34c79036b0757a42b6543d35906"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/check_publication_motionlab_frontend_v3.cjs",
+      "sha256": "940f8c61664a79c473cbed80c431151640d5f585e79ee77f484ffc75e8aae953"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/run_motionlab_pipeline_v3.py",
+      "sha256": "8b8723312bfcc1b0f3658d4d1085b4716ab0bdc92e4bbfa1d86897db8f85e970"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/motionlab-v3-review.html",
+      "sha256": "393362664746291d786af5777625b786d67752a8af61bfc3cfe52ac357537372"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/motionlab-v3-review.js",
+      "sha256": "6c34ea2b01338f56a6e3b7ebbd3eeff204cdc84fa8bdb42297822fb4c1ed7840"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/sample_motionlab_text.py",
+      "sha256": "def67c851b8016c59a96723f2f84ee608bfa6d2f6aa3a3236179c979aae1bcdc"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/publication_motionlab_text_cache.py",
+      "sha256": "273b6197887de2ac7225600ec307daaf849fd7e3375188e0074aefac146b4601"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/tests/test_publication_motionlab_text_cache.py",
+      "sha256": "2231a7603ea42e0e45bbf2214bc8c8adb0d6796223568aab56bc9a09f0ceb420"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/snapshot.json",
+      "sha256": "4e70a43d2cd69580350d5b171ed9d5a2c6f24731b9df3fa556dc1bcd7b2af76d"
+    },
+    {
+      "path": "/home/a200/mount/a40/relatedworks/MotionLab/checkpoints/motionflow/motionflow.ckpt",
+      "sha256": "4137a5d1b488329f603aff89bb677336ab4092d578b15c007a1ea7acfb23657f"
+    },
+    {
+      "path": "/home/a200/mount/a40/relatedworks/MotionLab/checkpoints/clip-vit-large-patch14/config.json",
+      "sha256": "8a09b467700c58138c29d53c605b34ebc69beaadd13274a8a2af8ad2c2f4032a"
+    },
+    {
+      "path": "/home/a200/mount/a40/relatedworks/MotionLab/checkpoints/clip-vit-large-patch14/tokenizer_config.json",
+      "sha256": "deef455e52fa5e8151e339add0582e4235f066009601360999d3a9cda83b1129"
+    },
+    {
+      "path": "/home/a200/mount/a40/relatedworks/MotionLab/checkpoints/clip-vit-large-patch14/tokenizer.json",
+      "sha256": "a83e0809aa4c3af7208b2df632a7a69668c6d48775b3c3fe4e1b1199d1f8b8f4"
+    },
+    {
+      "path": "/home/a200/mount/a40/relatedworks/MotionLab/checkpoints/clip-vit-large-patch14/vocab.json",
+      "sha256": "3f0c4f7d2086b61b38487075278ea9ed04edb53a03cbb045b86c27190fa8fb69"
+    },
+    {
+      "path": "/home/a200/mount/a40/relatedworks/MotionLab/checkpoints/clip-vit-large-patch14/merges.txt",
+      "sha256": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a"
+    },
+    {
+      "path": "/home/a200/mount/a40/relatedworks/MotionLab/checkpoints/clip-vit-large-patch14/special_tokens_map.json",
+      "sha256": "f8c0d6c39aee3f8431078ef6646567b0aba7f2246e9c54b8b99d55c22b707cbf"
+    },
+    {
+      "path": "/home/a200/mount/a40/relatedworks/MotionLab/checkpoints/clip-vit-large-patch14/model.safetensors",
+      "sha256": "a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb"
+    },
+    {
+      "path": "/home/a200/mount/a40/relatedworks/MotionLab/checkpoints/clip-vit-large-patch14/pytorch_model.bin",
+      "sha256": "f1a17cdbe0f36fec524f5cafb1c261ea3bbbc13e346e0f74fc9eb0460dedd0d3"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/callback/__init__.py",
+      "sha256": "59cbb581316b2c238f73d661c51702f210ce14a23b000160a1aa9685118d5193"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/callback/progress.py",
+      "sha256": "b3404323f90ac0b24895e8bcd98407f8b556d589a51951d7e2c0ba21a2644a52"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/config.py",
+      "sha256": "3c4404d94c479fe11b981fe721406165d9d1546c824520dfcf59ef689574dbbc"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/HumanML3D.py",
+      "sha256": "570580ad147896130ec8785d68c36872fe0a9b108b6f68fa6fb1c765d0ea868a"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/MotionFix.py",
+      "sha256": "d54efb174ed59e5768da3cb345947c021a177c96f04ad8dd8c96488d2778d545"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/base.py",
+      "sha256": "6c9f0ded042d00a869ce8e5a6459644a68427f372c5e01a0a519a73340b0ccb0"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/get_data.py",
+      "sha256": "562d66868274fcb06d410cce2780a65ca75c62e999e653fc9c555978edae4067"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/humanml/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/humanml/common/quaternion.py",
+      "sha256": "17e96bb3af31952183453d4dc15f11f88bb940342f532f3860012aeecf1f85ad"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/humanml/common/skeleton.py",
+      "sha256": "bcee4778048295eced2cb0e071c9ff790fa9b78522f7a035a948e007c440c946"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/humanml/data/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/humanml/data/dataset.py",
+      "sha256": "be81f34dc0d1aa08eaeba6f68524372a4118ad3abdac0f78548379a3c20a9448"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/humanml/dataset.py",
+      "sha256": "f46f49b7c4c6a37186b26eac811c7578a2322add41fefa47f07c50dce375de1c"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/humanml/scripts/motion_process.py",
+      "sha256": "0dedc5ab51f9770a39afc3b966fb9a2c94d8694d2a2ced1cf8b91ea90083c1c5"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/humanml/style_dataset.py",
+      "sha256": "0e5d25568bb10feaae52d25d9c3d3a750fbf795c5232121f5659a4a0725c0fbc"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/humanml/utils/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/humanml/utils/get_opt.py",
+      "sha256": "50a26f57049fb33151abcd3e9ffaf7ffba7e6beb1bbc57cc0262365d55f1dc54"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/humanml/utils/paramUtil.py",
+      "sha256": "fe0265f3dcd0d466690d816eae973fcece145f64551cef7e46fed7ef3de80d34"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/humanml/utils/plot_script.py",
+      "sha256": "62e0bb6861d5c45e5cc7dfa200ddf6ed4057b09f6d23c4ecdee546e17124280b"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/humanml/utils/utils.py",
+      "sha256": "b56a96ac1eb0fdb528820e8874468a1fa2d866da8c83d65725d65957a2f07a07"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/humanml/utils/word_vectorizer.py",
+      "sha256": "8810c11fb12f130e10fcfcd8a4b5ced7e8cec3103977111d7ab6edfb7574ce1a"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/sampling/__init__.py",
+      "sha256": "ac512ef2b00e57e473a89b948f07505b09cbc35b7b3e8726b3da336862e23173"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/sampling/base.py",
+      "sha256": "644d00bc355a1d058e1e62b960da3bdd5072392f56c8f8da9680b87f05b5905e"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/sampling/custom_batch_sampler.py",
+      "sha256": "edd856b498d4c6d301085620f642ab809f3c98a59a003444239983bebeb21665"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/sampling/framerate.py",
+      "sha256": "832ae6bec1114b0bee3d622c35e8f5228614fd7661fbb61b94bbd034e8417697"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/sampling/frames.py",
+      "sha256": "5bd00369fe6f9b79a09f4f2ae356e6e52dc40a2e13cb54785fa7e2b2fe69c920"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/tools/collate.py",
+      "sha256": "e38c3a86c2c7a912caede86acb16f2b60daa4764f52b13dc7cc552000d6d1bea"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/tools/tensors.py",
+      "sha256": "e0b8659d4d28b19aaf3a3a0b267f2b0bf8955d3f1019ce38dba444022496bda6"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/data/utils.py",
+      "sha256": "02c3205458a8aab8788ddcd7419ae38482490e070f0babfcab9cd4ccc667741c"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/launch/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/launch/blender.py",
+      "sha256": "8877108b08c38659e74694aed5e0cffefc8f8885a072642cd734014cb97390bb"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/launch/prepare.py",
+      "sha256": "e94490632e86bea71ed4310cd28fa2ad0a9de92affbc657c64ce23f65b919eff"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/launch/tools.py",
+      "sha256": "5e3751baef1e57a99b148b8f607e9a7b3751e83e4f56a4d8ca8d548cc5ce2773"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/content_encoder.py",
+      "sha256": "fbf92b11546db289915d424399259a11af96087984b4affe3b3748fc0e7074fc"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/fc.py",
+      "sha256": "981bcbb6022ac0e51378666dbc228b25cc500bcfdfe3d8c06981a8f6dba9d021"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/humanact12_gru.py",
+      "sha256": "78769bedda5fb6eb39b23d84c5b1eb6e5b2b541a93b6048f99794f982d212073"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/mld_clip.py",
+      "sha256": "c46af818114f9139e099ec64352e3bdc7c74cd66d067087e08c7b12c765ccf55"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/mld_denoiser.py",
+      "sha256": "3c590d66d561e07294a30167de4c90663073b3653b256246fbbfdd1e232af16d"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/mld_vae.py",
+      "sha256": "2109e75532d4f7bbc4b808c5e1b7dbd201454cef2f1df04b23f5b4c2ec8e98fd"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/mld_vae_rope.py",
+      "sha256": "6cc22fc1fd8cc138d9a41619b6228099ccae5e8c149fc81e2c9ae7676096e280"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/motionclip/cross_attention.py",
+      "sha256": "179b2f043871f54ad66965154c71f9aa3384366b4a90fe58326875ed21fdfb3e"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/motionclip/motionclip.py",
+      "sha256": "6e6b0843b6e36a7e2a328c7c3946a365da45144d3281078bc81eb38b769404ea"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/motionclip/paramUtil.py",
+      "sha256": "2dcf4f2766f97f3034ffc48038aef003ccc8d7195afaeacbad5c8bc9d3de30f7"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/motionclip/position_encoding.py",
+      "sha256": "fac8f2c0f727a58e3b2071306bdacc13cd02bfa21768dac8bf8a451875836738"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/motionclip/quaternion.py",
+      "sha256": "cb838656c9404d0a32cf430325e6c85d6c08ac5c6dd2049943e1a3b2e810416b"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/motionclip/rotation2xyz.py",
+      "sha256": "61630df2e86927438726d539c12b562f1435a07f8df831b071c7ea4a586b2fd0"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/motionclip/rotation_conversions.py",
+      "sha256": "5110aa4391e8898fb187727811aedda5e309ea211a27446464cc7e0bef457b62"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/motionclip/smpl.py",
+      "sha256": "0c333b531d16766947ea24b75f6f919e03b169b30a7ae827e455069652caf74c"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/motionclip/transformer.py",
+      "sha256": "5748a31ea9c2ab6c6b4dc37c20ec985187e7b88e1feb266146cfc50c3d38e874"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/rfmotion_clip.py",
+      "sha256": "6c65e4413b83d623ff0fb12a86d26cb1ea01db9a51887460aac17ac15500a9bb"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/rfmotion_denoiser_2path.py",
+      "sha256": "2a19fe4bf8c065c68a345e4923ebc7e1a45abd655eb2dee632d485ff6d9987c5"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/rfmotion_denoiser_3path.py",
+      "sha256": "f882803aa9bf852a9255de7b0f18c7010d2047378c754cdccd1f0956c87bbe39"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/rfmotion_denoiser_3path_crossattention.py",
+      "sha256": "37b7b02cc5997974bce0f56c7d2987e010edcd23924e17fbe953f81892735942"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/rfmotion_denoiser_4path.py",
+      "sha256": "bdfba59cec74f008932de944b79710988087d285a4648b89d3e5710c612daf26"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/rfmotion_vae.py",
+      "sha256": "1c527d229eb2c0dbbdd9604c2f9a9e2eee2933dbde167cbf4de9034a7602b363"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/rfmotion_vae_nativerope.py",
+      "sha256": "ad726b3e4099312788fe52aeefb8df3018817832a38bc3e60d83ec0eb246c1df"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/rfmotion_vae_seperaterope.py",
+      "sha256": "f99d6d6338a742639626b1882653b83550d1a479bd760b66342f39da2612e0a9"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/t2m_motionenc.py",
+      "sha256": "4cc95c750ed5125fb9568ce316655b64d0f01247725339e75562874147cb7b6c"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/t2m_textenc.py",
+      "sha256": "ca15b0ec86faaeeffe047b5f25e2f2d9d86c013194de85cf4a293d1de4cf5119"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/tools/embeddings.py",
+      "sha256": "ed00f45854fdb1b3a40e921e01bf8bf8a277f1bb865b96073c6781c018ce893a"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/tools/transformer_layers.py",
+      "sha256": "1a26eabdea5bf053a8a4516a4e299578157efaeb2a66591e636f710eff2c4c2f"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/uestc_stgcn.py",
+      "sha256": "6e774cc7abba3e504590e125788e7964f08e6397d57c055fa13517010f5b3b2c"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/vision_transformer.py",
+      "sha256": "be6c80532765c7d0e0df3d1b27fc08dc1d7f71829b2e948bde7e9a6c2add7d83"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/architectures/vposert_vae.py",
+      "sha256": "ccedbdb6f79353f3bd921196ae3bdb41b1c5102a0a0cb1a0c117b606f6938068"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/get_model.py",
+      "sha256": "02c7fcf204e99178f5e815cc41157f393f0c1d5fe64f2bd98243cb3ef415185b"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/losses/__init__.py",
+      "sha256": "a53effab2c0518944c6d60cf9ec48cc774009936f9fc5b2f46c90d83e41035de"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/losses/actor.py",
+      "sha256": "4fe61225101ec7f08da1709412baf0173dee5f60f746a34ac369f2f69a6673ba"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/losses/kl.py",
+      "sha256": "f2e8d29e52df784fc3e095bfc849727b44057cb3f763bcc57dd066f3908caf1f"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/losses/mld.py",
+      "sha256": "320921bfaaba51a47d0f9196794349c1e2b94c113c97701fcaf2712f973e09d5"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/losses/rfmotion.py",
+      "sha256": "220c12ddb7b9c6cbaff5097486c2340d18c766bc1f041fd4ed42a455eb395a59"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/losses/temos.py",
+      "sha256": "2ab67366eb6bcc414019a561772828109e2fc4a4c8b90325df8224de9b977ce8"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/losses/tmost.py",
+      "sha256": "b270457801b4c710156223245e15d3a5b420f3297fa2d9c1bb1100c9db6f311e"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/losses/utils.py",
+      "sha256": "e996fcedb87250213e30742b7905f1a6af1508b3d8f4e049f839320ee6240932"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/metrics/__init__.py",
+      "sha256": "2aa971547cce9a8ba73b927ca275667dda42de0616d233ece008e5420c2916bd"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/metrics/compute.py",
+      "sha256": "74ad1ea4d42e1db1729a66870419efd749f3669881cdf91b7ed46e780f6c1ae5"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/metrics/compute_best.py",
+      "sha256": "61ec7e7400bd7e8f9e38c364ef3b11502c141cb57e5a0dab0e22cb408fd5fd55"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/metrics/compute_worst.py",
+      "sha256": "60bc5802397e8261f2191ebe6184a2861cf4f8f2c07e578e401d345886475845"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/metrics/gru.py",
+      "sha256": "e362c296a2eecb3a33d1ff5e06046d58af2521ac5d720691cf23f013a261b4ce"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/metrics/hint.py",
+      "sha256": "ef96e6ac10d7b09a0eaa802c83472690a8a28d99bff9768952c7a9dcb24716b8"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/metrics/inbetween.py",
+      "sha256": "5083539f618fbd1818f27865bb3e982d44c733e4547495f5ce95764bdd109e5b"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/metrics/masked.py",
+      "sha256": "8fceb8b9a1320e14ece2593562e9b35a0cbdb191536d361603c0421468fa570d"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/metrics/mm.py",
+      "sha256": "9823dbefd99c2a4c09ed7e2a730fee2479cc0118c928c88c81912ff5779fda34"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/metrics/motionfix.py",
+      "sha256": "d948f636146730d2f2df2f8d0cd3247d3655a016d77560f8c5ec6d2d781bdcbd"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/metrics/motionfix_hint.py",
+      "sha256": "7e3c4265e0c43d346f2f0ac2d86c5a44f0b943f4486f7a6468a0f88cc7e73249"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/metrics/mr.py",
+      "sha256": "dc59d5c5299848cef6545c267e6590f93f0fb7a7ffbbd58827aa500cc6110703"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/metrics/recon.py",
+      "sha256": "3c95c9c99f4c36d9328c94ec8fb4653e5fe94651a2367d8f8836daf03d605941"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/metrics/sourcehint.py",
+      "sha256": "84c0b35efa108f99437e94af593df9b40909dc01a8deaec3888fddba9e7805fc"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/metrics/sourcetext.py",
+      "sha256": "c83f5c20439d65a9796ff9eae7be090ee256ec54c30eb0c3d30fd73fb9abce0d"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/metrics/sourcetexthint.py",
+      "sha256": "0d8ff5cbd915c7e561385cf56f230d775ce8110a3b81939040452777b4afd39b"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/metrics/stgcn.py",
+      "sha256": "d73bd9a3af2aac70b2ed1773ec746f4e34f887a820f6c4d0d64eec4bac3f9385"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/metrics/style.py",
+      "sha256": "b8f71c13e8ba4a5a30a03a2f912e9791cf7ffb28b805203f24a5e90a5b9981de"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/metrics/texthint.py",
+      "sha256": "6e09fed2f36c8bd73d9613f67a22a28c361e157e8029860e74d7614343c25040"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/metrics/textinbetween.py",
+      "sha256": "32f559b40f898089d7dad17788455d40d0e093bdcfaba5a8780bb6d606477d0d"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/metrics/tm2t.py",
+      "sha256": "06ac6d1f18f86215de2a5db8979679f11162d985f667864aebe9f0a907e1716c"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/metrics/uncond.py",
+      "sha256": "7572bd80e826d0e1687e297a12a98c973f8f526579b93e9c072a8c2aa7b82355"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/metrics/uncond_smpl_paired.py",
+      "sha256": "cc1a46c974fb13ea9deb7aaa5abbd72113cdd23fa300406db99b21c015708a40"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/metrics/utils.py",
+      "sha256": "2501754939d1c0ac1672fec6ac88cb1d6741699bcd98ddc5c4082bc31a6e9658"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/modeltype/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/modeltype/base.py",
+      "sha256": "64f724de31a2b3a66c2aaa88422be085ca93845526a7d9ca776ab9f9de8591b0"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/modeltype/rfmotion.py",
+      "sha256": "dcc75567ae9fc290568621374edd5d32da7c6dcd5ef08f27e6fe9fe6cd08200f"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/modeltype/rfmotion_seperate.py",
+      "sha256": "3f061ad1cfa0c0e5b69676a613a941a7b165f436af2495d6eabce71ef7995fa1"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/operator/__init__.py",
+      "sha256": "d5d517bc233a1c243330fd46af85e230b365235635e1f60876ca964cbca766dc"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/operator/adain.py",
+      "sha256": "3f7c3a64a877c2c978b400f66eac1d60b769c68d0f611318bf305558f88e2de4"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/operator/attention_processor.py",
+      "sha256": "168bb00aa009fceb21a672f3b1a6825eca9d74de32c833eb5ed2b5243fc31721"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/operator/blocks.py",
+      "sha256": "fcaae2b68f2258f984003f995edd7cffbd94b2e4946934309904382d691643b3"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/operator/conv2d_gradfix.py",
+      "sha256": "1f140a5ce7b55a638982aed36dc8b699ed246fceb55cafa2d3f0647c1096b47c"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/operator/cross_attention.py",
+      "sha256": "77d3c9f68668bae19e791cec216d3b13dd974077bad74ecfb1e9ad526954705f"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/operator/position_encoding.py",
+      "sha256": "7a25aac057ae7834b2872db4d5dec7faf0b5d02932ec33c34006dbf18a60f40e"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/operator/position_encoding_layer.py",
+      "sha256": "c0516d4da7f20cda5bfe25edfdb3887a61f8c2296f4eeba0cb9b8cc26b860b5c"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/operator/rope.py",
+      "sha256": "3bcabd853f22f38caa28947094d82fb94f3d5be12505c5f57b01fc7b677f086e"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/operator/scheduling_flow_match_euler_discrete.py",
+      "sha256": "83ba858fb345c1c83d0dafb4e24c05b05c14d23f4e5a825f6af81c327f76e13f"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/operator/self_attention.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/operator/style_encoder.py",
+      "sha256": "c83d3e338e461dd2211df62a4d7fc99674cf9fb98d3ab810cbd832fc5e0aacdd"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/operator/time_embed.py",
+      "sha256": "a0f05d7e92e4ebf6950dd5beb99a88c4e632455d2aeb3e7dc087be63446e8f01"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/tmr/__init__.py",
+      "sha256": "4e93d8b9cd8a033f3758785be1c0ca66c9370873822c897cca27ece8dbd0d875"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/tmr/actor.py",
+      "sha256": "8d8b1a2e270e6f9df680e0af0fbdcabe05522f44cb544ad8b1d9413baeb62fb7"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/tmr/data/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/tmr/data/motionfix_loader.py",
+      "sha256": "14d3c419dd13f22db842d053678c75118a24986968021210bf2d966fcc33c404"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/tmr/load_model.py",
+      "sha256": "03a743b045a6fc74771b08fa8448df4c1608008546b9313b389ce2fa55853402"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/tmr/losses.py",
+      "sha256": "1088b89ec3785224b45a565d606650ddc0ec61b57f27d0f8c9613328f75329d1"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/tmr/metrics.py",
+      "sha256": "4fb0d1464670d18cd80088f01741e39419af666c16f115fd01fd28fd21a0dca1"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/tmr/temos.py",
+      "sha256": "6bf7521fc52ebc1d55f3435b1a77168ade954845c7e798934476f68c48aaca01"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/tmr/text_encoder.py",
+      "sha256": "0526d73fca902a09aa1bb3ed7521d0b48b70336d4427bb282fb9c2afa6729e63"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/tmr/tmr.py",
+      "sha256": "30080c7b06afe3d4fc6941622101f3bc1ea57ab36b8de1df5989fea0dd3fc44d"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/tools/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/tools/hessian_penalty.py",
+      "sha256": "b2993c6d91f568c18c766eab27a279f82a57c678ab0a1e155e69638511ba88df"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/models/tools/tools.py",
+      "sha256": "90c55e6cde2c498e71d5c235a8903e9f0c5287ef159527fabd52208f6edf5b79"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/render/__init__.py",
+      "sha256": "71cf6957955c14474af45c28d8c7a8ca59931f17b128c963d3fa36f81dbbff43"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/render/anim.py",
+      "sha256": "d22a163dc20dc15b144a630f0ba26946d1e0020d8277de53e8b25ead9a19c2a6"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/render/mesh_viz.py",
+      "sha256": "5521031d34986446f91219cd12575d9edf2eb6427b3394ab19309f86bbe7da1f"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/render/video.py",
+      "sha256": "869417c81e8842e5d44867b0bf83fcec5d8a63584dbbe86c428e733457b5df12"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/tools/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/tools/geometry.py",
+      "sha256": "19a2075da54a06fff19f85392df8516cfe477e92253c2477a283a0b479274d58"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/tools/logging.py",
+      "sha256": "2435da3691444f37849bc3105ea09fd5d796a85f29ca2ff28865de9fe667c1df"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/tools/runid.py",
+      "sha256": "65e8f0e55d9064c75bc1228804d8e1d221c55bd3bdd71d695eaa01dab671f534"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/tools/transforms3d.py",
+      "sha256": "9da75c212bf1856a7bae27687b5095b8bf5496be8cc1137906421fa62c99fd8e"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/transforms/__init__.py",
+      "sha256": "30f38221581e341d43522f202f5bd7ca40fefea75b5320acd7df63bfba6615e0"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/transforms/base.py",
+      "sha256": "c1cfadff06bd44177e06b72c706ea822a3eb60fbe862ae4ac91f2723a6a2afba"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/transforms/feats2smpl.py",
+      "sha256": "7c0d53fdebb039a7c5c4ff85267c165aa03d9321ff3fff05d3c3d409798c5aec"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/transforms/identity.py",
+      "sha256": "4fc9fe0413f97289903f6b6e6d3106323a97a6841840b200084374a2af1823e2"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/transforms/joints2jfeats/__init__.py",
+      "sha256": "95b6bb163af75e1fa182fc776c77e2138426ed837bf80358fe6a9aa57d577f6d"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/transforms/joints2jfeats/base.py",
+      "sha256": "2a7361f19c79e0ec4a8dffd0e2b9a369861374b540254fc62b27414634dab6af"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/transforms/joints2jfeats/rifke.py",
+      "sha256": "48a998423dd8f564f30e2fe372d128c7cfdfd9d1c84cc24334a70424f09addf5"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/transforms/joints2jfeats/tools.py",
+      "sha256": "221637313fafae3ce342b39bffd229516573f27eca93efd9bf963f014928cccc"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/transforms/joints2rots/config.py",
+      "sha256": "c58d8464544beeef91c8f597215089fad26ba3d2698288417f8f9679f563b6c3"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/transforms/joints2rots/customloss.py",
+      "sha256": "f64f86274f8840335c9918ec5544a7f1ae9ecb8bdc77756441dfeae3354f6308"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/transforms/joints2rots/prior.py",
+      "sha256": "a3fa0868079bf322d1a20f6e4eeb32cbe409e64db12472c3fb1474a6da7a7014"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/transforms/joints2rots/smplify.py",
+      "sha256": "564599c66b12b79bb378741be15c65d02205b623f239da59b97a3070e90f3637"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/transforms/rotation2xyz.py",
+      "sha256": "dc2b800be433ca8c1ea489bc2eb5153338b53995a1d3ac7a15d971bcdda2a349"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/transforms/rots2joints/__init__.py",
+      "sha256": "31c7446457c19980eaa444d3925ba50ab06b6c92cd097b7b7a52b720d3dda438"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/transforms/rots2joints/base.py",
+      "sha256": "04cdf2189f20188355355eb2e7b36dff834a4c14bc7bc9a09f04caa6353f78a2"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/transforms/rots2joints/smplh.py",
+      "sha256": "fbec086df13a0ed337e467274ab337b408daa3f09bdbd0a9aa1a80a8627b09a3"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/transforms/rots2rfeats/__init__.py",
+      "sha256": "da1a83ed65c65980a08da68da5881879e745f10f3983546980cb9b77815c23cc"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/transforms/rots2rfeats/base.py",
+      "sha256": "5a680f3a6e69fb480336457e6dacf46b2f5d41b28d088196d90f609f337e11ef"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/transforms/rots2rfeats/smplvelp.py",
+      "sha256": "983faa1e1c09e6ae81b0547e457eb25fab93f58179fed83104b926e959b0a80e"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/transforms/smpl.py",
+      "sha256": "03237cdbde01a689326e5a790bb7ecbd21692121ae20e5bc5fba0d96c437ed7d"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/transforms/xyz.py",
+      "sha256": "0b1b9398617638c7bcb14fb570f0b100d4ff0d5765f3a447fedab70775a1c84e"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/utils/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/utils/demo_utils.py",
+      "sha256": "2fdd1fab64b7e1d0c16001731eb1d3140135efe7f038863113fb8b3e20cc7a41"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/utils/easyconvert.py",
+      "sha256": "11cad65b13cee59e4d167bf63f42a0b926b62b3aba67f279db381499200732bd"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/utils/fixseed.py",
+      "sha256": "af640c591ac9fe5e4e7d49aaf740caf7e0ac0ec45396fe7bdb2070f4e46b596e"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/utils/genutils.py",
+      "sha256": "645ba93e305e4185d9ee23dc6b458829806cdf5d45556c3c3bfe7751eb74b8ee"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/utils/geometry.py",
+      "sha256": "fb69e592e201d90f3300f292a1734a85ff2ccb7ec8674025508c0789268cb7ef"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/utils/joints.py",
+      "sha256": "979b26fc1e18bae3bb2e5ac4481106082d9dd6547fc9f5b3c54fa7c691bfcd5c"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/utils/logger.py",
+      "sha256": "d35ea311a4bd13f3bd1d915f269f48ba3505b9c8d7c808c11c032213d6ec414b"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/utils/misc.py",
+      "sha256": "5522aa90d30e50b560f60085f8b10e7d07b869b822a54af4505e3f976cac27f2"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/utils/motionclip.py",
+      "sha256": "92c5c6352bffbd2babc56b2316106f3c1c3b83e0e41c38cfb8e6f25349cfda19"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/utils/rotation_conversions.py",
+      "sha256": "4f9cd089f2cdc031e16be435f116c10a5498772d834b4da9a03947041fa09f82"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/utils/sample_utils.py",
+      "sha256": "31444b0de1b043a977da2f1604617390d9443de3aa202c6e56f54a6c352efea8"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/utils/smpl_body_utils.py",
+      "sha256": "6c85d7c59aa382ae4e3fab0a8a4d68f60047ffe28b4e02d6e2063602fe0502a4"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/utils/smpl_fast.py",
+      "sha256": "8fa3412c0d14c203432b7c97fb1ceea163a2833ec6896c40a3add7b32b8c5540"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/utils/temos_utils.py",
+      "sha256": "67fa98ee5c324b6681f6cc447232c9c7bc4994a1dd3b3cdd207b5d0db7d6fde6"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/rfmotion/utils/tensors.py",
+      "sha256": "24ac4f7addd95718c10d98f83356735f40dca11e19a29d039dc164348b65c643"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/configs/assets.yaml",
+      "sha256": "fb42b6d14efee5b8f78b5b3231a9c2ced67a85c148c68497866576fdfba413cf"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/configs/base.yaml",
+      "sha256": "d10db0878b5094b60b54e7089637528b3f6b691615ce25d2c2c64888c1e44fef"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/configs/config_rfmotion.yaml",
+      "sha256": "b881f8f7fa5d4a65f5428914375e9bad8a5d495f3213f42a266cb2c3ffe7fc98"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/configs/config_rfmotion_hint.yaml",
+      "sha256": "55fa49f8e29dd7365fc30780f23543160f0eb89570c1160cbd2ca13275558a58"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/configs/config_rfmotion_inbetween.yaml",
+      "sha256": "73b91e63d157c1d9b04ea97a4e30a475dd978e221ae6aad4f8f1e7435a02c909"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/configs/config_rfmotion_sourcehint.yaml",
+      "sha256": "365a9eb30771d5e7b267c8fb60634449edf8ce2ef89ae01b3b3e2875e2913f61"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/configs/config_rfmotion_sourcetext.yaml",
+      "sha256": "7b5cf19b43273c3f04c108d2cc3784bdb302af9420fffbded6e9ebb1b5b17e54"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/configs/config_rfmotion_style.yaml",
+      "sha256": "03dfc047506aa2ab29726b5419d2154a1056b9d6fbae5d8963d800ffeab90ddf"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/configs/config_rfmotion_text.yaml",
+      "sha256": "b41450235a1ebf8cdf30c5230564b92c133358f1ae02eba828b75d64da710435"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/configs/config_vae.yaml",
+      "sha256": "b3ba975b1933bccc80ccf295c3327b26bfa377d2566061146119d4dd1a5cb6fa"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/configs/modules/content_encoder.yaml",
+      "sha256": "01ce2a20df626da9ce09de7e045f5520f4c8a889e197fb14723416b2cfb10e25"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/configs/modules/denoiser.yaml",
+      "sha256": "828dd2a4135261c273f391ece0bb234b9ec2ddb565298a2021a5fe84036ff053"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/configs/modules/evaluators.yaml",
+      "sha256": "5653d96dd74ceed77ec75b0947c08fb80e6f8eabdf9b4e1df2b3e5213c7e74d3"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/configs/modules/motion_vae.yaml",
+      "sha256": "15f64a93be24b8758de6dd64fbfc7f53bebb6c0dd33234a69b66632b33e51e01"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/configs/modules/motionclip_params_263.yaml",
+      "sha256": "6d4b5eaa69845a8046b9598489ef78e5783ec2113399297e3ffbcc2dcf1dd292"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/configs/modules/scheduler.yaml",
+      "sha256": "9bbb8882028aeba42bb8e9c2843be1f0a13abd4cdf450c27e00e63ecd6410f50"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/configs/modules/text_encoder.yaml",
+      "sha256": "03952b842ccbcd061938ea714caeeadaa008bb1a8a7588cd32f8203f60e4d8a7"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/datasets/all/Mean.npy",
+      "sha256": "26e136555dab04c94a129d446c26e6b9939cbf045fbf77bcf5462c1fb5a2001c"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/datasets/all/Std.npy",
+      "sha256": "6565a65ed9b31e23c328829a309e1c482be8b85fd23b43d65451a9b19a917f40"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/datasets/all/mean_motion.npy",
+      "sha256": "6574331d90d01bd3969df88fdae2de5f475ec3b6328b214a398c60bc686e65c7"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/motionlab_20261017_v1/datasets/all/std_motion.npy",
+      "sha256": "0971c47de2a1946e8c6bf1a83ad46e74d8aac89372a6d847fad573cfe8f8201f"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_probe_authorized_20261017_v2/20261012/artifacts/text_cache.npz",
+      "sha256": "b2d392089aba8b31034a7d2f27cd39c56ea3cce910f77aa352a03598a1208bc1"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-motionlab-probe-20261017-v2/native_text_scope.json",
+      "sha256": "7b0a1b178a7c415ae3c48eb17f812e58b8fa03924242eeb3b52cde71e5361a62"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_probe_authorized_20261017_v2/20261012/artifacts/interface.json",
+      "sha256": "489f95c4ec842f0f2fc7fa9000d2d6645d888c9360054e627c83acd9ec9ecbfd"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/run_publication_test_motionlab_20261102_v2.py",
+      "sha256": "82c9165460df263f3e671669149629abe0a5cac41c791365e5feac0749795baa"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_motionlab_formal_20261017_v3/plan.json",
+      "sha256": "ca2b2ab9e69794015884ebf2ac3c5bf913362ca138fe110a36d62356ceaeda55"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/analyze_publication_test_motionlab_20261102_v2.py",
+      "sha256": "290e79019e3525a0cb5607908ba8602a94948d3343685c33ebee6440ef51a837"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/check_publication_test_motionlab_20261102_v2.cjs",
+      "sha256": "32ed19fd1d1ba4b3a66a338dbbb9cab6e87d18960dec7b8aec8c7d348cb8104d"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/test-motionlab-20261102-v2.html",
+      "sha256": "db5360a73ec838cfc7205ff3df0d9c9ff2ac9efdeffec48e0ed7504b7f7486bc"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/tests/test_motionlab_test_matrix_20261102.py",
+      "sha256": "cac2ae225579ca42922335f054c4bb6fac63db298bb16ba3e4ac7f09a3f011cd"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/publication_motionlab_cache_20261102_v2.py",
+      "sha256": "7565997426b4dd6ac08bfb0f483e0fb29984d8bcc7f19993de8170ec71360868"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/protocol/motionlab_cache_diagnostic_20261102_v1/status.json",
+      "sha256": "8f4f4c4bd222c15effaf2010ca7b95992f3a993a3784414db21f8b812a1c570c"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-motionlab-formal-20261017-v3/completion_delivery.json",
+      "sha256": "c60f12c64d9e2953ace6890107ba53aed75fa03ffe91ba6c64d5dc43619afda6"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261012/artifacts/checkpoints/8000.pt",
+      "sha256": "26d33a3cf3c7a08fcebfc0705ae630a25bf53387f415fbd09780ff406d206987"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261013/artifacts/checkpoints/8000.pt",
+      "sha256": "17a7a17850a1d682adbcae52e0564184700509bdb37380491017c94052d9097f"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261014/artifacts/checkpoints/8000.pt",
+      "sha256": "d4b1b589f5654e3a79284de8a1bda251d7b0bba02cfe1f2607584e606986454f"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261012/artifacts/final/8000/motionlab_text-20261112/001539.npz",
+      "sha256": "9b5ca2dafa25f229b9a3ace499a3d0612cda9b30edd5b24d2a6c0fed18c27b78"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261012/artifacts/final/8000/motionlab_text-20261112/002137.npz",
+      "sha256": "4e6622be914daa5dc6141117e273ddf5154d3f357aff37f257578d7a6402767a"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261012/artifacts/final/8000/motionlab_text-20261112/014437.npz",
+      "sha256": "e18e7e2edd4c3c40cfe06c991afa42ee8ca9cf310a9fd59e1dd528e56e2394c4"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261012/artifacts/final/8000/motionlab_text-20261112/012696.npz",
+      "sha256": "5073bf0f13e8718c3992c9fcb114e9993f34867622e5c70164ec57d965918cee"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261012/artifacts/final/8000/motionlab_imu-20261112/001539.npz",
+      "sha256": "ad2e08bf3273fc5aebf334f0260be1bd2082739d7b1f5151815d86243040b380"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261012/artifacts/final/8000/motionlab_imu-20261112/002137.npz",
+      "sha256": "010051a7a2933db87e090dba6b8f2aadca96d5aa23f3ff6c8080b10b9c8892bf"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261012/artifacts/final/8000/motionlab_imu-20261112/014437.npz",
+      "sha256": "5dad41ad502d8be92c38fa67d51961511a6670cfa854c67a0eb12bd97890aa4a"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261012/artifacts/final/8000/motionlab_imu-20261112/012696.npz",
+      "sha256": "7b77fcac5338240e260f5a6f46d8e42b49accfec426c01fe7c1cfd6d5d6b7007"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261013/artifacts/final/8000/motionlab_imu-20261112/001539.npz",
+      "sha256": "68c954edb4f959a9e8b18b216d628b631d407f666928b4eedda6fec5c0f8f064"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261013/artifacts/final/8000/motionlab_imu-20261112/002137.npz",
+      "sha256": "ca310e2054397872999bb54ae4db37d62031a681213707ce128f2d1d2251bf04"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261013/artifacts/final/8000/motionlab_imu-20261112/014437.npz",
+      "sha256": "bbe383ca37bf1681da661d2b69597730747a02acd972aadceb63122aa0ad9239"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261013/artifacts/final/8000/motionlab_imu-20261112/012696.npz",
+      "sha256": "cd523a83a052707c4a19ad646e339735739015d4771036789dd765a343ca4c1a"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261014/artifacts/final/8000/motionlab_imu-20261112/001539.npz",
+      "sha256": "76f35950dfc1900f870bd568da4ec6a5ae3700c69235922fc676780929820141"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261014/artifacts/final/8000/motionlab_imu-20261112/002137.npz",
+      "sha256": "885aa07b706b33cd4e956166856aefe841af09c62f29aeacab316fb2e0f41df9"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261014/artifacts/final/8000/motionlab_imu-20261112/014437.npz",
+      "sha256": "2432e2d112a1b18b3d0d93a8a8c6cfca33748e5826359cbf0c516d02b97f264d"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261014/artifacts/final/8000/motionlab_imu-20261112/012696.npz",
+      "sha256": "039dc619d37ea7e1ea92fb10a4ec587d38b6a3d702d5a42a95b48b1521782890"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/run_publication_resources_20261103_v2.py",
+      "sha256": "583617545c37bfa22fc25f6115d44cf68a088b9caae852593f02b3b03e7210ca"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_multimodality_20261019_v1/plan.json",
+      "sha256": "4d9531b28a79181ff7ef5b351ea3fd0e15df0b28f87a8d16330ecd3b44694fbe"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_direct_formal_20261016_v1/plan.json",
+      "sha256": "ed97504b00d2cbed96e3c2361b5d746fe95acdcacb37bc5b89092d006038f418"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_test_imuposer_20261102_v1/plan.json",
+      "sha256": "e206c59fc9fb2ea9304d2f6993fdd2eb77eb58077d64b77869b1c52c524641ac"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_test_motionlab_20261102_v2/plan.json",
+      "sha256": "f464cacf848e242e017a990cca52542a7ed19243ccce967aa3c3c5a63574021f"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/resources-20261103-v2.html",
+      "sha256": "8c2826481660de5512e83dd407b12f74b44e7ecceb916cee51e67317d6595bfe"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/resources-20261103-v2.js",
+      "sha256": "35acfa10a8d47f842055ffdc20f947a8263fcd13bb7efc2da67549b287bb3e77"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/check_publication_resources_20261103_v2.cjs",
+      "sha256": "cc7782f7a55987e0fe146411b361cdd11905a72b0582fe929bd964ef91d8cd38"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/tests/test_publication_resources_20261103.py",
+      "sha256": "1cb7143a5046b3c880e4f94c0b69daea7b1f5b0ddcc40c2527a687743feb71b0"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_probe_authorized_20261016_v1/20261012/artifacts/text_cache.npz",
+      "sha256": "8fc110419ad2af2ec0d71e7fd6e159531f90507cd6173e8d874450c2149e5bf6"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_reference_ablation_authorized_20261014_v1/20261012/artifacts/absolute/checkpoint-8000.pt",
+      "sha256": "22cdef19875418339cbcc1b34905a9db9a6509d6006c2485a951fe26d5f978eb"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_controlnet_formal_authorized_20261015_v1/20261012/artifacts/controlnet/checkpoint-8000.pt",
+      "sha256": "cd69647dba081e5cebd2a6f7bd04116875152544f9c8d14494261a608316a394"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_frozen_copy_formal_authorized_20261016_v1/20261012/artifacts/frozen_copy/checkpoint-8000.pt",
+      "sha256": "eb09f58cec8e2a115d7d018186dcd575792c11a281a00853d16d75ddd1ff95ef"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/checkpoints/simple_text_imu/8000.pt",
+      "sha256": "4762a6a250c3103248f203e8448839ee17cb2484e4cb7c81f1c0db9367603c17"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/checkpoints/simple_imu_only/8000.pt",
+      "sha256": "2891a959b05ace915e0f86dfdf0f0f6ec3d23a4634c2032527d7678b2f2d8d8d"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/absolute-20261012-20261112/artifacts/002059.npz",
+      "sha256": "7ca5bfd97bfb98b82c8bd7a3ad9cb4634d60781b702cc8889bca44bfcee456a3"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/absolute-20261012-20261112/artifacts/002107.npz",
+      "sha256": "909ed3c79b1415a6fba272f8c94119d66bfc60465ea306369baf68ae75215bf4"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/absolute-20261012-20261112/artifacts/006504.npz",
+      "sha256": "eb96a1ef3113d08fd1bfa48e3d99ecaa8f45e6adec6d0404ff57a861698917a1"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_controlnet_full_authorized_20261016_v1/controlnet-20261012-20261112/artifacts/002059.npz",
+      "sha256": "ab2d17a4c290233ae4e697af37506aafee9ae351365e5b52fce6ce5b92ddbfa3"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_controlnet_full_authorized_20261016_v1/controlnet-20261012-20261112/artifacts/002107.npz",
+      "sha256": "6b69e9fe6e878729d25508321999849d494677a8fb79c04e27121c39f873fb89"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_controlnet_full_authorized_20261016_v1/controlnet-20261012-20261112/artifacts/006504.npz",
+      "sha256": "b8617a29e1a4ccea086a43bc6709903da90def864ea19328a1adaacfbaa76a30"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_frozen_copy_full_authorized_20261016_v1/frozen_copy-20261012-20261112/artifacts/002059.npz",
+      "sha256": "21fec0f743f7641acc737b03cac82a2bd6531119ef2278dd365aad006829fb4f"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_frozen_copy_full_authorized_20261016_v1/frozen_copy-20261012-20261112/artifacts/002107.npz",
+      "sha256": "a8eb3aa6392d280870c894c3a0df6f24a426007a7b907cc981fed06c1ffe66d5"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_frozen_copy_full_authorized_20261016_v1/frozen_copy-20261012-20261112/artifacts/006504.npz",
+      "sha256": "3e7813fb1ea3cda17b5efb6f47ee86bfe282b2897d69a81ca3918673bc06992a"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/006504.npz",
+      "sha256": "f84c742d2dd4567fe25206b02b9dc4407ae1988ec6c2c9b0ad30119b24d1f6c3"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/002059.npz",
+      "sha256": "c30116e0759c03ffc1008f1a43a9fb5ecc4f981b500a802b5dd8e170391e3c22"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_text_imu/8000/002107.npz",
+      "sha256": "52e1c0fa2d55b8d62d2f0a6f86d89fe1c94a7ba75a0438e88c72848000f6c0e4"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/006504.npz",
+      "sha256": "2a6074e8b35fc6e14cfbc85bc426206e016762e37a7bea0f793b782b26e002e8"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/002059.npz",
+      "sha256": "a195b6dd7602afc6228d7dc381fc48d88847e9fe07b6d500b42d8902be491b74"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_direct_formal_authorized_20261016_v1/20261012/artifacts/final/simple_imu_only/8000/002107.npz",
+      "sha256": "b309a0d23035cfb7d95029e6d005e8f7750a43379335433b3eba818277ccd42c"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_imuposer_formal_authorized_20261017_v2/20261012/artifacts/final/8000/006504.npz",
+      "sha256": "fe95495d4b5420a3b04b6346dd4d8717cbf9b9dfe38a54d6a9410c5d0fe6cc89"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_imuposer_formal_authorized_20261017_v2/20261012/artifacts/final/8000/002059.npz",
+      "sha256": "a02440333c8b358e56acd1538dc96d7a1985fcd3d54edfb44339fd32bf7689b9"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_imuposer_formal_authorized_20261017_v2/20261012/artifacts/final/8000/002107.npz",
+      "sha256": "3271691a5b49d44e3fc7e596beece497dbf05976fb92f0f8d7c7d40a83dd65ab"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261012/artifacts/final/8000/motionlab_text-20261112/006504.npz",
+      "sha256": "78cba34626b69911ff32366706091a61239f4477a77d1be82f91a2aaf371cc70"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261012/artifacts/final/8000/motionlab_text-20261112/002059.npz",
+      "sha256": "b54c3aaba88ff7ab933bde19f8d61709a8072372ac87d7887eac3f2c0e84a659"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261012/artifacts/final/8000/motionlab_text-20261112/002107.npz",
+      "sha256": "5afea5fa9aeea6b6967a62bed0b103315dcb65915ae1cf9ee566afd5f1d01bc8"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261012/artifacts/final/8000/motionlab_imu-20261112/006504.npz",
+      "sha256": "d162d76bce799d2f5a458a3e359ec03d612d0a8456478181d49728af0e87ccfe"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261012/artifacts/final/8000/motionlab_imu-20261112/002059.npz",
+      "sha256": "4ca97563e6fb1b40c17622a1eb09ab86d1a2b2aea073e2c80d99ac9cd68bdb49"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_motionlab_formal_authorized_20261017_v3/20261012/artifacts/final/8000/motionlab_imu-20261112/002107.npz",
+      "sha256": "2d480d5f47b5b7ecdc1f7a11dcc7fd85717d9db217d0fc32f89f3f9d8b13fb10"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/006504.npz",
+      "sha256": "3cd019de5adb6aaafb25868cbff0d92b7298323856f4fff8c5e7e1fed5729e95"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/002059.npz",
+      "sha256": "742e8813719f398a8fadc854497489ec5960bb65c3fb7aba9b8b7b429b7d564b"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/002107.npz",
+      "sha256": "4c7b579e43126048de097af715a8c0ecb2b8ac089b8d7c6b5efb253757b9cbf1"
+    }
+  ],
+  "preferred_gpu_uuid": "GPU-43c2f925-db05-c655-bb46-25196d0627d6",
+  "repeats": 5,
+  "warmups": 1,
+  "sampling_seed": 20261112,
+  "parity_atol": 2e-05,
+  "budget": {
+    "absolute_seconds": 7200,
+    "per_model_seconds": 1200,
+    "memory_bytes": 12884901888,
+    "minimum_free_bytes": 8589934592,
+    "training_updates": 0,
+    "first_failure_stop": true,
+    "automatic_failure_retry": false
+  }
+}
