@@ -1,0 +1,11 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>双前臂示范 · 夜间配对实验</title><link rel="stylesheet" href="/static/experiment-review.css">
+<style>main{max-width:1200px;margin:auto}button,select,input{font:inherit}progress{width:min(32rem,90%)}#poses{display:flex;gap:.7rem;flex-wrap:wrap}figure{margin:0}canvas{background:#f5f8fa}section{margin:1.5rem 0;overflow:auto}table{border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:.4rem .6rem;border-bottom:1px solid #ccc;text-align:right}#signals{max-width:100%}</style>
+<header><a href="/">ITM</a><strong>无头佩戴 · 双前臂条件对照</strong></header><main>
+<section><h2>夜间队列</h2><p id="state">正在读取调度状态…</p><progress id="progress" max="4239" value="0"></progress><p id="counts"></p>
+<a href="/static/paired-challenges-20261120.html?run=patent-feedback">上一批单头平滑反馈</a> · <a href="/analysis-assets/patent-forearms-20261124-v1/run.log">完整调度与采样日志</a></section>
+<section id="review" hidden><h2>第一组权重与采样种子的配对回看</h2><label>来源 <select id="source"></select></label> <button id="play">播放</button> <label>帧 <input id="frame" type="range" value="0" min="0" max="1"></label>
+<p id="caption"></p><div id="poses"></div><div id="metrics"></div>
+<h3>安装点加速度模长（m/s²）</h3><label>部位 <select id="side"><option value="left">左前臂</option><option value="right">右前臂</option></select></label>
+<p>黑线为原始输入，蓝线为正确示范，橙线为左右互换，绿线为关闭 IMU。曲线均按同一原始朝向恢复，并排除首尾各三帧。</p><canvas width="900" height="160" id="signals"></canvas></section>
+<section id="reports"></section></main><script src="/static/patent-forearms-20261124.js"></script></html>
