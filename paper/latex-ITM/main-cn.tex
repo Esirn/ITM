@@ -1,18 +1,35 @@
 % !TeX program = xelatex
 % !TeX encoding = UTF-8
 % !BIB program = bibtex
-\documentclass[lettersize,journal]{IEEEtran}
+% IEEEtran selects its legacy Times fonts while the class is loading.
+% Use their available T1 shapes, then configure Unicode fonts below.
+\RequirePackage[T1]{fontenc}
+\documentclass[journal]{IEEEtran}
 \usepackage{iftex}
 \ifXeTeX\else
   \PackageError{ITM}{Please compile main-cn.tex with XeLaTeX}{Select XeLaTeX in TeXstudio or Overleaf.}
 \fi
 % Fandol ships with TeX Live; no Windows-only fonts are required.
 \usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\setmainfont{texgyretermes-regular.otf}[
+  BoldFont=texgyretermes-bold.otf,
+  ItalicFont=texgyretermes-italic.otf,
+  BoldItalicFont=texgyretermes-bolditalic.otf
+]
+% Chinese has no small-caps shape; preserve Song in IEEE section headings.
+\setCJKmainfont{FandolSong-Regular}[
+  Extension=.otf,
+  BoldFont=FandolSong-Bold,
+  ItalicFont=FandolKai-Regular,
+  SmallCapsFont=FandolSong-Regular,
+  SmallCapsFeatures={}
+]
 \usepackage{amsmath,amssymb}
 \usepackage{graphicx}
 \usepackage{booktabs,tabularx,array}
 \usepackage{seqsplit}
 \usepackage{cite}
+\usepackage{xurl}
 \usepackage[hidelinks]{hyperref}
 \newcolumntype{L}{>{\raggedright\arraybackslash}X}
 \setlength{\emergencystretch}{1em}

@@ -1,183 +1,161 @@
 % !TeX root = ../main-cn.tex
-% Converted from paper/论文草稿.md; UTF-8.
+% UTF-8. Implemented expanded canonical U100, SHA be0d7fe7..., 2026-10-12.
 \section{方法}
 \label{sec:3_method}
 
+\subsection{任务与输入表示}
 
-\subsection{Problem Formulation}
+给定文本$c$、稀疏惯性序列$I$、有效传感器mask $m$、真实时间戳$\tau$和噪声$z$，模型生成完整动作$x=G_\theta(c,I,m,\tau,z)$。
+文本指定全身动作意图，惯性观测约束局部运动，未观测部位由条件生成先验补全。
+配对动作提供训练监督与控制诊断；不同合理生成可以在未观测部位偏离唯一GT。
 
-给定文本描述 $c$、稀疏 IMU 序列 $s$、传感器有效 mask $m$ 和随机噪声 $z$，ITM 学习条件分布 $p_\theta(x\mid c,s,m)$，并生成动作样本 $x=G_\theta(c,s,m,z)$。
-文本描述动作语义，IMU 提供局部身体部位的连续时序控制，mask 指明实际可用的传感器。
-由于随机噪声允许同一组条件产生多个合理动作，任务目标不是确定性恢复唯一 ground truth，而是在保持文本语义和动作自然性的同时响应给定 IMU。
-
-动作采用 HumanML3D 263D representation。
-该表示联合编码根节点运动、局部关节位置、关节旋转、关节速度和足部接触；生成后使用 HumanML3D 的 \texttt{\seqsplit{recover\_from\_ric}} 过程积分根节点运动，并把局部关节坐标转换为 22 个全局三维关节。
-IMU表示为6个固定槽位，每个槽位每帧包含3D acceleration和3x3 orientation，共12D。
-方向采用完整旋转矩阵，是为了直接保存传感器坐标系朝向并与Slerp重采样兼容；将其改为连续6D旋转表示是可行的输入消融，但不属于当前实现。
-
-\subsection{Standard Virtual IMU Bridge}
-
-我们通过 HumanML3D \texttt{\seqsplit{index.csv}} 将 HumanML3D motion 映射回 AMASS/SMPL 序列，并从 SMPL/AMASS 生成标准虚拟 IMU。
-缓存频率为 30 FPS，训练和采样时重采样到 MDM 的 20 FPS。
-Acceleration 使用线性插值，orientation 使用 Slerp。
-每个 IMU 序列保留 6 个固定槽位：
+动作采用HumanML263，每帧包含根运动相关4维、非根关节局部位置63维、旋转126维、关节速度66维和足接触标记4维。
+推理后通过\texttt{\seqsplit{recover\_from\_ric}}恢复22关节世界位置。
+IMU输入为
+\[
+I\in\mathbb{R}^{B\times T\times6\times12},
+\]
+每槽位包含世界线性加速度$a_t\in\mathbb{R}^3$和全局朝向$R_t\in SO(3)$的9个矩阵元素。
+当前输入不含重力、角速度或安装点位置；朝向来自合成源动作，不是未经融合的设备原始测量。
 
 \begin{table}[t]
 \centering
-\caption{虚拟 IMU 的固定传感器槽位}
-\label{tab:result-1}
+\caption{固定槽位与当前输入配置}
+\label{tab:sensor-slots}
 \footnotesize
-\setlength{\tabcolsep}{3pt}
-\renewcommand{\arraystretch}{1.15}
 \begin{tabularx}{\linewidth}{LL}
 \toprule
-Slot & Part \\
+槽位 & 身体部位 \\
 \midrule
-0 & Left Wrist \\
-1 & Right Wrist \\
-2 & Left Thigh \\
-3 & Right Thigh \\
-4 & Head \\
-5 & Pelvis \\
+0／1 & 左腕／右腕 \\
+2／3 & 左大腿／右大腿 \\
+4／5 & 头部／骨盆 \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
+head输入仅使用slot4，wrists使用slot0与slot1，未观测槽位由mask排除。
+当前权重联合训练这两种配置；单头主线指任务与主表的重点，不表示该权重是head-only专训。
 
-融合模型训练使用两种配置：head-only，即slot 4；wrists，即slots 0和1。
-头部配置对应头显、耳机和智能眼镜等常见设备，也是传感器最少、全身动作最欠定的设置；双腕配置对应智能手表或手环，能够提供更直接的上肢控制信号。
-两者分别用于检验“文本补全未观测身体”和“IMU控制局部运动”两类互补现象。
-数据规模为7009 train、434 val、1333 test aligned records。
+\subsection{同源虚拟IMU数据桥}
 
-\subsection{Frozen MDM Backbone}
+利用HumanML来源索引和文本时段定位AMASS原始动作\cite{guo2022humanml3d,mahmood2019amass}，读取姿态、体形与平移，用SMPL计算关节、表面顶点及身体段旋转\cite{loper2015smpl}。
+目标与IMU由同一源动作构建，保留源身体比例，没有再统一到标准HumanML骨长。
+因此采用HumanML263格式与MDM标准化不意味着本开发数据等同于标准HumanML测试分布。
 
-我们使用官方MDM HumanML3D checkpoint \texttt{\seqsplit{humanml\_trans\_enc\_512/model000475000.pt}}。
-该模型使用CLIP ViT-B/32编码文本，Transformer latent width为512，包含8层Transformer Encoder，diffusion steps为1000，最大序列长度为196 frames。
-训练期间冻结MDM和CLIP，不更新其参数。
+目标支路导出22关节20Hz动作和263维编码，保留计算末端速度所需的额外源帧。
+IMU支路对安装点位置作二阶时间差分，使用既定5帧平滑和边界处理，朝向取对应身体段全局旋转；头部使用顶点411与segment15。
+缓存为30Hz，输入按同一真实时段重采样到20Hz：加速度线性插值，朝向采用SLERP。
+不以时间拉伸或缺失末端外推填齐配对。
 
-冻结 MDM 的目的有三点。
-第一，保留官方模型已经学到的文本到动作生成先验。
-第二，降低训练成本，使实验可在单卡上快速迭代。
-第三，保证初始化时 Text-only 路径与官方 MDM 一致，便于分析 IMU 控制是否真正产生增量作用。
+源坐标基转换后，由GT关节确定共同canonical旋转$Q$及原点$o$。
+其作用可写为
+\[
+p'=Q(p-o),\qquad a'=Qa,\qquad R'=QR.
+\]
+当前朝向估计还使用离线序列处理，因此这是同源配对坐标准备，不是仅凭真实IMU完成的在线标定。
+加速度标准化统计只使用128train的14,876个唯一20Hz帧，不重复计入head／wrists配置。
+动作标准化使用绑定MDM权重的Mean／Std，val只接受固定统计。
 
-\subsection{Sparse IMU Encoder}
+\subsection{冻结基座与时序编码}
 
-IMU encoder 输入为：
+当前基座为MDM HumanML3D权重\texttt{\seqsplit{humanml\_trans\_enc\_512/model000475000.pt}}\cite{tevet2023mdm}。
+其CLIP ViT-B/32编码文本，Transformer隐藏维度512、8层，扩散过程为1000步，目标最多196帧。
+训练冻结MDM与CLIP，仅更新惯性编码器和适配器。
 
-\[s\in\mathbb{R}^{B\times T\times6\times12}.\]
-$B$表示batch size，$T$表示动作帧数，6为固定传感器槽位数，12为每个传感器的3维加速度和9维方向矩阵。
-每个 12D sensor feature 先通过共享线性层投影到 512D，并加入可学习 sensor embedding。
-随后使用 sensor mask 在传感器维度做 masked mean pooling，得到每帧一个 512D token。
-该序列再输入 2 层、8 heads 的 temporal Transformer Encoder，得到 IMU control feature：
+编码器使用固定槽位拼接：先将无效槽位清零，拼接六槽12维特征与6维mask，得到每帧78维输入。
+两层线性映射及GELU将其投影到512维，保留槽位顺序。
+以真实秒时间戳构造正弦时间编码，再输入2层、8头的时序Transformer。
+编码器输出逐帧512维特征$E(I,m,\tau)$；它使用完整片段上下文，当前不属于实时因果模型。
+该描述对应\texttt{\seqsplit{ordered\_concat}}与\texttt{\seqsplit{physical\_sinusoidal}}配置，不沿用历史mask平均池化版本。
 
-\[C_{\mathrm{imu}}\in\mathbb{R}^{B\times T\times512}.\]
-$C_{imu}$是逐帧控制序列，其中每个时间步由一个512维向量概括当前有效传感器及其前后时序上下文。
-本文在时序编码前进行多传感器pooling。
-这使模型能够直接支持可变sensor mask，但也可能削弱不同传感器之间的显式交互。
+\subsection{静态参照差分与逐层适配器}
 
-\subsection{Zero-initialized Residual Adapters}
+当前实现为每段观测构造同长度的静态参照：
+\[
+a_t^{\mathrm{ref}}=0,\qquad R_t^{\mathrm{ref}}=R_0.
+\]
+两者采用相同标准化、mask和时间戳，控制特征为
+\[
+C=E(I,m,\tau)-E(I_{\mathrm{ref}},m,\tau).
+\]
+这是分别编码后相减，而不是先作原始信号差。
+物理加速度0在z-score标准化后通常不是数值0。
+训练时两条编码路径共享dropout随机计划，使相同输入不产生随机伪差异。
 
-我们在 MDM 的 8 个 Transformer layer 后分别添加一个零初始化线性 adapter：
+令$g$为条件存在标志，$v_t$为有效帧标志，第$l$层的更新为
+\[
+H_l=\operatorname{MDMLayer}_l(H_{l-1})
+       +g\,v\,W_l C.
+\]
+8个线性适配器分别零初始化；当前差分模式的bias固定为0，训练不更新bias。
+控制序列前补零token，并将其门控关闭，不修改MDM前置文本／时间步token。
+无有效传感器、条件dropout或显式IMU关闭时，残差严格为0；不能仅以输入数值0表达设备缺失。
+Text-only参考还使用原MDM编码器旁路。
 
-\begin{align}\widetilde H_l &= \operatorname{MDMLayer}_l(H_{l-1}),\\ H_l &= \widetilde H_l + W_l C_{\mathrm{imu}}+b_l.\end{align}
+$I=I_{\mathrm{ref}}$时$C=0$，只说明控制增量关闭，冻结MDM仍能根据文本和噪声生成头部运动。
+静态朝向与零加速度是有效观测，但不能唯一确定世界位置或初始速度。
+因此参照差分不是设备零偏、安装外参、重力或漂移的校准。
 
-每层 adapter 独立，不共享参数。
-由于 adapter 权重和 bias 都初始化为 0，初始模型与原始 MDM 完全等价。
-训练过程中，IMU encoder 学习提取控制特征，adapter 学习将这些特征注入不同层的 motion tokens。
+\subsection{当前训练目标与配置}
 
-需要注意的是，MDM 内部序列包含一个 text/timestep condition token 和 T 个 motion tokens，而 IMU 只对应 T 个时间帧。
-因此我们在 control sequence 前补一个 zero token，使其与 MDM 的 T+1 token 对齐。
-
-\subsection{Training Objective}
-
-基础融合模型（工程记录名Stage-1）使用官方 MDM diffusion loss，即 predicted x\_start reconstruction loss。
-训练时文本条件和 IMU 条件独立 dropout：
-
-\begin{itemize}
-\item text dropout probability: 0.1。
-\item IMU dropout probability: 0.1。
-\end{itemize}
-
-训练超参数如下：
+当前U100使用均匀的干净动作预测损失：
+\[
+\mathcal{L}_{\mathrm{denoise}}
+ =\mathbb{E}_{x_0,t,\epsilon,c,I}
+   \left[\frac{\|\hat{x}_0(x_t,t,c,I)-x_0\|_2^2}{263T}\right].
+\]
+每段按真实长度计算平均损失，每16个完整片段等权累积梯度后更新一次。
+文本与IMU独立以0.1概率关闭，为推理条件分支提供训练样本。
+这种去噪训练使用随机时间步和带噪动作，不等同于确定性输入到动作回归。
 
 \begin{table}[t]
 \centering
-\caption{训练配置}
-\label{tab:result-2}
+\caption{当前U100开发训练配置}
+\label{tab:current-training}
 \footnotesize
-\setlength{\tabcolsep}{3pt}
-\renewcommand{\arraystretch}{1.15}
 \begin{tabularx}{\linewidth}{LL}
 \toprule
-Item & Value \\
+项目 & 配置 \\
 \midrule
-Training records & 7009 \\
-Sensor configs & head, wrists \\
-Epochs & 5 \\
-Batch size & 16 \\
-Optimizer & AdamW \\
-Learning rate & 1e-4 \\
-Gradient clipping & 1.0 \\
-Frozen modules & MDM, CLIP \\
-Trainable modules & IMU encoder, 8 adapters \\
+独立来源 & 128train，32val \\
+传感器训练配置 & head与wrists联合 \\
+训练轮数／更新数 & 100epoch／1600updates \\
+训练实例曝光 & $128\times2\times100=25600$ \\
+每更新实例数 & 16个完整片段 \\
+优化器／学习率 & AdamW／$5\times10^{-5}$ \\
+weight decay／梯度裁剪 & 0.01／1.0 \\
+最终权重选择 & 第100epoch，未按val挑checkpoint \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
+当前主模型没有头部位置／速度、jerk、足接触或物理辅助损失。
+head位置／速度候选已完整训练并在同8val比较，因局部速度及全局误差代价未采用，结果在实验节单列。
+增加生成评价不要求直接优化FID或检索指标，损失改变需独立消融。
 
-五个 epoch 的 loss 为：
+\subsection{四分支条件引导}
 
-\begin{quote}0.07791, 0.08080, 0.07893, 0.07619, 0.07642\end{quote}
+同一步的四分支预测为$f_{00}$、$f_T$、$f_I$与$f_{TI}$，分别表示无条件、仅文本、仅IMU与联合条件。
+定义
+\[
+\begin{aligned}
+\Delta_T&=f_T-f_{00},\qquad \Delta_I=f_I-f_{00},\\
+\Delta_{TI}&=f_{TI}-f_T-f_I+f_{00}.
+\end{aligned}
+\]
+并组合为
+\[
+f_{\mathrm{guided}}
+=f_{00}+s_T\Delta_T+s_I\Delta_I+s_{TI}\Delta_{TI}.
+\]
+当前主表使用$(s_T,s_I,s_{TI})=(2.5,1,1)$，与MDM参考的text CFG2.5匹配。
+该设置可化简为$f_{TI}+1.5(f_T-f_{00})$；联合项是代数组合，不是已测得的模块贡献。
+同一来源的U与MDM使用匹配初始及逐步寻址噪声，以减少单次随机性的比较干扰。
 
-基础融合模型不包含显式 IMU consistency、velocity consistency、joint trajectory、foot contact 或 physics loss。
-实验中该模型能够响应 IMU，但 jerk 偏高，因此我们进一步引入轻量的关节空间正则。
+\subsection{待验证的静态控制候选}
 
-在正则化主模型中，我们保持MDM和CLIP冻结，从基础融合checkpoint继续训练IMU encoder和adapters。
-新增辅助损失包括active sensor trajectory loss、active sensor velocity loss和jerk regularization。
-本文主模型（实验记录名\texttt{\seqsplit{stage2b\_balanced\_b}}）使用如下设置：
-
-\begin{table}[t]
-\centering
-\caption{训练配置}
-\label{tab:result-3}
-\footnotesize
-\setlength{\tabcolsep}{3pt}
-\renewcommand{\arraystretch}{1.15}
-\begin{tabularx}{\linewidth}{LL}
-\toprule
-Item & Value \\
-\midrule
-Resume checkpoint & \texttt{\seqsplit{stage1\_full\_pilot\_v2.pt}} \\
-Output checkpoint & \texttt{\seqsplit{stage2b\_balanced\_b.pt}} \\
-Epochs & continue to 8 \\
-Batch size & 16 \\
-Learning rate & 5e-5 \\
-Trajectory loss weight & 1.0 \\
-Velocity loss weight & 0.1 \\
-Jerk loss weight & 0.003 \\
-Frozen modules & MDM, CLIP \\
-Trainable modules & IMU encoder, 8 adapters \\
-\bottomrule
-\end{tabularx}
-\end{table}
-
-
-辅助损失先将 normalized HumanML3D 263D motion 反标准化，再通过 torch 版 \texttt{\seqsplit{recover\_from\_ric}} 恢复 22 joints。
-Active sensor joints 按配置选择：head 对应 joint 15，wrists 对应 joints 20 和 21。
-该设计不引入 SMPL decoder、cross-attention 或完整 ControlNet backbone copy。
-
-作为方法消融，我们还加入 frozen MDM 的 Text-only prediction作为anchor，希望缓解正则化后“更平滑但文本补全变弱”的trade-off。
-普通text anchor loss权重为0.2，upper-body text anchor loss权重为0.4；后者只约束非active-sensor的上肢关节。
-该消融略微恢复same-head arm swing和active head error，但仍未达到基础融合模型的文本补全强度，因此不作为主模型。
-工程文档中的Stage-1、Stage-2b和Stage-4分别对应基础融合、正则化主模型和text-anchor消融；正文后续仅在消融表中保留这些简称。
-
-\subsection{Independent Guidance}
-
-推理时我们使用三分支 guidance：
-
-\begin{equation}\begin{split}f_{\mathrm{guided}}={}&f_{00}+w_{\mathrm{text}}(f_{10}-f_{00})\\ &+w_{\mathrm{imu}}(f_{11}-f_{10}).\end{split}\end{equation}
-式中，$f_{00}$、$f_{10}$ 和 $f_{11}$ 分别表示无条件、仅文本和文本与 IMU 联合条件下的预测；$w_{\mathrm{text}}$ 和 $w_{\mathrm{imu}}$ 分别对应 text scale 和 IMU scale。
-其中\texttt{\seqsplit{unconditional}}同时关闭文本和IMU，\texttt{\seqsplit{text\_only}}只启用文本，\texttt{\seqsplit{text\_imu}}同时启用文本和IMU。
-第一项差分表示文本相对无条件生成带来的变化，第二项差分表示IMU在给定文本后的增量控制。
-这使得 Text-only、IMU-only diagnostic、Text+IMU 可以通过同一个模型和同一组噪声比较。
-受控条件交换实验中所有条件共享 diffusion initial noise，以确保可见差异来自条件变化，而不是随机噪声变化。
+后续主候选采用$C=E(I,m,\tau)$，仅以条件存在标志和有效帧mask关闭控制，使静态信号仍能参与约束。
+绝对编码与差分模型都固定相同零bias，并在相同初始化、优化器、更新预算和随机计划下重新训练。
+此候选尚未执行或替换U100，也不能保证模型自动学会头部保持不动。
+时序编码、注入层数、专训／联合训练及强控制支路的贡献按实验节的新协议检验。
