@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "samples": 314,
+  "actual_sample_hz": 10.000000000000014,
+  "default_full_interval": [
+    0,
+    31.3
+  ],
+  "rotation_matrix_max_error": 1.1044325454179216e-09,
+  "relative_rotation_max_error": 1.4762283478964022e-09,
+  "rotation_test_times": 8,
+  "position_interpolation_max_error_m": 4.947611764727355e-10,
+  "CSV_overlay_does_not_change_BIN_pose": true,
+  "seek_and_step_and_curve_click_passed": true,
+  "curve_seek_error_seconds": 0.02586535609556062,
+  "one_pixel_time_tolerance_seconds": 0.0583834873942385,
+  "playback_advanced": true,
+  "console_errors": [],
+  "position_accuracy_certified": false,
+  "player_sha256": "2829d856e55108a4857eb8fb9d82a90329ec7a8717db21a18bc6bf4bb9e9990f"
+}

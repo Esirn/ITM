@@ -39,3 +39,24 @@ checkpoints/
 /docs/itm_rework/protocol/**/*.pid
 /docs/itm_rework/protocol/tochi_sensor_repeats_20261105_v1/2026101[234]-2026111[34]/plan.json
 /playground/**/profile/
+
+# Word drafts and reference documents.
+*.docx
+
+# Original WIT device exports and generated recording visualizations.
+/playground/data_wit/
+/playground/wit_20261106_analysis/**/*.csv
+/playground/wit_20261106_analysis/**/*.npz
+/playground/wit_20261106_analysis/**/*.png
+/playground/wit_20261106_analysis/**/player.html
+/playground/wit_20261106_analysis/**/notebook_embedded_player.html
+/playground/wit_viewer/checks/**/*.png
+/playground/wit_viewer/results/**/*.png
+/playground/wit_viewer/results/**/*.npz
+/playground/wit_viewer/results/**/player.html
+
+# Keep the executed notebooks with embedded data locally; track *.source.ipynb.
+/playground/amass_reading_walkthrough.ipynb
+/playground/wit_20261106_analysis.ipynb
+/playground/wit_20261106_173826_analysis.ipynb
+/playground/wit_20261106_181211_analysis.ipynb

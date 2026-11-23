@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "raw_file_hashes_unchanged": true,
+  "decoded_packets": 11218,
+  "strict_increasing_device_timestamps": true,
+  "actual_sample_hz": 2.0,
+  "binary_frame_structure_verified": true,
+  "packet_CRC_verified": false,
+  "rotation_checks": {
+    "orthogonality_max_error": 1.2212453270876722e-15,
+    "determinant_max_error": 1.887379141862766e-15,
+    "intrinsic_ZYX_equivalence_max_error": 3.3306690738754696e-16,
+    "quiet_horizontal_Rf_RMS_g": 0.00044114174902871957,
+    "quiet_horizontal_RT_f_RMS_g": 0.06468454072842623
+  },
+  "toy_integration_checks_passed": true,
+  "interface_missing_slots_zero_and_masked": true,
+  "body_mount_and_position_accuracy_certified": false
+}

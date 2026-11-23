@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "raw_files_unchanged": true,
+  "packets": 314,
+  "actual_sample_hz": 10,
+  "CSV_device_time_matches_binary_after_explicit_parse": true,
+  "per_field_alignment_verified": true,
+  "CSV_recoverable_physical_rows": 313,
+  "last_CSV_row_not_fabricated": true,
+  "acceleration_rotation_and_units_checked": true,
+  "position_accuracy_certified": false,
+  "player_sha256": "2829d856e55108a4857eb8fb9d82a90329ec7a8717db21a18bc6bf4bb9e9990f"
+}

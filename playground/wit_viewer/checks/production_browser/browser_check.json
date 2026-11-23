@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "base": "http://127.0.0.1:8003",
+  "recordings": [
+    "20261106T181211325",
+    "20261106T173826710",
+    "20261106T143350594"
+  ],
+  "recording_switches_verified": 3,
+  "scipy_rotation_samples": 16,
+  "rotation_matrix_max_error": 9.913951213788574e-10,
+  "relative_rotation_max_error": 1.5082757894198384e-9,
+  "position_display_max_error_m": 4.947611764727355e-10,
+  "CSV_capture_boundaries_matched_by_time": true,
+  "missing_CSV_frames_rendered_as_gaps": true,
+  "per_record_sampling_rates_verified": true,
+  "refresh_directory_passed": true,
+  "rapid_selection_passed": true,
+  "old_entry_links_supported": true,
+  "playback_and_frame_steps_passed": true,
+  "console_errors": [],
+  "position_accuracy_certified": false
+}

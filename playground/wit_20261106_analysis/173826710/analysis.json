@@ -1,0 +1,263 @@
+{
+  "recording": "20261106T173826710",
+  "summary": {
+    "frames": 314,
+    "duration_seconds": 31.3,
+    "actual_sample_hz": 10.000000000000014,
+    "device_start": "2026-11-06 17:31:08.867000",
+    "device_end": "2026-11-06 17:31:40.167000",
+    "host_start": "2026-11-06 17:38:26.812000",
+    "host_end": "2026-11-06 17:38:58.091000",
+    "host_minus_device_median_seconds": 437.935,
+    "host_minus_device_min_seconds": 437.922,
+    "host_minus_device_max_seconds": 437.986,
+    "insufficient_zero_padding_rows": 32,
+    "naive_parser_non_increasing_steps": 32,
+    "correct_parser_non_increasing_steps": 0,
+    "naive_parser_max_timestamp_error_seconds": 0.603
+  },
+  "CSV_alignment": [
+    {
+      "field": "加速度X(g)",
+      "same_row_RMSE": 0.00035321792937377327,
+      "same_row_max_abs_error": 0.0005000000000000004,
+      "previous_bin_row_RMSE": 0.016095942284840195,
+      "better_matching_BIN_frame": "当前帧",
+      "aligned_max_abs_error": 0.0005000000000000004,
+      "aligned_RMSE": 0.00035321792937377327
+    },
+    {
+      "field": "加速度Y(g)",
+      "same_row_RMSE": 0.026507870693015766,
+      "same_row_max_abs_error": 0.17844140625,
+      "previous_bin_row_RMSE": 0.0003247468417535554,
+      "better_matching_BIN_frame": "前一帧",
+      "aligned_max_abs_error": 0.0004960937500000095,
+      "aligned_RMSE": 0.0003247468417535554
+    },
+    {
+      "field": "加速度Z(g)",
+      "same_row_RMSE": 0.02710134491065984,
+      "same_row_max_abs_error": 0.14169921875000002,
+      "previous_bin_row_RMSE": 0.00033834737041409606,
+      "better_matching_BIN_frame": "前一帧",
+      "aligned_max_abs_error": 0.0004960937500000373,
+      "aligned_RMSE": 0.00033834737041409606
+    },
+    {
+      "field": "角速度X(°/s)",
+      "same_row_RMSE": 7.95230204186248,
+      "same_row_max_abs_error": 42.968875,
+      "previous_bin_row_RMSE": 0.0001162351478132548,
+      "better_matching_BIN_frame": "前一帧",
+      "aligned_max_abs_error": 0.0004765624999976126,
+      "aligned_RMSE": 0.0001162351478132548
+    },
+    {
+      "field": "角速度Y(°/s)",
+      "same_row_RMSE": 4.247348525102673,
+      "same_row_max_abs_error": 25.8785546875,
+      "previous_bin_row_RMSE": 0.00013822446477152202,
+      "better_matching_BIN_frame": "前一帧",
+      "aligned_max_abs_error": 0.0005000000000023874,
+      "aligned_RMSE": 0.00013822446477152202
+    },
+    {
+      "field": "角速度Z(°/s)",
+      "same_row_RMSE": 5.127425056120764,
+      "same_row_max_abs_error": 32.16547265625,
+      "previous_bin_row_RMSE": 0.00012589322588493746,
+      "better_matching_BIN_frame": "前一帧",
+      "aligned_max_abs_error": 0.0004921875000007958,
+      "aligned_RMSE": 0.00012589322588493746
+    },
+    {
+      "field": "角度X(°)",
+      "same_row_RMSE": 0.7356883352291483,
+      "same_row_max_abs_error": 4.2243427734375,
+      "previous_bin_row_RMSE": 0.00023134641871377614,
+      "better_matching_BIN_frame": "前一帧",
+      "aligned_max_abs_error": 0.0004951171875013927,
+      "aligned_RMSE": 0.00023134641871377614
+    },
+    {
+      "field": "角度Y(°)",
+      "same_row_RMSE": 0.525814397120467,
+      "same_row_max_abs_error": 4.263162109375,
+      "previous_bin_row_RMSE": 0.00041108567618557037,
+      "better_matching_BIN_frame": "前一帧",
+      "aligned_max_abs_error": 0.0004931640624999999,
+      "aligned_RMSE": 0.00041108567618557037
+    },
+    {
+      "field": "角度Z(°)",
+      "same_row_RMSE": 0.5151364732769089,
+      "same_row_max_abs_error": 2.9005537109375013,
+      "previous_bin_row_RMSE": 0.00026663938277137595,
+      "better_matching_BIN_frame": "前一帧",
+      "aligned_max_abs_error": 0.0004941406249994174,
+      "aligned_RMSE": 0.00026663938277137595
+    },
+    {
+      "field": "磁场X(ʯt)",
+      "same_row_RMSE": 0.6046865373666401,
+      "same_row_max_abs_error": 3.5154999999999994,
+      "previous_bin_row_RMSE": 0.00024217099358820061,
+      "better_matching_BIN_frame": "前一帧",
+      "aligned_max_abs_error": 0.0005000000000023874,
+      "aligned_RMSE": 0.00024217099358820061
+    },
+    {
+      "field": "磁场Y(ʯt)",
+      "same_row_RMSE": 0.6786918557291602,
+      "same_row_max_abs_error": 4.98021875,
+      "previous_bin_row_RMSE": 0.00026224266634942924,
+      "better_matching_BIN_frame": "前一帧",
+      "aligned_max_abs_error": 0.0004999999999999449,
+      "aligned_RMSE": 0.00026224266634942924
+    },
+    {
+      "field": "磁场Z(ʯt)",
+      "same_row_RMSE": 0.4826279433093545,
+      "same_row_max_abs_error": 2.6371562500000003,
+      "previous_bin_row_RMSE": 0.00022370026398495267,
+      "better_matching_BIN_frame": "前一帧",
+      "aligned_max_abs_error": 0.0004999999999988347,
+      "aligned_RMSE": 0.00022370026398495267
+    },
+    {
+      "field": "温度(℃)",
+      "same_row_RMSE": 0.043011626335212896,
+      "same_row_max_abs_error": 0.14000000000000057,
+      "previous_bin_row_RMSE": 0.030015970190111204,
+      "better_matching_BIN_frame": "前一帧",
+      "aligned_max_abs_error": 0.05000000000000426,
+      "aligned_RMSE": 0.030015970190111204
+    }
+  ],
+  "quantization": [
+    {
+      "field": "加速度",
+      "BIN_integer_step": 0.00048828125,
+      "CSV_display_step": 0.001,
+      "unit": "g"
+    },
+    {
+      "field": "角速度",
+      "BIN_integer_step": 0.06103515625,
+      "CSV_display_step": 0.001,
+      "unit": "°/s"
+    },
+    {
+      "field": "欧拉角",
+      "BIN_integer_step": 0.0054931640625,
+      "CSV_display_step": 0.001,
+      "unit": "°"
+    },
+    {
+      "field": "磁场",
+      "BIN_integer_step": 0.09765625,
+      "CSV_display_step": 0.001,
+      "unit": "μT"
+    },
+    {
+      "field": "温度",
+      "BIN_integer_step": 0.01,
+      "CSV_display_step": 0.1,
+      "unit": "℃"
+    }
+  ],
+  "static_windows": [
+    {
+      "window": "本次起始0–10秒",
+      "n": 101,
+      "acc_norm_median_g": 1.0014678196186284,
+      "raw_world_acc_RMS_m_s2": 0.02747149174870611,
+      "proxy_world_acc_RMS_m_s2": 0.006393619064209124,
+      "gyro_max_deg_s": 0.0,
+      "magnetic_norm_median_uT": 49.82096088305149,
+      "temperature_median_C": 38.73
+    },
+    {
+      "window": "本次结束前5秒",
+      "n": 51,
+      "acc_norm_median_g": 1.0014663912027904,
+      "raw_world_acc_RMS_m_s2": 0.026989750473472143,
+      "proxy_world_acc_RMS_m_s2": 0.006658963025628781,
+      "gyro_max_deg_s": 0.0,
+      "magnetic_norm_median_uT": 55.24297622982937,
+      "temperature_median_C": 38.59
+    }
+  ],
+  "activity_span_seconds": [
+    17.1,
+    23.6
+  ],
+  "anchored_integration_span_seconds": [
+    16.1,
+    24.6
+  ],
+  "bias_proxy_m_s2": [
+    -0.015305410752842067,
+    -0.0143652099609375,
+    0.014365255031247415
+  ],
+  "position_diagnostics": [
+    {
+      "method": "全程仅去重力",
+      "X_end_m": -11.952850389164839,
+      "Y_end_m": -11.586953177513516,
+      "Z_end_m": 2.199865332335459,
+      "Z_min_m": 0.0,
+      "Z_max_m": 2.924937333969465,
+      "end_speed_m_s": 1.199632069035619
+    },
+    {
+      "method": "全程偏置代理",
+      "X_end_m": -4.678359244788467,
+      "Y_end_m": -4.342353347438117,
+      "Z_end_m": -4.759582398441131,
+      "Z_min_m": -4.759582398441131,
+      "Z_max_m": 0.36981919916999667,
+      "end_speed_m_s": 0.7135939929239494
+    },
+    {
+      "method": "全程终速度约束",
+      "X_end_m": 2.259009717884623,
+      "Y_end_m": 0.7800704868608392,
+      "Z_end_m": 2.3363485777010844,
+      "Z_min_m": 0.0,
+      "Z_max_m": 2.9496775700470015,
+      "end_speed_m_s": 0.0
+    },
+    {
+      "method": "静置锚定＋运动段末速度约束",
+      "X_end_m": -0.119149028271464,
+      "Y_end_m": -0.3538784426217574,
+      "Z_end_m": -0.01147834534912045,
+      "Z_min_m": -0.13979049783166486,
+      "Z_max_m": 0.42376560721744994,
+      "end_speed_m_s": 0.0
+    }
+  ],
+  "rotation_checks": {
+    "orthogonality_max_error": 8.881784197001252e-16,
+    "determinant_max_error": 1.1102230246251565e-15
+  },
+  "raw_sources_SHA256": {
+    "Matlab/data.mat": "497f595ff76d598197cb34e67d2ee699301864dac66dc476bf2e50e2dc6d67ce",
+    "Matlab/readMatData.m": "cbda441e9de7f425ad7af89a8848522e139442ca69abe77adb800e5adc34b376",
+    "data.wplay": "9e0e2f7d2f7b9c9f31d7b95de03c4256f02b5419c98077449f5b26197dbf1b32",
+    "data_0.bin": "5c82780a2d495919194de384a61fb7ae997c8f591c7656eea72609157b4d5b08",
+    "data_0.csv": "51120a394cc9d05d5713626465fc54382c32df9b54b4ff00cca50622018f83c4",
+    "info.txt": "1b7132cebd66ec32e03f7b24099034989cf7922c2a3c904e78da319ec52f08a3"
+  },
+  "interpretation": {
+    "primary_source": "BIN complete frames",
+    "CSV_clock_fraction": "integer milliseconds, no right-padding",
+    "position_ground_truth_available": false,
+    "endpoint_position_forced": false,
+    "hardware_calibration_effect_not_isolated": true,
+    "model_inference_run": false
+  }
+}

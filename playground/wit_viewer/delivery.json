@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "entry_url": "http://10.21.22.119:8003/",
+  "default_record": "20261106T181211325",
+  "directory_discovery": "live filesystem scan on refresh",
+  "records_verified": [
+    "20261106T181211325",
+    "20261106T173826710",
+    "20261106T143350594"
+  ],
+  "notebook": "playground/wit_20261106_181211_analysis.ipynb",
+  "executed_code_cells": 8,
+  "notebook_errors": 0,
+  "raw_sources_unchanged": true,
+  "core_tests_passed": 7,
+  "production_browser_check": "checks/production_browser/browser_check.json",
+  "source_hashes": {
+    "core.py": "c1a227485ea5f33ae41268b11be11737df4a8b22fe4871517744c7a69416412e",
+    "server.py": "1b9d34c8cae61b8bcef4c9e2643adbec780807362eac91a1edbc59b8b5d66ea9",
+    "index.html": "a0ae763cfa32268164ba397b3d5c75ddaf944a031b05b9ef889d7ea6dfa43f3d",
+    "player_template.html": "7966cf5a1bb89ad901fd98fdca64b58983b27e42c3bcd24b915ba42b97cd2102"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "error": "Error: [{\"exceptionId\":1,\"text\":\"Uncaught\",\"lineNumber\":38,\"columnNumber\":1029,\"scriptId\":\"4\",\"url\":\"http://127.0.0.1:8003/173826710/player.html\",\"stackTrace\":{\"callFrames\":[{\"functionName\":\"\",\"scriptId\":\"4\",\"url\":\"http://127.0.0.1:8003/173826710/player.html\",\"lineNumber\":38,\"columnNumber\":1029}]},\"exception\":{\"type\":\"object\",\"subtype\":\"error\",\"className\":\"TypeError\",\"description\":\"TypeError: Cannot set properties of null (setting 'onchange')\\n    at http://127.0.0.1:8003/173826710/player.html:39:1030\",\"objectId\":\"1790562332694227909.2.1\",\"preview\":{\"type\":\"object\",\"subtype\":\"error\",\"description\":\"TypeError: Cannot set properties of null (setting 'onchange')\\n    at http://127.0.0.1:8003/173826710/player.html:39:1030\",\"overflow\":false,\"properties\":[{\"name\":\"stack\",\"type\":\"string\",\"value\":\"TypeError: Cannot set properties of null (setting …tp://127.0.0.1:8003/173826710/player.html:39:1030\"},{\"name\":\"message\",\"type\":\"string\",\"value\":\"Cannot set properties of null (setting 'onchange')\"}]}},\"executionContextId\":2}]",
+  "errors": [
+    {
+      "exceptionId": 1,
+      "text": "Uncaught",
+      "lineNumber": 38,
+      "columnNumber": 1029,
+      "scriptId": "4",
+      "url": "http://127.0.0.1:8003/173826710/player.html",
+      "stackTrace": {
+        "callFrames": [
+          {
+            "functionName": "",
+            "scriptId": "4",
+            "url": "http://127.0.0.1:8003/173826710/player.html",
+            "lineNumber": 38,
+            "columnNumber": 1029
+          }
+        ]
+      },
+      "exception": {
+        "type": "object",
+        "subtype": "error",
+        "className": "TypeError",
+        "description": "TypeError: Cannot set properties of null (setting 'onchange')\n    at http://127.0.0.1:8003/173826710/player.html:39:1030",
+        "objectId": "1790562332694227909.2.1",
+        "preview": {
+          "type": "object",
+          "subtype": "error",
+          "description": "TypeError: Cannot set properties of null (setting 'onchange')\n    at http://127.0.0.1:8003/173826710/player.html:39:1030",
+          "overflow": false,
+          "properties": [
+            {
+              "name": "stack",
+              "type": "string",
+              "value": "TypeError: Cannot set properties of null (setting …tp://127.0.0.1:8003/173826710/player.html:39:1030"
+            },
+            {
+              "name": "message",
+              "type": "string",
+              "value": "Cannot set properties of null (setting 'onchange')"
+            }
+          ]
+        }
+      },
+      "executionContextId": 2
+    }
+  ]
+}
