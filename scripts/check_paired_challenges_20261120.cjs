@@ -11,15 +11,26 @@ const out=path.resolve(process.argv[2]);fs.mkdirSync(path.dirname(out),{recursiv
   await send('Page.enable',{},session);await send('Runtime.enable',{},session);await send('Emulation.setDeviceMetricsOverride',{width:1520,height:1100,deviceScaleFactor:1,mobile:false},session);
   const evaluate=async expression=>{const r=await send('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true},session);if(r.exceptionDetails)throw Error(JSON.stringify(r.exceptionDetails));return r.result.value;};
 
-  await send('Page.navigate',{url:'http://127.0.0.1:8001/static/paired-challenges-20261120.html'},session);
+  const replication=process.argv.includes('--patent-feedback');
+  const page='http://127.0.0.1:8001/static/paired-challenges-20261120.html';
+  await send('Page.navigate',{url:replication?page+'?run=patent-feedback':page},session);
   const stop=Date.now()+25000;
   while(!(await evaluate("typeof panels!=='undefined' && panels.length>=2"))){if(errors.length||Date.now()>stop)throw Error(JSON.stringify(errors));await pause(150);}
   const receipts=[];
-  for(const group of ['native','wave','conflict']){
+  for(const group of (replication?['native']:['native','wave','conflict'])){
    const count=await evaluate(`(async()=>{$('group').value='${group}';await choose();return panels.length})()`);
    const info=await evaluate(`(()=>{let maxError=0;for(const p of panels.slice(1)){const c=p.sensor_curves.head, errors=c.error.filter((v,i)=>c.valid[i]);const rms=Math.sqrt(errors.reduce((s,x)=>s+x*x,0)/errors.length);maxError=Math.max(maxError,Math.abs(rms-p.metrics.head_acceleration_RMSE_m_s2));}return {count:panels.length,maxError};})()`);
    assert(info.maxError<1e-7);receipts.push({group,...info});
    await evaluate("$('play').click()");await pause(250);assert(await evaluate('frame>0'));await evaluate("$('play').click()");
+  }
+  if(replication){
+   assert.equal(receipts[0].count,5);
+   assert((await evaluate("document.getElementById('status').textContent")).includes('全队列预计剩余'));
+   assert(await evaluate("document.getElementById('mid').options.length>=8"));
+   if(await evaluate("live.progress.finished>128")){
+    assert(await evaluate("document.getElementById('stage32-result').textContent.includes('新增 24 条')"));
+    assert(await evaluate("document.getElementById('correction-result').querySelectorAll('tr').length===4"));
+   }
   }
   const png=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:false},session);
   fs.writeFileSync(path.join(out,'comparison.png'),Buffer.from(png.data,'base64'));assert.equal(errors.length,0);

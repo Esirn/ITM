@@ -1,5 +1,10 @@
 'use strict';
-const root='/analysis-assets/paired-challenges-20261120-v1';
+const query=new URLSearchParams(location.search);
+const replication=query.get('run')==='patent-feedback';
+const replicationRoot='/analysis-assets/patent-feedback-20261123-v1';
+const seeds=['20261012','20261013','20261014'];
+const selectedSeed=seeds.includes(query.get('seed'))?query.get('seed'):seeds[0];
+const root=replication?replicationRoot+'/'+selectedSeed:'/analysis-assets/paired-challenges-20261120-v1';
 const inputs='/analysis-assets/observable-text-night-20261106-v1/inputs/';
 const $=id=>document.getElementById(id);
 const labels={transfer:'指定右臂迁移（双采样）',strong:'强基线',m1:'观测反馈',weaker_m1:'弱观测反馈',smooth:'平滑观测反馈',weak_text:'降低文本强度',m2:'旧文本协调',anchor:'仅修正起点',protected:'修正起点＋保护文本增量'};
@@ -8,7 +13,27 @@ const edges=[[0,1],[1,4],[4,7],[7,10],[0,2],[2,5],[5,8],[8,11],[0,3],[3,6],[6,9]
 const geo=ITMReviewGeometry;
 let extra,analysis,live,panels=[],frame=0,playing=false,revision=0,seen=-1;
 async function read(url){const res=await fetch(url,{cache:'no-store'});if(!res.ok)throw Error(res.status+' '+url);return res.json();}
-function makeTable(place,rows){const table=document.createElement('table');function line(values){const tr=table.insertRow();for(const value of values)tr.insertCell().textContent=value;}line(['方法','来源数',...Object.values(cols)]);for(const [arm,items] of rows){line([labels[arm],items.length,...Object.keys(cols).map(k=>{const v=items.map(i=>i.metrics[k]).filter(Number.isFinite);return v.length?(v.reduce((a,b)=>a+b,0)/v.length).toFixed(3):'—';})]);}$(place).replaceChildren(table);}
+function makeTable(place,rows){
+ const table=document.createElement('table');
+ function line(values){const tr=table.insertRow();for(const value of values)tr.insertCell().textContent=value;}
+ line(['方法','来源数',...Object.values(cols)]);
+ const common={};
+ if(replication && place==='summary'){
+  for(const key of Object.keys(cols)){
+   const valid=rows.map(([,items])=>new Set(items.filter(i=>Number.isFinite(i.metrics[key])).map(i=>i.mid)));
+   common[key]=new Set([...(valid[0]||[])].filter(mid=>valid.every(ids=>ids.has(mid))));
+  }
+ }
+ for(const [arm,items] of rows){
+  line([labels[arm],items.length,...Object.keys(cols).map(key=>{
+   const v=items.filter(i=>!common[key]||common[key].has(i.mid)).map(i=>i.metrics[key]).filter(Number.isFinite);
+   if(!v.length)return '—';
+   const value=(v.reduce((a,b)=>a+b,0)/v.length).toFixed(3);
+   return replication&&v.length!==items.length?value+' (n='+v.length+')':value;
+  })]);
+ }
+ $(place).replaceChildren(table);
+}
 async function show(){
  const token=++revision,group=$('group').value,task=live.tasks.find(t=>t.group===group&&t.motion_id===$('mid').value);
  renderHand(group);
@@ -51,7 +76,74 @@ function renderHand(group){
  }
  $('clause-table').replaceChildren(t);$('handplot').src=root+'/right-hand-'+group+'.png';
 }
+function initReplication(){
+ document.title='头部平滑反馈复核';
+ document.querySelector('header strong').textContent=document.title;
+ document.querySelector('main h2').textContent='冻结权重的配对采样';
+ $('group').replaceChildren(new Option('原文本 · 四种反馈设置','native'));
+ const label=document.createElement('label'),select=document.createElement('select');
+ label.textContent='训练种子 ';
+ select.replaceChildren(...seeds.map(seed=>new Option(seed,seed)));select.value=selectedSeed;
+ select.onchange=()=>{query.set('seed',select.value);location.search=query.toString();};
+ label.append(select);$('group').closest('fieldset').prepend(label);
+ delete cols.wrist_speed;delete cols.wrist_above_elbow;
+ const report=document.createElement('section');report.id='replication-results';$('summary').after(report);
+}
+function duration(seconds){
+ if(!Number.isFinite(seconds))return '测速中';
+ return seconds<60?Math.ceil(seconds)+' 秒':Math.ceil(seconds/60)+' 分钟';
+}
+async function refreshReplication(){
+ const progress=await read(replicationRoot+'/progress.json');
+ const state={running:'运行中',completed:'已完成',failed:'失败'}[progress.status]||progress.status;
+ const eta=progress.status==='running' && Number.isFinite(progress.eta_seconds)
+  ?new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Singapore',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date(Date.parse(progress.updated)+progress.eta_seconds*1000)):'';
+
+ $('status').textContent=[state,progress.stage,'已核验 '+progress.finished+'/'+progress.total+' 个输出',
+  'GPU 新采样 '+progress.generated+'/'+progress.planned_new,'复用 '+progress.reused,
+  '全队列预计剩余 '+duration(progress.eta_seconds),eta?'预计 '+eta+'（UTC+8）结束':'',progress.eta_stage32_seconds!=null?'32 来源预计剩余 '+duration(progress.eta_stage32_seconds):'',
+  '更新于 '+progress.updated,progress.error||''].filter(Boolean).join(' · ');
+ const results=$('replication-results');
+ if(!document.getElementById('correction-result')){
+  const r=await fetch(replicationRoot+'/matched_single_step_157.json',{cache:'no-store'});
+  if(r.ok){
+   const data=await r.json(), div=document.createElement('div');div.id='correction-result';
+   const heading=document.createElement('h3');heading.textContent='单次修正 · 相同安装点误差下的修正位移 jerk';
+   div.append(heading);const table=document.createElement('table');div.append(table);
+   for(const values of [['权重','来源','触发','成功配平','jerk 降低','原修正 (m/s³)','平滑修正 (m/s³)'],...Object.entries(data.summary).map(([seed,x])=>{
+    const v=x.all157;return [seed,v.total,v.triggered,v.matched,v.reduced,v.mean_base_jerk.toFixed(2),v.mean_smooth_jerk.toFixed(2)];
+   })]){const row=table.insertRow();for(const value of values)row.insertCell().textContent=value;}
+   results.append(div);
+  }
+ }
+ if(progress.finished>=128 && !document.getElementById('stage32-result')){
+  const r=await fetch(replicationRoot+'/stage32.json',{cache:'no-store'});
+  if(r.ok){
+   const data=await r.json(),div=document.createElement('div');div.id='stage32-result';
+   const heading=document.createElement('h3');heading.textContent='完整生成 · 平滑反馈减去弱反馈（来源配对 95% 区间）';
+   const table=document.createElement('table');div.append(heading,table);
+   const format=v=>v.mean.toFixed(3)+' ['+v.ci95.map(n=>n.toFixed(3)).join(', ')+']';
+   for(const values of [['来源','头加速度 RMSE (m/s²)','全身 jerk (m/s³)','Matching'],
+    ...[['original8','原 8 条'],['additional24','新增 24 条'],['all32','全部 32 条']].map(([k,name])=>{
+     const m=data[k].smooth_minus.weaker_m1;
+     return [name,...['head_acceleration_RMSE_m_s2','jerk_absolute_m_s3','matching_score'].map(key=>format(m[key]))];})]){
+    const row=table.insertRow();for(const value of values)row.insertCell().textContent=value;
+   }
+   results.append(div);
+  }
+ }
+ if(progress.status==='completed' && !document.getElementById('full-result')){
+  const a=document.createElement('a');a.id='full-result';a.href=replicationRoot+'/summary.json';a.textContent='157 来源三权重汇总';results.append(a);
+ }
+ if(Number(selectedSeed)>progress.seed){$('caption').textContent='该权重正在队列中等待';return;}
+ const res=await fetch(root+'/live.json',{cache:'no-store'});
+ if(res.status===404)return;
+ if(!res.ok)throw Error('读取样本失败 '+res.status);
+ live=await res.json();
+ if(!playing&&seen!==live.rows.length){seen=live.rows.length;await choose();}
+}
+if(replication)initReplication();
 async function refresh(){live=await read(root+'/live.json');$('status').textContent=live.status+' · 已保存 '+live.rows.length+' / 80 个输出 · 训练种子 20261012，采样种子 20261112';if(live.status==='completed'&&!extra){const res=await fetch(root+'/transfer.json',{cache:'no-store'});if(res.ok){extra=await res.json();seen=-1;}}if(live.status==='completed'&&!analysis){const res=await fetch(root+'/analysis.json',{cache:'no-store'});if(res.ok){analysis=await res.json();renderHand($('group').value);}}if(!playing&&seen!==live.rows.length){seen=live.rows.length;await choose();}}
 $('group').onchange=choose;$('mid').onchange=show;$('view').onchange=draw;$('frame').oninput=()=>{frame=Number($('frame').value);draw();};$('play').onclick=()=>{playing=!playing;$('play').textContent=playing?'暂停':'播放';};
 setInterval(()=>{if(playing&&panels.length){frame=(frame+1)%panels[0].motion.length;draw();}},50);
-function update(){refresh().catch(e=>$('status').textContent=e.message);}update();setInterval(update,12000);
+function update(){(replication?refreshReplication():refresh()).catch(e=>$('status').textContent=e.message);}update();setInterval(update,12000);
