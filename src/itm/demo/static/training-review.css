@@ -1,0 +1,1 @@
+#motions{grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}.downloads label{display:flex;align-items:center}#progress{font-weight:600;color:#146f90}#snapshots{width:100%;background:#f7fafc}.controls select{max-width:100%}.downloads{flex-wrap:wrap}header{flex-wrap:wrap}.motion canvas{aspect-ratio:300/300}#initial-note{margin:12px 0}

@@ -1,0 +1,5 @@
+#motions{grid-template-columns:repeat(auto-fit,minmax(270px,340px));justify-content:start}
+#decision-card p{line-height:1.7}
+#overall-progress{height:18px;accent-color:#146f90}
+#notification-status{font-size:12px}
+@media(max-width:650px){#motions{grid-template-columns:minmax(0,1fr)}.motion{max-width:400px}}

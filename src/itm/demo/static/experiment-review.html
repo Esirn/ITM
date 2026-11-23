@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ITM 实验：动作与指标</title><link rel="stylesheet" href="/static/experiment-review.css?v=20261014-head-v2"></head>
+<body>
+<header><a href="/">ITM</a><strong>实验：动作与指标</strong><a href="/static/data-review.html">扩展数据与标注审阅</a><a href="/static/training-review.html">单头重训</a><span id="status">加载实验…</span></header>
+<main>
+  <section class="controls"><label>实验步骤<select id="step"></select></label><label>搜索来源／文本<input id="search" placeholder="ID 或动作描述"></label><label>完整来源列表<select id="case"></select></label></section>
+  <section class="card"><h1 id="title"></h1><p id="scope"></p><details><summary>评价范围与限制</summary><ul id="notes"></ul></details>
+    <div class="downloads"><a id="csv">下载逐来源 CSV</a><a id="json">下载完整指标 JSON</a><button id="download-notes">导出审阅记录</button></div>
+  </section>
+  <section class="card"><h2>总体定量结果 · 全部 32 个来源</h2><div id="aggregate" class="table-scroll"></div>
+    <details><summary>质量代理指标与有效分母</summary><div id="quality" class="table-scroll"></div></details></section>
+  <section class="card"><h2 id="caption"></h2><p id="source"></p>
+    <div class="player"><button id="play">▶ 播放</button><input id="frame" type="range" min="0" value="0"><output id="time">0.00 s</output><select id="speed"><option value="1">1×</option><option value="0.5">0.5×</option><option value="0.25">0.25×</option><option value="2">2×</option></select><button id="top-view">俯视</button><button id="camera">重置视角</button></div>
+    <label class="world-option"><input id="world-position" type="checkbox">显示世界位移（取消时各自根 XZ 居中）</label>
+    <p class="muted">拖动任一骨架同步旋转全部视角。橙色为头部；右上小图展示头部关节的世界水平轨迹，与俯视相机同向、横纵等尺度。空心点为起点，实心点为当前帧。头部关节是传感器安装点的代理。</p>
+    <div id="motions"></div><h3>当前来源定量结果</h3><div id="per-case" class="table-scroll"></div>
+    <div class="curves"><figure><figcaption>头部相对骨盆的高度（m）· 全部帧</figcaption><canvas id="head-curve" width="850" height="190"></canvas></figure><figure><figcaption>头部输入世界线性加速度（m/s²）· 原始物理时间</figcaption><canvas id="imu-curve" width="850" height="190"></canvas></figure></div>
+    <div class="curves"><figure><figcaption>头部世界水平轨迹（m）· 跟随相机方向，共同尺度</figcaption><canvas id="head-world-path" width="850" height="280"></canvas></figure><figure><figcaption>头部世界水平净位移（相对各自起点，m）· 全部帧</figcaption><canvas id="head-world-displacement" width="850" height="190"></canvas></figure></div>
+    <details id="drift-diagnosis" hidden><summary>001539：关闭文本后的位移诊断</summary><p id="drift-summary"></p><div id="drift-table" class="table-scroll"></div><img src="/analysis-assets/diagnostics/head_drift_001539_20261014_v1/head_drift_diagnostic.png" alt="头部位移、加速度及匀速平移不可观测性的诊断图" style="width:100%" loading="lazy"><a id="drift-json">下载诊断数值 JSON</a></details>
+    <details><summary>均匀时刻快照 · 各方法完整片段的 8 个时刻</summary><img id="snapshot" alt="共同视角、共同尺度的动作时序快照" style="width:100%" loading="lazy"></details>
+    <label>此来源的定性观察<textarea id="review-note" rows="3" placeholder="记录动作语义、顺序、保持阶段、头部约束及失败原因；不确定项也可记录。"></textarea></label><p class="muted">记录保存在当前浏览器；可导出 JSON。尚未填写不代表通过。</p>
+  </section>
+</main><script src="/static/review-geometry.js?v=20261014-head-v2"></script><script src="/static/experiment-review.js?v=20261014-head-v2"></script></body></html>

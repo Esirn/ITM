@@ -1,0 +1,2020 @@
+{
+  "version": "head32-semantic-comparison-v1",
+  "date": "2026-10-14",
+  "mdm_root": "/home/a200/0relatedworks/motion-diffusion-model",
+  "source_comparison": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/protocol/head_validation32_evaluation_20261010_v1/rows.json",
+    "sha256": "6496541fca38c7bc0554d2327207d5e9e1593036e85de3e5800f688da912f83d"
+  },
+  "source_summary": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/protocol/head_validation32_evaluation_20261010_v1/summary.json",
+    "sha256": "c6aee1d12628444f486e5d940c3a538dd5fc7662c87baf79d8571f21fdefa81e"
+  },
+  "dataset": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/dataset.json",
+    "sha256": "e6dd7c4ebae0810b453041b0e5e59d44bb3989b5188eddedc16c13de072d244a"
+  },
+  "checkpoint_identity": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/expanded_U.pt",
+    "sha256": "be0d7fe7fb92e792ba36bdfe016e4a31f390583b987c5d4148cf5547a3518e11"
+  },
+  "assets": {
+    "checkpoint": {
+      "path": "/home/a200/0proj/MotionLab/checkpoints/t2m/text_mot_match/model/finest.tar",
+      "sha256": "881e45bea6fb84b15eca6e7cdd75d602b58a72f2038c223ee96ab75d4f684ada"
+    },
+    "evaluator_mean": {
+      "path": "/home/a200/0proj/MotionLab/checkpoints/t2m/Comp_v6_KLD01/meta/mean.npy",
+      "sha256": "0bdb5ba69a3a9e34d71990db15bc535ebc024c8d95ddb5574196f96058faa7d3"
+    },
+    "evaluator_std": {
+      "path": "/home/a200/0proj/MotionLab/checkpoints/t2m/Comp_v6_KLD01/meta/std.npy",
+      "sha256": "6a5f7d60301c9465972fc225f8ad0ee8f957e7720431189123eb6d15873a9557"
+    },
+    "source_mean": {
+      "path": "/home/a200/0proj/datasets/all/Mean.npy",
+      "sha256": "26e136555dab04c94a129d446c26e6b9939cbf045fbf77bcf5462c1fb5a2001c"
+    },
+    "source_std": {
+      "path": "/home/a200/0proj/datasets/all/Std.npy",
+      "sha256": "6565a65ed9b31e23c328829a309e1c482be8b85fd23b43d65451a9b19a917f40"
+    },
+    "glove_vectors": {
+      "path": "/home/a200/0proj/MotionLab/checkpoints/glove/our_vab_data.npy",
+      "sha256": "73ed9b73ee5bc5ab683661c132b9f98fe305672dffdf70ceeac1bc447543d668"
+    },
+    "glove_words": {
+      "path": "/home/a200/0proj/MotionLab/checkpoints/glove/our_vab_words.pkl",
+      "sha256": "fac88da1be6f00d36b72b88c9745c8ac35a94a7bd6ccf1fa3bab380faf8c2e0d"
+    },
+    "glove_index": {
+      "path": "/home/a200/0proj/MotionLab/checkpoints/glove/our_vab_idx.pkl",
+      "sha256": "d85dce83d2c27a92bb94bb51dc1f55a04fcaa328c359d23eccf648e296c16493"
+    }
+  },
+  "code": [
+    {
+      "path": "/home/a200/0proj/ITM/scripts/evaluate_head_semantics.py",
+      "sha256": "9d8ff48c641dc2f175da4e9b7db023d460209a55cfc22f183bdc88deb24252c9"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/metrics/humanml_semantics.py",
+      "sha256": "71f05736c8c65cfb4c4aaf8e507d5099ae4c22ee44af167a8e3be82e3b2acdba"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/data/caption_time.py",
+      "sha256": "643e13290d14dfc6fde8e4067071739da17183123414b8db9263a7dc3674e082"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/itm_contended_gpu_preflight.py",
+      "sha256": "1c5f088521731df4e71578c150d318081ca3ec372d8192a8f44915836ecd5e90"
+    },
+    {
+      "path": "/home/a200/0relatedworks/motion-diffusion-model/data_loaders/humanml/networks/evaluator_wrapper.py",
+      "sha256": "c0be92af1b6fccd999ab24acbaf55856bf0d49e1d8c764d4dfc4e4d648af9279"
+    },
+    {
+      "path": "/home/a200/0relatedworks/motion-diffusion-model/data_loaders/humanml/networks/modules.py",
+      "sha256": "ba8511bb338e563de28df3e9423fca71763903dd0e8f9d12d915f4983b6cac57"
+    },
+    {
+      "path": "/home/a200/0relatedworks/motion-diffusion-model/data_loaders/humanml/utils/word_vectorizer.py",
+      "sha256": "64dfc2eeaebb04f0c0f9a9b6526d5416edee248b4e1d10f617bcb07305188803"
+    },
+    {
+      "path": "/home/a200/0relatedworks/motion-diffusion-model/data_loaders/humanml/utils/metrics.py",
+      "sha256": "ed520163e5cb9b73de92b364a50624436f89da7afc7fda43ec368d810f6ba76a"
+    }
+  ],
+  "examples": [
+    {
+      "motion_id": "000139",
+      "source_group_id": "AMASS/CMU/84/84_18_poses.npz",
+      "frames": 163,
+      "caption": "a person stands facing down the path, casually swaying for a moment then proceeds to walk a few steps forward, swinging its arms casually.",
+      "caption_index": 0,
+      "caption_length": 22,
+      "original_token_count": 24,
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "stand/VERB",
+        "face/VERB",
+        "down/ADP",
+        "the/DET",
+        "path/NOUN",
+        "casually/ADV",
+        "sway/VERB",
+        "for/ADP",
+        "a/DET",
+        "moment/NOUN",
+        "then/ADV",
+        "proceed/VERB",
+        "to/PART",
+        "walk/VERB",
+        "a/DET",
+        "few/ADJ",
+        "step/NOUN",
+        "forward/ADV",
+        "eos/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/000139.npz",
+        "sha256": "fcb3329adb467bb2f6be074a100095db2e576a7cfb068ca56239dcc866d00481"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/000139/caption.txt",
+        "sha256": "0493d0562b42ce27658639f2e78fd4199b4e1bcd6ccc80be187ae0d3b43bb89b"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_sampling_authorized_20261009_v2/artifacts/val-000139-head-mdm_text_g2_5.npz",
+          "sha256": "ca984f237238076f29082e4afc1902c7f1ffc395406b6d9bb7b6ac0e341bf3a8"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_sampling_matched_g2_5_authorized_20261009_v1/artifacts/val-000139-head-paired-text-g2_5.npz",
+          "sha256": "3ed8e0544f75c6a5befe07c24c79c2ae2624d9fc5a25eda356709a01bbac897b"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/000139-head.npz",
+          "sha256": "048043c3695a2e2bb0d5a5b784de2f227439c78ea1c19294b6d1305343d76100"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/000139-head.npz",
+          "sha256": "24571c3009b01026db4c198be2071464b0194de87913ca45cc61aefdb34dcbf4"
+        }
+      }
+    },
+    {
+      "motion_id": "000382",
+      "source_group_id": "AMASS/BMLmovi/Subject_59_F_MoSh/Subject_59_F_20_poses.npz",
+      "frames": 94,
+      "caption": "a person standing in place claps their hands and then places arms back down at their sides.",
+      "caption_index": 0,
+      "caption_length": 19,
+      "original_token_count": 17,
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "stand/VERB",
+        "in/ADP",
+        "place/NOUN",
+        "clap/NOUN",
+        "their/DET",
+        "hand/NOUN",
+        "and/CCONJ",
+        "then/ADV",
+        "place/VERB",
+        "arm/NOUN",
+        "back/ADV",
+        "down/ADV",
+        "at/ADP",
+        "their/DET",
+        "side/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/000382.npz",
+        "sha256": "4d8e3f66b02293408f044dab32f6a6559e2783ad73e0048608abf4e1e29fa5de"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/000382/caption.txt",
+        "sha256": "7bbe4f6366e2f5ae9ef18b7bd1e59c4cf149b4303dc274aa261785b2dfdb200e"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_sampling_authorized_20261009_v2/artifacts/val-000382-head-mdm_text_g2_5.npz",
+          "sha256": "bcd1adc35530b4c9b1c9a54050ff4bfe0223186a85b48c33661da6b8edf7291a"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_sampling_matched_g2_5_authorized_20261009_v1/artifacts/val-000382-head-paired-text-g2_5.npz",
+          "sha256": "f495316047a0ee996208fe6e7425328cbbb14dcb95caf1ddf5af1e03644596bf"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/000382-head.npz",
+          "sha256": "faa2fdbce83fe714b0ac062864151468de8b6546b9acb9542283c556b5275a31"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/000382-head.npz",
+          "sha256": "b0937068f4b9c2f04554e49611ebdf4ec93a43e2f4952bf59efc0cafb0abe723"
+        }
+      }
+    },
+    {
+      "motion_id": "000433",
+      "source_group_id": "AMASS/BMLmovi/Subject_25_F_MoSh/Subject_25_F_9_poses.npz",
+      "frames": 41,
+      "caption": "this person is standing straight and kicks his leg out once and then stands normal.",
+      "caption_index": 0,
+      "caption_length": 17,
+      "original_token_count": 15,
+      "tokens": [
+        "sos/OTHER",
+        "this/DET",
+        "person/NOUN",
+        "is/AUX",
+        "stand/VERB",
+        "straight/ADV",
+        "and/CCONJ",
+        "kick/VERB",
+        "his/DET",
+        "leg/NOUN",
+        "out/ADP",
+        "once/ADV",
+        "and/CCONJ",
+        "then/ADV",
+        "stand/VERB",
+        "normal/ADJ",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/000433.npz",
+        "sha256": "df073cef6e4ef7ef0bb1f8229a0169ca5923067e4f70bad77204e0dfcd839576"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/000433/caption.txt",
+        "sha256": "96ce8ca7c3d16f817b5102c8e00b842847ad05900246891fe4c39b1cc5901bc5"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_sampling_authorized_20261009_v2/artifacts/val-000433-head-mdm_text_g2_5.npz",
+          "sha256": "f67d071a94f4f92bad10251dab23a24a27c26fb703078930b263cdd9f98dc830"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_sampling_matched_g2_5_authorized_20261009_v1/artifacts/val-000433-head-paired-text-g2_5.npz",
+          "sha256": "839a8aa2fc7358b0605cfde2a8ed0ca1021dab4fae9016d0f269b4b974c205af"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/000433-head.npz",
+          "sha256": "80623977ae4656398ca0c31e3875c1966b747797c786f9efc89ab59e4d2a7f27"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/000433-head.npz",
+          "sha256": "269225f47cc91c5314d0f2668cf1d3fe5fd7179edd8d54540f0eca6f8f3ab06f"
+        }
+      }
+    },
+    {
+      "motion_id": "001401",
+      "source_group_id": "AMASS/CMU/83/83_06_poses.npz",
+      "frames": 66,
+      "caption": "a person takes a very large step diagonally.",
+      "caption_index": 0,
+      "caption_length": 10,
+      "original_token_count": 8,
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "take/VERB",
+        "a/DET",
+        "very/ADV",
+        "large/ADJ",
+        "step/NOUN",
+        "diagonally/ADV",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/001401.npz",
+        "sha256": "26172acffe3dd214cb9725064bd5d98d0d20beb0005e9da588a060934126b9d6"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/001401/caption.txt",
+        "sha256": "be104541a65bb5c9469755611ca218eef9fc144a949a4ddd43c4130a084dcf9f"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-001401-head-mdm_text_g2_5-val32.npz",
+          "sha256": "a0563d7cb23b128ee4395aee3350754dbc7803833a2cb2bac03171a9e781d5ba"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-001401-head-paired-val32.npz",
+          "sha256": "4d88e70fd52c9390b9c6e5161ddde86cb6eab95a37fe66e94191e7e7adfb6010"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/001401-head.npz",
+          "sha256": "23a36de0a984bf03f3fa53b0ec753018fcacf177e6ce2688392823e121bf5544"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/001401-head.npz",
+          "sha256": "2f57f455015a4b081e5ce9b9f7a26d03e6b7126737754117679c747e1391606d"
+        }
+      }
+    },
+    {
+      "motion_id": "001522",
+      "source_group_id": "AMASS/BMLmovi/Subject_54_F_MoSh/Subject_54_F_9_poses.npz",
+      "frames": 122,
+      "caption": "a person is standing. they throw with their right hand amd catch witg their left hand.",
+      "caption_index": 0,
+      "caption_length": 18,
+      "original_token_count": 16,
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "is/AUX",
+        "stand/VERB",
+        "they/PRON",
+        "throw/VERB",
+        "with/ADP",
+        "their/DET",
+        "right/ADJ",
+        "hand/NOUN",
+        "amd/PROPN",
+        "catch/NOUN",
+        "witg/VERB",
+        "their/DET",
+        "left/ADJ",
+        "hand/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/001522.npz",
+        "sha256": "a742e7ef38fb2cdc7078614fc22c1923abfb456e5cbc7eb36d4e7358eb9524c7"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/001522/caption.txt",
+        "sha256": "c29fd5ce72cf31439b02fd0259ccf6dfe0e0959b0350a84da74a883286337698"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_sampling_authorized_20261009_v2/artifacts/val-001522-head-mdm_text_g2_5.npz",
+          "sha256": "f53ae151cdc51503948ebe35163bb4a21b09747aa7ed5af57f51f00b21fe7cec"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_sampling_matched_g2_5_authorized_20261009_v1/artifacts/val-001522-head-paired-text-g2_5.npz",
+          "sha256": "1c56851852e8698120eefcd8ff3ebf7c82a96fcb772c5c508a72ea9193c0eec0"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/001522-head.npz",
+          "sha256": "8de933516150e77b52748ddb999a843b34f7cbe2d040cca214c65d1d82db5cf0"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/001522-head.npz",
+          "sha256": "9f970847a1e22b9ed0ca6a56052f2ad650e248842d5083bd999ca0e814ca207d"
+        }
+      }
+    },
+    {
+      "motion_id": "001539",
+      "source_group_id": "AMASS/BMLmovi/Subject_74_F_MoSh/Subject_74_F_2_poses.npz",
+      "frames": 68,
+      "caption": "person person put his left arm up like he was looking out a watch.",
+      "caption_index": 0,
+      "caption_length": 16,
+      "original_token_count": 14,
+      "tokens": [
+        "sos/OTHER",
+        "person/NOUN",
+        "person/NOUN",
+        "put/VERB",
+        "his/DET",
+        "left/ADJ",
+        "arm/NOUN",
+        "up/ADP",
+        "like/SCONJ",
+        "he/PRON",
+        "was/AUX",
+        "look/VERB",
+        "out/ADP",
+        "a/DET",
+        "watch/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/001539.npz",
+        "sha256": "ad33fb0d0b847eb30f77d49f5e4b30ee4b8e5d4a0762e5d4729677d00f466fdf"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/001539/caption.txt",
+        "sha256": "dde1d094ab843d1a8dd12c19236ae21f97cf5ff43cfbb9347e7c29bb8480fc04"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_sampling_authorized_20261009_v2/artifacts/val-001539-head-mdm_text_g2_5.npz",
+          "sha256": "b21315f55d52d94fdebeca0e0369a9e36dc120357d143602b6f9c43a110c4ef6"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_sampling_matched_g2_5_authorized_20261009_v1/artifacts/val-001539-head-paired-text-g2_5.npz",
+          "sha256": "0bc88c62cf132c2b7cc556565841742d2a9d46b4aba43544ac02f155868ab843"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/001539-head.npz",
+          "sha256": "dcb8fe15a056c46042420a7f1a9dcbbc8b29296c49a8830faeb52f429066ba48"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/001539-head.npz",
+          "sha256": "81b8462af14e30bd62f89ef371ffa6836b69e6ad246f19cebf3aa2b07787e80f"
+        }
+      }
+    },
+    {
+      "motion_id": "001829",
+      "source_group_id": "AMASS/BMLmovi/Subject_1_F_MoSh/Subject_1_F_6_poses.npz",
+      "frames": 72,
+      "caption": "a person stretches arms over head.",
+      "caption_index": 0,
+      "caption_length": 8,
+      "original_token_count": 6,
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "stretch/VERB",
+        "arm/NOUN",
+        "over/ADP",
+        "head/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/001829.npz",
+        "sha256": "2250b25f279f06c5fa0a7121ff3408e746332a87d558b022be136ea1e8ade1b8"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/001829/caption.txt",
+        "sha256": "3d3db56a45c21260e31f1d1b79e259be9e2905746bd311e44f754e1f0b006fc8"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-001829-head-mdm_text_g2_5-val32.npz",
+          "sha256": "ed1e8c3e10c6104d26b8789987ac0e196c810307818959ef6fd165856461f5bb"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-001829-head-paired-val32.npz",
+          "sha256": "e088d658e40161b5a109fa6abb0a7e95025cf8025f862e5348579d6891aa305f"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/001829-head.npz",
+          "sha256": "1ac5057800479bb7cfde4c818119c66e7ed1a5ef2fbc3552441d83fea4881802"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/001829-head.npz",
+          "sha256": "6a89737b3c98037487218877c8e85e5ddf321893b27b58e496c6afbb575284ab"
+        }
+      }
+    },
+    {
+      "motion_id": "002883",
+      "source_group_id": "AMASS/BMLmovi/Subject_2_F_MoSh/Subject_2_F_5_poses.npz",
+      "frames": 61,
+      "caption": "a person walks diagonally to the left, turns around, and walks diagonally to the right.",
+      "caption_index": 0,
+      "caption_length": 17,
+      "original_token_count": 15,
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "walk/VERB",
+        "diagonally/ADV",
+        "to/ADP",
+        "the/DET",
+        "left/NOUN",
+        "turn/VERB",
+        "around/ADV",
+        "and/CCONJ",
+        "walk/VERB",
+        "diagonally/ADV",
+        "to/ADP",
+        "the/DET",
+        "right/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/002883.npz",
+        "sha256": "d7e02a22004007aa3dc01ccedb59dc8c07c77b82d7b11cf936a90334699bb00c"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/002883/caption.txt",
+        "sha256": "1d641c73f023be840042f1913c9ef4c354a1c4f07df7889b821ca293dd6f7bdb"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-002883-head-mdm_text_g2_5-val32.npz",
+          "sha256": "e26ea7a6da593ccaa519b3c5bfa3577eea882e347b6ad2d3e4782430720f45b0"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-002883-head-paired-val32.npz",
+          "sha256": "bf41fe4bd3741f5464e939dc62fa04082b74bd94903c10584878807d6c562221"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/002883-head.npz",
+          "sha256": "405fda488a1355f120e7a6aded855edebbccf8e728f1d245971a27012e2b9e23"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/002883-head.npz",
+          "sha256": "8740ff3f7c9851934abd06de607b7075172b0899c1445f1cf08cd23d177f869a"
+        }
+      }
+    },
+    {
+      "motion_id": "002891",
+      "source_group_id": "AMASS/CMU/107/107_09_poses.npz",
+      "frames": 191,
+      "caption": "a person carefully walks forwards, before lifting their right leg high over an obstacle, then their left leg, and walks forwards.",
+      "caption_index": 0,
+      "caption_length": 22,
+      "original_token_count": 21,
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "carefully/ADV",
+        "walk/VERB",
+        "forwards/ADV",
+        "before/ADP",
+        "lift/VERB",
+        "their/DET",
+        "right/ADJ",
+        "leg/NOUN",
+        "high/ADV",
+        "over/ADP",
+        "an/DET",
+        "obstacle/NOUN",
+        "then/ADV",
+        "their/DET",
+        "left/ADJ",
+        "leg/NOUN",
+        "and/CCONJ",
+        "walk/VERB",
+        "eos/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/002891.npz",
+        "sha256": "bfd2555250ed1598309d20b73f6f25dfb8959877c39420bc3159d49cbc0c8523"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/002891/caption.txt",
+        "sha256": "c199e2262358922cbe3f9d4ebd33399a7be6ff270f0b4d75a3944fe566b94d23"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_sampling_authorized_20261009_v2/artifacts/val-002891-head-mdm_text_g2_5.npz",
+          "sha256": "cec0c845b05317b5c813e614ccce765d94da63b8eed957174417efa1ce5a8f33"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_sampling_matched_g2_5_authorized_20261009_v1/artifacts/val-002891-head-paired-text-g2_5.npz",
+          "sha256": "2e64d69235e164b489f7b6e0d4f032fc8b5892d76f5c2106b9f907ec50746790"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/002891-head.npz",
+          "sha256": "6ef7ff4714a6c75c917ddc6cbb6bc156836b3808562114bf408a994f64ffe4f4"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/002891-head.npz",
+          "sha256": "9634db4b6233d75c88ac51d45a28b7c823189a59363eaba6327b388d86e999c3"
+        }
+      }
+    },
+    {
+      "motion_id": "003756",
+      "source_group_id": "AMASS/CMU/49/49_06_poses.npz",
+      "frames": 80,
+      "caption": "a person lunges forward and plants their hands on the floor, swinging their legs above them and lands on their feet.",
+      "caption_index": 0,
+      "caption_length": 22,
+      "original_token_count": 21,
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "lunge/VERB",
+        "forward/ADV",
+        "and/CCONJ",
+        "plant/VERB",
+        "their/DET",
+        "hand/NOUN",
+        "on/ADP",
+        "the/DET",
+        "floor/NOUN",
+        "swinge/VERB",
+        "their/DET",
+        "leg/NOUN",
+        "above/ADP",
+        "them/PRON",
+        "and/CCONJ",
+        "land/VERB",
+        "on/ADP",
+        "their/DET",
+        "eos/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/003756.npz",
+        "sha256": "72d421c02e3140e18a5819066bbb5b1db9ea60e6caa016aad2c26f61df2f0a82"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/003756/caption.txt",
+        "sha256": "352d6feff3ac2e89687f49602f603a1a5a07097f96d66bfb556fee6c5f24a1b4"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-003756-head-mdm_text_g2_5-val32.npz",
+          "sha256": "4578755d8ef3e5a2f0593f767b2d41e43e98975ec971806de2f174942c0020cc"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-003756-head-paired-val32.npz",
+          "sha256": "f8639aff515ed5fcbca4a629cbbfc85d89ae9bb749cdc8cfac21825b76da3267"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/003756-head.npz",
+          "sha256": "27ab781b3274abcf3c695c238b52bb6b024b7983eec8c902385763d15e5496f8"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/003756-head.npz",
+          "sha256": "02664a4a66b4af3feeb316f832bbc2fac7907f5fdb1833fc460502fec53b427d"
+        }
+      }
+    },
+    {
+      "motion_id": "004489",
+      "source_group_id": "AMASS/ACCAD/Female1Running_c3d/C16 -  run turn right  (135)_poses.npz",
+      "frames": 46,
+      "caption": "person runs a third of a circle clockwise",
+      "caption_index": 0,
+      "caption_length": 10,
+      "original_token_count": 8,
+      "tokens": [
+        "sos/OTHER",
+        "person/NOUN",
+        "run/VERB",
+        "a/DET",
+        "third/NOUN",
+        "of/ADP",
+        "a/DET",
+        "circle/NOUN",
+        "clockwise/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/004489.npz",
+        "sha256": "18df6f1f31d48e2b6352680034b26f6a19c86019c115fc49b43e7ac340f8328a"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/004489/caption.txt",
+        "sha256": "a4fb36c01ec72f6486bf3bcdf38a1a307bac7274d1302e600f8a68a4a55bec73"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-004489-head-mdm_text_g2_5-val32.npz",
+          "sha256": "d307616c1aea45e7d8162300b5000291e787bfe78c9f138866279928fa30b1b2"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-004489-head-paired-val32.npz",
+          "sha256": "7d01dd9ec5a63d58fb0e5baed0bafa8f6ebdec0e78824112bd5dd0f9ab8858cf"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/004489-head.npz",
+          "sha256": "25f53e63c2d40b78b48ae3ecaf74abc12b59c217c47989e63c63b28c1c6848b9"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/004489-head.npz",
+          "sha256": "adff99fa8ceaaa10d3115d380ab120c3d51426aed436d8d6b7e3afa905fe8ac9"
+        }
+      }
+    },
+    {
+      "motion_id": "004731",
+      "source_group_id": "AMASS/BMLmovi/Subject_43_F_MoSh/Subject_43_F_10_poses.npz",
+      "frames": 120,
+      "caption": "a person waves with right hand.",
+      "caption_index": 0,
+      "caption_length": 8,
+      "original_token_count": 6,
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "wave/VERB",
+        "with/ADP",
+        "right/ADJ",
+        "hand/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/004731.npz",
+        "sha256": "9238b4f6a0f24546a865458bc8705f097da39183965eef9e0652b46f7f704533"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/004731/caption.txt",
+        "sha256": "ea85996111f45e804c65f3b94f3b084e6a9dc1aaefe5903f34079c0e51c6b083"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-004731-head-mdm_text_g2_5-val32.npz",
+          "sha256": "aa4fd927b06bbfbe08bc72f35e20af0f58bab35cdbdb36f1db3586855b8a48ae"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-004731-head-paired-val32.npz",
+          "sha256": "a862a42f9d0a3feeaaa25ca981e4cd6d7021730b04cf747c15fc3862dc9d7eb2"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/004731-head.npz",
+          "sha256": "a650766d9ee5a51c88bc99bc6e776a10c6dbbaeb230c9c1245be3574d3349d4f"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/004731-head.npz",
+          "sha256": "c22a2ab84fa99edd3a25524443f0e86ffb8425b6c953b85b07fdaa78accf9f68"
+        }
+      }
+    },
+    {
+      "motion_id": "005095",
+      "source_group_id": "AMASS/CMU/07/07_06_poses.npz",
+      "frames": 69,
+      "caption": "a person walks in a forward motion",
+      "caption_index": 0,
+      "caption_length": 9,
+      "original_token_count": 7,
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "walk/VERB",
+        "in/ADP",
+        "a/DET",
+        "forward/ADJ",
+        "motion/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/005095.npz",
+        "sha256": "ee799ffd71a40b89608b6fc05cc27fd1e847e6ccfaa9c9be4a338c19a7a365d3"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/005095/caption.txt",
+        "sha256": "49bf27beb79b0063844a2d41b3160449531f6b68f9a1e2403e7204403a897e58"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-005095-head-mdm_text_g2_5-val32.npz",
+          "sha256": "f60ab1c0139ae3f5fe3cfde1498d1899cf8985d7d701e809e06eb4f728aefc67"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-005095-head-paired-val32.npz",
+          "sha256": "52a9c9d87b8ffafd8c8fa1757b1bb8b0b8c6b59853f6ba3f18c0bdfebfa6e6be"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/005095-head.npz",
+          "sha256": "a8fabd1693e6731bcc9862f5c0acdf720796530967b2dfc6658f13118b5b13d6"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/005095-head.npz",
+          "sha256": "f512465939b21e6bc39d5b08046dabd9f5ad1618c8dfd1d2e7f9728a2a0f15c9"
+        }
+      }
+    },
+    {
+      "motion_id": "005144",
+      "source_group_id": "AMASS/BMLmovi/Subject_22_F_MoSh/Subject_22_F_8_poses.npz",
+      "frames": 168,
+      "caption": "a person walked i left and right direction",
+      "caption_index": 0,
+      "caption_length": 10,
+      "original_token_count": 8,
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "walk/VERB",
+        "i/PRON",
+        "left/VERB",
+        "and/CCONJ",
+        "right/ADJ",
+        "direction/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/005144.npz",
+        "sha256": "593a31dc9bdfc4ba5d7ffe7516e717feb88a528f6fa9df9c9b521b9f36c4f578"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/005144/caption.txt",
+        "sha256": "7467b4989d3034153a8cb8299539988b360c8999914db2e37643559724b31571"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-005144-head-mdm_text_g2_5-val32.npz",
+          "sha256": "9794f75867f9962daf614ae163a7776b323e6687b900869da9fd7a305686c6af"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-005144-head-paired-val32.npz",
+          "sha256": "e19155d0aa85403a3a7fbd0bc64107425167129f2aeb5147464adc1aaf697ee5"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/005144-head.npz",
+          "sha256": "7da80a29c3bc9594710eb5f2d6e15c2a66d92aff0e7f0c6814803b6292d69341"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/005144-head.npz",
+          "sha256": "691ea6335b1a5483ad147be8f9933278756bd0c5e191822751472beec758797e"
+        }
+      }
+    },
+    {
+      "motion_id": "005441",
+      "source_group_id": "AMASS/BMLmovi/Subject_41_F_MoSh/Subject_41_F_6_poses.npz",
+      "frames": 110,
+      "caption": "the man is jogging on the spot",
+      "caption_index": 0,
+      "caption_length": 9,
+      "original_token_count": 7,
+      "tokens": [
+        "sos/OTHER",
+        "the/DET",
+        "man/NOUN",
+        "is/AUX",
+        "jog/VERB",
+        "on/ADP",
+        "the/DET",
+        "spot/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/005441.npz",
+        "sha256": "9acb9025e5e02867df1b7846ba2e4540fe5debc7e7429a01e552efbfdf9faeab"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/005441/caption.txt",
+        "sha256": "bea173a558569e886a29ba337622ec83895e1d9b018d55b8a1241a565f97f32b"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-005441-head-mdm_text_g2_5-val32.npz",
+          "sha256": "70322f0f6c8c37113d7ec1d4439d8bb3da47ea965999311d087bafffdb6f0b2a"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-005441-head-paired-val32.npz",
+          "sha256": "d7aefcdd5e70881a08855405640077b34bf46e7589c8a4578cabbe5931874266"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/005441-head.npz",
+          "sha256": "d598dd5aeb41153239aef7de99c9a33937eb577f74d347d8257cbe82a3454663"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/005441-head.npz",
+          "sha256": "736ee0fc103caa74d16fd9dd30b459c17b2bf811630c218a02dd0af814caccc4"
+        }
+      }
+    },
+    {
+      "motion_id": "006142",
+      "source_group_id": "AMASS/CMU/141/141_17_poses.npz",
+      "frames": 186,
+      "caption": "person walks forward and sits on high chair",
+      "caption_index": 0,
+      "caption_length": 10,
+      "original_token_count": 8,
+      "tokens": [
+        "sos/OTHER",
+        "person/NOUN",
+        "walk/VERB",
+        "forward/ADV",
+        "and/CCONJ",
+        "sit/VERB",
+        "on/ADP",
+        "high/ADJ",
+        "chair/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/006142.npz",
+        "sha256": "430e15fa52da961bf7866bb397a8ccc95afc9c57648f7a366a3e361681ec7621"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/006142/caption.txt",
+        "sha256": "09ba9f24def000f860b2d1f504831e397149fc852fb492853810cb80b7afde02"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-006142-head-mdm_text_g2_5-val32.npz",
+          "sha256": "367eaf8b43e19a3dafe7c7e3df17f625a35e186dab4633eb2242f6e4ff1a1e06"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-006142-head-paired-val32.npz",
+          "sha256": "ce968d09d893f2f725bcc2b74e04dde035dde9f43386aab9e3a73add56556d31"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/006142-head.npz",
+          "sha256": "bc10fc3f2067e759f5f7b6e221a071aa18a6f39bc3d1b44c2eb863a7515da2b3"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/006142-head.npz",
+          "sha256": "aed41778a4036f64394da8f19e558c8f783f08c4f186f5fc189d5eb312e20b39"
+        }
+      }
+    },
+    {
+      "motion_id": "006222",
+      "source_group_id": "AMASS/CMU/35/35_12_poses.npz",
+      "frames": 66,
+      "caption": "the person takes six normal size fast steps forward.",
+      "caption_index": 0,
+      "caption_length": 11,
+      "original_token_count": 9,
+      "tokens": [
+        "sos/OTHER",
+        "the/DET",
+        "person/NOUN",
+        "take/VERB",
+        "six/NUM",
+        "normal/ADJ",
+        "size/NOUN",
+        "fast/ADJ",
+        "step/NOUN",
+        "forward/ADV",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/006222.npz",
+        "sha256": "07263b10b49f0b55f0668c7da73db76bb97cabd4dfa3b2e494dc8ca70558b792"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/006222/caption.txt",
+        "sha256": "53b0f124ba8d30cdc55209b33c376862a51040579a242ff46361663bfcba3bdc"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-006222-head-mdm_text_g2_5-val32.npz",
+          "sha256": "45cc779c001d349ed552dc1084d5ce10c1b293c04379b4cca19108a8e789d87a"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-006222-head-paired-val32.npz",
+          "sha256": "4096f7edffe5443b2edc88bcaa63997c3e481ec9e13d651587008e216f3e4234"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/006222-head.npz",
+          "sha256": "bac14bed9cf9e06c969b790bac46586934afabfef95aa3f6dfc8342e7d8fa9f7"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/006222-head.npz",
+          "sha256": "e722a4191c511df31c166a82efd318654fe080172c6eec4a9f27fb9792986684"
+        }
+      }
+    },
+    {
+      "motion_id": "006982",
+      "source_group_id": "AMASS/DFaust_67/50009/50009_light_hopping_stiff_poses.npz",
+      "frames": 84,
+      "caption": "a person is bouncing up and down lightly.",
+      "caption_index": 0,
+      "caption_length": 10,
+      "original_token_count": 8,
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "is/AUX",
+        "bounce/VERB",
+        "up/ADP",
+        "and/CCONJ",
+        "down/ADV",
+        "lightly/ADV",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/006982.npz",
+        "sha256": "d035e1699f26106bcc90bcba11773c36c2884f6a0e170928db0144bd5de4f0fc"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/006982/caption.txt",
+        "sha256": "143bcd70f26285c9ae1845d271f37aba539227a419738c37086429a9edc030c5"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-006982-head-mdm_text_g2_5-val32.npz",
+          "sha256": "2ed7c850c621ec49f906dedae1977508d56f3c98f2c6828184a178751891df62"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-006982-head-paired-val32.npz",
+          "sha256": "1900cebab5ecf4667aa8cf8010ea42f2e89c5067666658000319f3276f02648d"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/006982-head.npz",
+          "sha256": "c27e115feaa04948b4ebd3950255ef6a15106eff5953eda8fb20b8653c4920a8"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/006982-head.npz",
+          "sha256": "3ae9a483f8ddf24ba3b61e81d1c492dd49831110107c5d31d43e90406f994053"
+        }
+      }
+    },
+    {
+      "motion_id": "007492",
+      "source_group_id": "AMASS/CMU/20_21_rory1/20_06_poses.npz",
+      "frames": 48,
+      "caption": "he pretends that soldiers march",
+      "caption_index": 0,
+      "caption_length": 7,
+      "original_token_count": 5,
+      "tokens": [
+        "sos/OTHER",
+        "he/PRON",
+        "pretend/VERB",
+        "that/SCONJ",
+        "soldier/NOUN",
+        "march/PROPN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/007492.npz",
+        "sha256": "f297f57e0471eedb89c85a6f8bef641c5f2a7a8fa680f5f332c6d7597c2e9a55"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/007492/caption.txt",
+        "sha256": "e578369749714e9e40b0938eee5ecb18c376f02e127344255c23e474f5887afa"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-007492-head-mdm_text_g2_5-val32.npz",
+          "sha256": "c2309e0f3987fa80a98a0033f291fd736df5da3edf48177eba12ef4c64cb8932"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-007492-head-paired-val32.npz",
+          "sha256": "f68ed9d7631ddce6629e4277e968d1b4be3fb46628487038711900ebd8047a4b"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/007492-head.npz",
+          "sha256": "1c8dba4d1a041474dfe41b3bf944eb8aeea1ca28edb2587469d48bfa8f1b5985"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/007492-head.npz",
+          "sha256": "f15a275c3b171bd8c270fceda0e3756dee64e7953f2b7f7eaf8031e19c60f938"
+        }
+      }
+    },
+    {
+      "motion_id": "007635",
+      "source_group_id": "AMASS/CMU/05/05_08_poses.npz",
+      "frames": 120,
+      "caption": "the person just did a ballet twirl.",
+      "caption_index": 0,
+      "caption_length": 9,
+      "original_token_count": 7,
+      "tokens": [
+        "sos/OTHER",
+        "the/DET",
+        "person/NOUN",
+        "just/ADV",
+        "did/AUX",
+        "a/DET",
+        "ballet/NOUN",
+        "twirl/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/007635.npz",
+        "sha256": "9d82445323028ef5ed448c34d374c7b61b01995fca3e03a075e404b1f4855565"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/007635/caption.txt",
+        "sha256": "65cbb6d6fa77337710201d6231d746c08207c5b829534f1c9ebd4b9e6a9a780f"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_sampling_authorized_20261009_v2/artifacts/val-007635-head-mdm_text_g2_5.npz",
+          "sha256": "a5e206f9d271742a0f8101b528ce72f663f55b2b21682f7e6e82818a6ccd26e3"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_sampling_matched_g2_5_authorized_20261009_v1/artifacts/val-007635-head-paired-text-g2_5.npz",
+          "sha256": "74e3c5aa62c6dfd53af54498a7d2bda8eacb4cb43933609ab33b3f69259abbe2"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/007635-head.npz",
+          "sha256": "b57e15337e0c80378f8bb8c210cd18a22d81258dfd2962f4ae3812d7fd03f580"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/007635-head.npz",
+          "sha256": "67159afa5f3f4f482824419e34b6de335c1314aab22966aa94e8fe71c9f1aaab"
+        }
+      }
+    },
+    {
+      "motion_id": "010165",
+      "source_group_id": "AMASS/BMLmovi/Subject_82_F_MoSh/Subject_82_F_1_poses.npz",
+      "frames": 92,
+      "caption": "a figure stretches their biceps and shoulders by crossing one arm over the other",
+      "caption_index": 0,
+      "caption_length": 16,
+      "original_token_count": 14,
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "figure/NOUN",
+        "stretch/VERB",
+        "their/DET",
+        "bicep/NOUN",
+        "and/CCONJ",
+        "shoulder/NOUN",
+        "by/ADP",
+        "cross/VERB",
+        "one/NUM",
+        "arm/NOUN",
+        "over/ADP",
+        "the/DET",
+        "other/ADJ",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/010165.npz",
+        "sha256": "a31c6d29f246b7a88294e25ef803734d520b180ee4f5ee2f7469185cde6f2ab0"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/010165/caption.txt",
+        "sha256": "41de8a1783e33a303dcab3477f619f64462e966ee24c490a2c9ad2db79abc575"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-010165-head-mdm_text_g2_5-val32.npz",
+          "sha256": "6bd66465cd424d25890e5f265d3177a8bcd9cdf456f5012bdd340783f49d8c91"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-010165-head-paired-val32.npz",
+          "sha256": "8701a74a2ae504024d383edec20f6789d89643173f6e514d620c948323cf9d34"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/010165-head.npz",
+          "sha256": "5fbdbb6ecfc0b995d597013878b6e95b19c5c5e3b74e1375cf4ea39ec83ef824"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/010165-head.npz",
+          "sha256": "3271bae0811e93e7ddb0ab2c250f18f7f46cb84fd404479b89b158045bc54876"
+        }
+      }
+    },
+    {
+      "motion_id": "011032",
+      "source_group_id": "AMASS/CMU/20_21_Justin1/20_09_poses.npz",
+      "frames": 108,
+      "caption": "a person is playing ring around the rosie.",
+      "caption_index": 0,
+      "caption_length": 10,
+      "original_token_count": 8,
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "is/AUX",
+        "play/VERB",
+        "ring/NOUN",
+        "around/ADP",
+        "the/DET",
+        "rosie/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/011032.npz",
+        "sha256": "55e9185a5f35dc094f589c9b0704dc597c3971b2d1b9589c4b75f57dc5c3af85"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/011032/caption.txt",
+        "sha256": "f44e1a6253484ad7c1e856c60d289a26064aea1642a855819ffa288d3e313906"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-011032-head-mdm_text_g2_5-val32.npz",
+          "sha256": "8a8035c0aaae7c7e7a8c3bde2fd7e2c0553fae6e2252a44a738dca2ca37b7e49"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-011032-head-paired-val32.npz",
+          "sha256": "5cabca654322c0b0552d9aa32b8910918180ce5c24a5586360c32e5942ff6597"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/011032-head.npz",
+          "sha256": "4dcce5d1cb98deb097a5c1cbcaf7f4f0e3221a3ef5abb9aa4d8cf43539134a22"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/011032-head.npz",
+          "sha256": "881941ece36962ae0298b0940d833384595ecb8f1e9e9c3f565ca62238c43409"
+        }
+      }
+    },
+    {
+      "motion_id": "011128",
+      "source_group_id": "AMASS/CMU/123/123_09_poses.npz",
+      "frames": 139,
+      "caption": "person picks something up with their right hand then walks forward",
+      "caption_index": 0,
+      "caption_length": 13,
+      "original_token_count": 11,
+      "tokens": [
+        "sos/OTHER",
+        "person/NOUN",
+        "pick/VERB",
+        "something/PRON",
+        "up/ADP",
+        "with/ADP",
+        "their/DET",
+        "right/ADJ",
+        "hand/NOUN",
+        "then/ADV",
+        "walk/VERB",
+        "forward/ADV",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/011128.npz",
+        "sha256": "9b2b3d40fa76ed37e6f1a1948e25e865dd9dd9453219278d8f38d73e8739b864"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/011128/caption.txt",
+        "sha256": "72a62181926cfe88ef6d688bb5c18bbd2aed739b78b29a756956d444f5a4b77c"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-011128-head-mdm_text_g2_5-val32.npz",
+          "sha256": "a19a9454611bc9e0c471d3417e0e4e4cf4f6892849ee83f349b955d6f33de1ea"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-011128-head-paired-val32.npz",
+          "sha256": "4fec5c78dfe7074b52217f42c7bdf4959c2d3812b93100658725b5a601fa4485"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/011128-head.npz",
+          "sha256": "20ab0fd6e825cbbfd99c321286b652d8f2c36e4931ab172ac6540abe8aabe357"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/011128-head.npz",
+          "sha256": "8a2bf2dbb8cab8647b746c14538961885f8c848d6af1740ae395e6dbddfd86ed"
+        }
+      }
+    },
+    {
+      "motion_id": "011301",
+      "source_group_id": "AMASS/CMU/136/136_07_poses.npz",
+      "frames": 184,
+      "caption": "a person steps each leg backwards.",
+      "caption_index": 0,
+      "caption_length": 8,
+      "original_token_count": 6,
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "step/VERB",
+        "each/DET",
+        "leg/NOUN",
+        "backwards/ADV",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/011301.npz",
+        "sha256": "06c5c49f47ebd9fc42d41f645ce7a1633f48b8db2ed6f402f999c84b62d47679"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/011301/caption.txt",
+        "sha256": "53d260b0ce0c7a6db1bc6d5607003fcdabf657b4dedce91e1215d3f6ce4f8fc4"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-011301-head-mdm_text_g2_5-val32.npz",
+          "sha256": "0d14b6d878969dcc039e6946dced22fb0d16c8802e1f326865089b834108f8ff"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-011301-head-paired-val32.npz",
+          "sha256": "1d3a0fe99a9c5dfa46312296620a56bcf0ac9dd72439744a59c8d514da2e9fb8"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/011301-head.npz",
+          "sha256": "b3028d95c75f5eeec0d5b916e8ba4f151b2d8ae45f400724334f935545117a07"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/011301-head.npz",
+          "sha256": "35475ff32f6ed83f617759645970466289d6e3b66315a7d099ddf5db20fb5355"
+        }
+      }
+    },
+    {
+      "motion_id": "011611",
+      "source_group_id": "AMASS/BMLmovi/Subject_71_F_MoSh/Subject_71_F_13_poses.npz",
+      "frames": 71,
+      "caption": "a person raises their right arm and waves.",
+      "caption_index": 0,
+      "caption_length": 10,
+      "original_token_count": 8,
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "raise/VERB",
+        "their/DET",
+        "right/ADJ",
+        "arm/NOUN",
+        "and/CCONJ",
+        "wave/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/011611.npz",
+        "sha256": "90fa123f78554f6f0dfccb7808a9665134ee7d80de5defac90aa04d6206b2e6e"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/011611/caption.txt",
+        "sha256": "008e51fb4913ad3a8cf6da3de7ed395de5dcb08aaa31275e54a6fd467d14ff7b"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-011611-head-mdm_text_g2_5-val32.npz",
+          "sha256": "2855abc97edf97e7db2e91180cac8af1f5b23f620ae42944289d338b6792a5b6"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-011611-head-paired-val32.npz",
+          "sha256": "8401780de8e72170e878392555b2c470646c5d7f5667e13482714d40f9ca01f5"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/011611-head.npz",
+          "sha256": "e02c852aa3da16458e79d5b224d8eb614c17df1c7cd2d44d244d22c660158c7f"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/011611-head.npz",
+          "sha256": "ed6cea96897e3df0c2720649fbc601de68c23937c9454c9ada4526d28aee22fc"
+        }
+      }
+    },
+    {
+      "motion_id": "012998",
+      "source_group_id": "AMASS/BMLmovi/Subject_44_F_MoSh/Subject_44_F_11_poses.npz",
+      "frames": 194,
+      "caption": "a person walks  quickly to the right and then to the left and back to the center.",
+      "caption_index": 0,
+      "caption_length": 19,
+      "original_token_count": 17,
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "walk/VERB",
+        "quickly/ADV",
+        "to/ADP",
+        "the/DET",
+        "right/NOUN",
+        "and/CCONJ",
+        "then/ADV",
+        "to/ADP",
+        "the/DET",
+        "left/NOUN",
+        "and/CCONJ",
+        "back/ADV",
+        "to/ADP",
+        "the/DET",
+        "center/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/012998.npz",
+        "sha256": "1e1dd3e750df92b83465dcaa45c3d8a386c89b3b239bde96681fa4f4e153771a"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/012998/caption.txt",
+        "sha256": "994592de2f2d0abc4279c14c5a90970b138ded5d824067ed152b1ec57f45156a"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-012998-head-mdm_text_g2_5-val32.npz",
+          "sha256": "7f248c55d3e1d8c23a51136e95a0d9a894ef2352c3fb20fd31e396756509759d"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-012998-head-paired-val32.npz",
+          "sha256": "f46e97eb9c701f4e8f6ab1d9a367f63f0a668d1bcbdc5c609ef292daf4978192"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/012998-head.npz",
+          "sha256": "879386e635a4475f9dec53d766620c7e02bce2c75de7b4e9c76886afea087969"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/012998-head.npz",
+          "sha256": "9d03a556de202c98acf675a2902a45bcd070c9f50bc2a2d3aa243f0017405be6"
+        }
+      }
+    },
+    {
+      "motion_id": "013013",
+      "source_group_id": "AMASS/BMLmovi/Subject_11_F_MoSh/Subject_11_F_8_poses.npz",
+      "frames": 82,
+      "caption": "a person running on a spot",
+      "caption_index": 0,
+      "caption_length": 8,
+      "original_token_count": 6,
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "run/VERB",
+        "on/ADP",
+        "a/DET",
+        "spot/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/013013.npz",
+        "sha256": "4baaf5c20f587ed6de34a8507bbbd1bc95bc36daafa1db0b6cc1bf4b5a59bc5f"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/013013/caption.txt",
+        "sha256": "25a0ac53b9573e5a28265377123d5bedec52c653a2f7bc6778203476464ba696"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-013013-head-mdm_text_g2_5-val32.npz",
+          "sha256": "9176761c3c3df8310ff59e5d60c9e62bcb6cccb70176c8b0785d8c7c9cdcce51"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-013013-head-paired-val32.npz",
+          "sha256": "4da451c1576471792b008fe598ccb88878310fedc6755ea217780022e7860241"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/013013-head.npz",
+          "sha256": "f32472f54d7bd33c0c411436b360037348af6eadd240c9ccf8cee07b4a5fc643"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/013013-head.npz",
+          "sha256": "aeef3892be4c3f61f36585ace25cdb799e808a7ee28ff7f998e266f4a80b9686"
+        }
+      }
+    },
+    {
+      "motion_id": "013101",
+      "source_group_id": "AMASS/CMU/141/141_13_poses.npz",
+      "frames": 122,
+      "caption": "a person stretches with both arms out wide",
+      "caption_index": 0,
+      "caption_length": 10,
+      "original_token_count": 8,
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "stretch/VERB",
+        "with/ADP",
+        "both/DET",
+        "arm/NOUN",
+        "out/ADV",
+        "wide/ADV",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/013101.npz",
+        "sha256": "0b117a59c919596f35c473b47308d67c993c26e201436e7ba37f7d3a9f37420a"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/013101/caption.txt",
+        "sha256": "50ff2018378eb575269f66ff46c056a31d0cfad9dba1463505d7bbbb16c9a502"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-013101-head-mdm_text_g2_5-val32.npz",
+          "sha256": "8bf5a3025e8af8451f4db718c72aee35d99d7a501cc791ec28ff95bd5ec5c662"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-013101-head-paired-val32.npz",
+          "sha256": "7b24561d06148d773132f62969c5b84b7281e8cda3afab3d271d1b06ff4a53c5"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/013101-head.npz",
+          "sha256": "94e6befa847d98f422747969a005808493aa25cc5cae96fe74122dffb5fdb82b"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/013101-head.npz",
+          "sha256": "298b4b414ba2ba371b391634639dbc46994ad75958fbe5c1be987d1880fd7d26"
+        }
+      }
+    },
+    {
+      "motion_id": "013431",
+      "source_group_id": "AMASS/BMLmovi/Subject_69_F_MoSh/Subject_69_F_6_poses.npz",
+      "frames": 184,
+      "caption": "a person is taking wide steps back and forth.",
+      "caption_index": 0,
+      "caption_length": 11,
+      "original_token_count": 9,
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "is/AUX",
+        "take/VERB",
+        "wide/ADJ",
+        "step/NOUN",
+        "back/ADV",
+        "and/CCONJ",
+        "forth/ADV",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/013431.npz",
+        "sha256": "f1c9496ea5d7ebb46b35b8295649fd18c6a276319a559b70d30745fc50c3a799"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/013431/caption.txt",
+        "sha256": "5d2bb36a0c24f7289dabf1aa080254c530175e9d33a061916e351668a5a11ab5"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-013431-head-mdm_text_g2_5-val32.npz",
+          "sha256": "97f64f7c03489f99177d659ad489376971d25f1c3a7e80118dd9cf2a5633d6ec"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-013431-head-paired-val32.npz",
+          "sha256": "09885d9a40009bb906fb608cb6a4006e0b6a31dc441c41bd2e4f19645b3bc4ce"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/013431-head.npz",
+          "sha256": "844c05898a69d7361fa6367f861c087fcdc8107d0b84af3b6e0523d06e4f27f4"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/013431-head.npz",
+          "sha256": "c93f7700a823424e5ea33f1f89d3730defef3e3a3a2460dec292aedc99e2379c"
+        }
+      }
+    },
+    {
+      "motion_id": "013796",
+      "source_group_id": "AMASS/BioMotionLab_NTroje/rub069/0005_normal_walk1_poses.npz",
+      "frames": 87,
+      "caption": "a person walks normally on a treadmill.",
+      "caption_index": 0,
+      "caption_length": 9,
+      "original_token_count": 7,
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "walk/VERB",
+        "normally/ADV",
+        "on/ADP",
+        "a/DET",
+        "treadmill/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/013796.npz",
+        "sha256": "61d4ee99f6655bb97a88e2c03d8937a6b971898908f1a3ee762d6b09bf718d89"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/013796/caption.txt",
+        "sha256": "768d7918c6227f1a06a25bcbb5508a5b2732f8b232f2c5243634f130a26b2f2c"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_sampling_authorized_20261009_v2/artifacts/val-013796-head-mdm_text_g2_5.npz",
+          "sha256": "2e689a694b6ee4086c1adf783d41e7cf68b2f25c05922f4da7a988121c23d3b9"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_sampling_matched_g2_5_authorized_20261009_v1/artifacts/val-013796-head-paired-text-g2_5.npz",
+          "sha256": "0305ff3d682b8dbccbb8b7ccf3835b96c61e22396191b9fb0be0ee2760756f95"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/013796-head.npz",
+          "sha256": "3a9b21223374eea67c384b8f3300b635cfd74e7064a402cb6d1aa4341915f761"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/013796-head.npz",
+          "sha256": "e7fe72e6a7b8d19349ee59380ed3d33b257409c2b42804cf752b40e7bc4117e7"
+        }
+      }
+    },
+    {
+      "motion_id": "013937",
+      "source_group_id": "AMASS/CMU/83/83_52_poses.npz",
+      "frames": 84,
+      "caption": "a person jumps up and turns to the left, landing facing towards the right of the screen.",
+      "caption_index": 0,
+      "caption_length": 19,
+      "original_token_count": 17,
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "jump/VERB",
+        "up/ADP",
+        "and/CCONJ",
+        "turn/VERB",
+        "to/ADP",
+        "the/DET",
+        "left/NOUN",
+        "landing/NOUN",
+        "face/VERB",
+        "towards/ADP",
+        "the/DET",
+        "right/NOUN",
+        "of/ADP",
+        "the/DET",
+        "screen/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/013937.npz",
+        "sha256": "4c44397b6da62633ed8dd5b68be4dd12116854418202c93a703f04eb60532bce"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/013937/caption.txt",
+        "sha256": "10528047aba587f42921e69c9bf49db53aa619e5ed96e5b7e656741a308d8990"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-013937-head-mdm_text_g2_5-val32.npz",
+          "sha256": "0caf77a592c5968c7549a1e40bb5601b1064493ec2c50a31de5023edb2adddec"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-013937-head-paired-val32.npz",
+          "sha256": "4c638ac632e1f406772c0478edb68927c32422c7af94dccd3324c51569474f38"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/013937-head.npz",
+          "sha256": "6c3bbf365829a36292a61f74c0e7db27e4a7910f33accc4ac7498d18b38acb54"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/013937-head.npz",
+          "sha256": "903c112c85a3144bb30e23021a58a5c54be45c4df6d181e7a2972aa619c93e60"
+        }
+      }
+    },
+    {
+      "motion_id": "014434",
+      "source_group_id": "AMASS/BMLmovi/Subject_39_F_MoSh/Subject_39_F_6_poses.npz",
+      "frames": 91,
+      "caption": "a person is running on the spot.",
+      "caption_index": 0,
+      "caption_length": 9,
+      "original_token_count": 7,
+      "tokens": [
+        "sos/OTHER",
+        "a/DET",
+        "person/NOUN",
+        "is/AUX",
+        "run/VERB",
+        "on/ADP",
+        "the/DET",
+        "spot/NOUN",
+        "eos/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER",
+        "unk/OTHER"
+      ],
+      "input": {
+        "path": "outputs/itm_rework/method/expanded_canonical_inputs_20261009_v1/val/014434.npz",
+        "sha256": "4ab5f99a35d154d352b33c7b60b7418bd7e3fa3bf5c70fd195ae7ddc97a74795"
+      },
+      "caption_source": {
+        "path": "outputs/itm_rework/expanded_canonical_pilot_20261009_v1/val/014434/caption.txt",
+        "sha256": "23ff0141fa0f15e6d0d113219cb3296e553a9c18a9923f4282ac32fd9dc8a000"
+      },
+      "predictions": {
+        "MDM_text_g2.5": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-014434-head-mdm_text_g2_5-val32.npz",
+          "sha256": "31efac895213c6456b9a9f568fcb2b5885eec6c0638d5d62df82ba6792609b38"
+        },
+        "original_U100": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/head_validation32_sampling_authorized_20261010_v1/artifacts/val-014434-head-paired-val32.npz",
+          "sha256": "85c2648cb4d0cdfcf871c142cf55992d427cc3a42fd82a18f750d76f92739600"
+        },
+        "simple_text_imu": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_text_imu/014434-head.npz",
+          "sha256": "20e2a1acaa09c9c16bbd8e79212ac81679831a1776cccf668af9160167b88a4a"
+        },
+        "simple_imu_only": {
+          "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/expanded_canonical_training_authorized_20261009_v2/artifacts/validation/simple_imu_only/014434-head.npz",
+          "sha256": "a34cfb604be8a56a297d2c9ba30dd171f411a88a6666cf369618f0bfa1a07ec8"
+        }
+      }
+    }
+  ],
+  "arms": [
+    "MDM_text_g2.5",
+    "original_U100",
+    "simple_text_imu",
+    "simple_imu_only"
+  ],
+  "population": 32,
+  "retrieval_candidates": 32,
+  "max_frames": 196,
+  "unit_length": 4,
+  "text_maximum": 20,
+  "diversity_times": 30,
+  "diversity_seed": 20261014,
+  "numerics": {
+    "dtype": "float32",
+    "matmul_allow_tf32": false,
+    "cudnn_allow_tf32": false,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "parity_atol": 2e-05,
+    "parity_rtol": 2e-05
+  },
+  "counts": {
+    "coembedding_batches": 7,
+    "evaluator_examples": 162,
+    "generated_motions_reused": 128,
+    "GT_sequences": 32,
+    "sampling_calls": 0,
+    "training_updates": 0
+  },
+  "absolute_seconds": 600,
+  "memory_bytes": 8589934592,
+  "preferred_gpu_uuid": "GPU-43c2f925-db05-c655-bb46-25196d0627d6",
+  "normalization_scope": "MDM source stats -> raw263 -> public T2M Comp_v6_KLD01 meta stats",
+  "temporal_scope": "Full original clip; evaluator-zero right padding to196; official floor(T/4); no random crop/stretch",
+  "limits": [
+    "32 development sources, not test; one training state and K=1.",
+    "Rank-deficient 512D covariance: FID is development-only.",
+    "Original selected dataset caption; standard evaluator truncates to20 content tokens.",
+    "No conditional Multimodality, strict sensor closure or new training."
+  ]
+}

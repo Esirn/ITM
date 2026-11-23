@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "analysis": {
+    "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/generation_insights_20261015_v1/audit.json",
+    "sha256": "71b42493779827b879a0b78068994451e0c87295cf52e857f87d7a2cf782c91a"
+  },
+  "browser": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/generation-insights-browser-20261015-v3/browser_check.json",
+    "sha256": "99d2d688868f3300a2d3c1b1433405db9d4688e1c131d206f6752fef5aa99337"
+  },
+  "files": [
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/generation-review.html",
+      "sha256": "5c55b36c64bc7749685154181ab3eeca64c3068945a8e23c2942629332274c52"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/generation-insights.js",
+      "sha256": "838a5661a22dfb12c657850e273a4f651d0fb23b3249e6f36d389d8485ad6510"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/generation-insights.css",
+      "sha256": "7e155dd007db940ea38eeae665765d8923a89346663faa9f3042386991060956"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/check_generation_insights_frontend.cjs",
+      "sha256": "6d26e16fd26cd4152360ea7281774bbdc8d08498441df84e87a9294a681481ba"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/plot_generation_insights.py",
+      "sha256": "39b045425a9d771b60594437cde9192fde062f4f3e437b6b920a41ff6e09f174"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/GENERATION_METRICS_AND_TIMING_20261015.md",
+      "sha256": "291db81bbc68f970ad392bb5afae499f05044d63eacd5a41ec9b99c797b4781a"
+    }
+  ],
+  "figures": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/generation-insights-20261015-v1/figures/manifest.json",
+    "sha256": "ac226f2ff817b488816e94db960982356decc358335fe39cfe7c4af62f40dc64"
+  },
+  "formal_results_unchanged": true,
+  "frozen_viewer_unchanged": true,
+  "six_checkpoints_unchanged": true,
+  "paper_and_user_discussion_unchanged": true,
+  "tests": {
+    "passed": 4,
+    "scope": "FID decomposition, GT-only PCA/order, height peak interpretation and unwarped timing"
+  },
+  "new_training_updates": 0,
+  "new_generator_forwards": 0,
+  "decision": "Continue existing absolute development direction; delta historical results retained; no deletion performed."
+}

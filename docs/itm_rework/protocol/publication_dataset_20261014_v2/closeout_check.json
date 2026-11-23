@@ -1,0 +1,79 @@
+{
+  "status": "passed",
+  "paper_files_preserved": 10,
+  "protected_material_preserved": 9,
+  "local_document_links": 31,
+  "HTML_unique_ids": true,
+  "split_options_valid": true,
+  "referenced_static_assets_exist": true,
+  "git_diff_check": true,
+  "unit_tests": {
+    "command": "PYTHONPATH=src:scripts OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 /home/a200/miniconda3/envs/itm/bin/python -m unittest discover -s tests -p test_publication_dataset.py -v",
+    "observed_exit_code": 0,
+    "passed": 6
+  },
+  "scope": {
+    "new_SMPL_FK_calls": 2554,
+    "training_updates": 0,
+    "model_generations": 0,
+    "human_semantic_reviews_added": 0
+  },
+  "artifacts": [
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/PUBLICATION_DATASET_20261014.md",
+      "sha256": "fe1e41f9aa143777a2514cab106e7b316932f90d7292a049f78aa016e2017ac6"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/EXPERIMENT_WORKFLOW_20261014.md",
+      "sha256": "8fc01ea658702967f39137ab0d75de921325b5f8795e497f028fbb9d76f44f01"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/README.md",
+      "sha256": "12708b2778f60ad083a7f2959826febee25adf34ef02eaee455ce1a1c43aa016"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/data-review.html",
+      "sha256": "03466f592bbda330661b42bd49b7f3f380f132ff4a402d4c1d1ffea3c8bf5123"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/data-review.js",
+      "sha256": "c8592cca5361c3a361d1e3790c007e558d703e509a9b68cffd95560970b8cc65"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/data-review.css",
+      "sha256": "1eb147cfc531347143ed7132e2d7bd4e91a8d106c33c9c8ab0c898e66fcb6de7"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/index.html",
+      "sha256": "901dfa546a6f22187721fed65e098e370e7028478002b3670646aba6e7622a6a"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/experiment-review.html",
+      "sha256": "11b950b2f0edbb5565f484e02e7f5fd65f528613b02e0026825d2ec2c68b47b3"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/analyze_publication_dataset.py",
+      "sha256": "1bba22df7cd5cf65f881ed5b16262c0f549115b43f9d052cd3ff41863cd282aa"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/plot_publication_data_examples.py",
+      "sha256": "19a4a5416172f9441a6a8a7c49cfcdd96fadd944fe1159a1614e54532e705c00"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/check_publication_data_frontend.cjs",
+      "sha256": "0373e970a1e096156c693479f96bd064fbb7e373feea482931b3642fbeac9e17"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/audit_publication_dataset_delivery.py",
+      "sha256": "c71cb5d71fab7fd5687ed8c5cfd2c624be23654a1280732c6f006a63b335689b"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/tests/test_publication_dataset.py",
+      "sha256": "7140f578c192f7449f2ac3aba3179a8f86626ebde8dea339accc12732f18d7a5"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_dataset_20261014_v2/delivery_audit.json",
+      "sha256": "0be31c6f934033203a76f5ee780d26df0e078d104bdae2423933f4bd30761151"
+    }
+  ]
+}

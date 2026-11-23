@@ -1,0 +1,28 @@
+{
+  "status": "failed_preparation_before_protocol_freeze",
+  "error_type": "ModuleNotFoundError",
+  "message": "No module named 'imuposer.config'",
+  "cause": "Copied official package initialization imports vertex segmentation, which imports config.py; config was absent from snapshot.",
+  "snapshot": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/vendor/imuposer_20261017_v1/snapshot.json",
+    "sha256": "4b8fbc83f147f1e8b7e53cf239241e5dc2f5255e5ce3405d5f5bec4311d9ff08"
+  },
+  "code": [
+    {
+      "path": "/home/a200/0proj/ITM/scripts/run_publication_imuposer.py",
+      "sha256": "e9aa3096828d85fc2a1f9a4d88672d7cd34aabc62948ab9b8e4b853921a2d778"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/models/publication_imuposer.py",
+      "sha256": "ac9a686c74c345d1ca0db50afc811fa9542a627228f0da7956fe1dd22e4298be"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/run_imuposer_pipeline.py",
+      "sha256": "6c4760ecc314175366723156d0608ea23dfa9e2a628e4d85f693e9f06898fa1c"
+    }
+  ],
+  "GPU_calls": 0,
+  "training_updates": 0,
+  "weights_trained": 0,
+  "retained_identity": true
+}

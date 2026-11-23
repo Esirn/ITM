@@ -1,0 +1,56 @@
+{
+  "status": "passed",
+  "selected_method": "absolute",
+  "reference_mode": "none",
+  "existing_main_checkpoints": 3,
+  "existing_ablation_checkpoints": 3,
+  "probe_records": 72,
+  "CPU_encoder_forwards": 108,
+  "new_training_updates": 0,
+  "new_MDM_forwards": 0,
+  "new_generations": 0,
+  "static_valid_information_preserved_in_absolute_branch": true,
+  "missing_gate_preserved": true,
+  "causal_matching_claim_supported": false,
+  "relative_and_world_head_metrics_separated": true,
+  "paper_files_preserved": 10,
+  "protected_material_preserved": 9,
+  "browser": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/static-reference-decision-browser-20261014-v1/browser_check.json",
+    "sha256": "a8cdbd4df3ea5fa74b9c017a7cc242fdf3370bc24d09be0535453f7234138772"
+  },
+  "selection": {
+    "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/ACTIVE_HEAD_METHOD_20261014.json",
+    "sha256": "9d39133c7dcad429426a00007b05529e258b516900a018de056ea34e043367f1"
+  },
+  "artifact_fingerprints": [
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/STATIC_REFERENCE_DECISION_20261014.md",
+      "sha256": "8ae37eac8a671fad2aaf6126c4bbd036fc8afb5a5f59815683f6bb335ee375e7"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/README.md",
+      "sha256": "5aae529a334ac07a5a5d0c4013dad62de6e4804593309db87d64218e76399c7f"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/EXPERIMENT_WORKFLOW_20261014.md",
+      "sha256": "0faed59df95377580a11c707449049d6e520bd15d56063288d4a3f02077c7a8f"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/training-review.html",
+      "sha256": "7e3d2b4841bbfeac0b7c58e61f2aaf18e2e67c1dda4232f159c34191220741ed"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/training-review.js",
+      "sha256": "a85475a6dbbc1fff1bb0941a4d7fabc591cd2d175e5be82ba8820c5b8d98fb73"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/diagnose_static_reference_choice.py",
+      "sha256": "910e291dac4d086fff7879cae71f3574420b2a4af2d2dcfc57918dfdc4e6ac35"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/check_static_reference_decision_frontend.cjs",
+      "sha256": "5e076e022f4cbf530917093bf3c91500b44c2afb109a8f95ec54a8875dfe7b30"
+    }
+  ]
+}

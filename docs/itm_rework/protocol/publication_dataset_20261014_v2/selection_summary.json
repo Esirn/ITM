@@ -1,0 +1,31 @@
+{
+  "status": "complete_technical_selection",
+  "target": {
+    "train": 1280,
+    "val_cap": 160
+  },
+  "selected": {
+    "train": 1280,
+    "val": 157
+  },
+  "train_shortfall": 0,
+  "eligible_rows": {
+    "train": 3070,
+    "val": 157
+  },
+  "eligible_source_groups": {
+    "train": 3070,
+    "val": 157
+  },
+  "rejection_counts": {
+    "nonexact_60_120Hz": 335,
+    "not_full_40_to_196_frames": 172
+  },
+  "retained": 160,
+  "new_pairs": 1277,
+  "test_sources_selected": 0,
+  "semantic_review_pending": 1431,
+  "elapsed_seconds": 32.31466442719102,
+  "model_forwards": 0,
+  "FK_calls": 0
+}

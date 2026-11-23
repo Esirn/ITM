@@ -1,0 +1,483 @@
+{
+  "version": "head32-semantic-delivery-audit-v1",
+  "date": "2026-10-14",
+  "status": "passed",
+  "checks": [
+    {
+      "check": "population_and_source_isolation",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "same_population_as_control_table",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "frozen_inputs_assets_and_code",
+      "passed": true,
+      "details": {
+        "checked": 211,
+        "changed": []
+      }
+    },
+    {
+      "check": "caption_length_mask_and_GT_identity",
+      "passed": true,
+      "details": {
+        "sources": 32,
+        "predictions": 128
+      }
+    },
+    {
+      "check": "embedding_identity:GT",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "retrieval_and_matching:GT",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "independent_low_rank_FID:GT",
+      "passed": true,
+      "details": {
+        "official": -3.349499135651968e-05,
+        "independent": -1.4210854715202004e-14,
+        "tolerance": 0.001
+      }
+    },
+    {
+      "check": "independent_diversity:GT",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "covariance_rank:GT",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "embedding_identity:MDM_text_g2.5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "retrieval_and_matching:MDM_text_g2.5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "independent_low_rank_FID:MDM_text_g2.5",
+      "passed": true,
+      "details": {
+        "official": 2.11649554909755,
+        "independent": 2.1165342160852845,
+        "tolerance": 0.001
+      }
+    },
+    {
+      "check": "independent_diversity:MDM_text_g2.5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "covariance_rank:MDM_text_g2.5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "embedding_identity:original_U100",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "retrieval_and_matching:original_U100",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "independent_low_rank_FID:original_U100",
+      "passed": true,
+      "details": {
+        "official": 1.8688051751162362,
+        "independent": 1.8688421192346425,
+        "tolerance": 0.001
+      }
+    },
+    {
+      "check": "independent_diversity:original_U100",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "covariance_rank:original_U100",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "embedding_identity:simple_text_imu",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "retrieval_and_matching:simple_text_imu",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "independent_low_rank_FID:simple_text_imu",
+      "passed": true,
+      "details": {
+        "official": 6.549884795394092,
+        "independent": 6.549916453006659,
+        "tolerance": 0.001
+      }
+    },
+    {
+      "check": "independent_diversity:simple_text_imu",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "covariance_rank:simple_text_imu",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "embedding_identity:simple_imu_only",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "retrieval_and_matching:simple_imu_only",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "independent_low_rank_FID:simple_imu_only",
+      "passed": true,
+      "details": {
+        "official": 13.87243394390093,
+        "independent": 13.872468817429834,
+        "tolerance": 0.001
+      }
+    },
+    {
+      "check": "independent_diversity:simple_imu_only",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "covariance_rank:simple_imu_only",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "bounded_queue_complete",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "scope_and_parity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "failure_preserved_without_partial_reuse",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "paper_and_report_semantic_cells:GT",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "paper_and_report_semantic_cells:MDM_text_g2.5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "paper_and_report_semantic_cells:original_U100",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "paper_and_report_semantic_cells:simple_text_imu",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "paper_and_report_semantic_cells:simple_imu_only",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "control_table_preserved:original_U100",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "control_table_preserved:MDM_text_g2.5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "control_table_preserved:simple_text_imu",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "control_table_preserved:simple_imu_only",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "latex_references_and_citations",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "six_latex_tables",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "xelatex_errors_references_fonts_and_overflow",
+      "passed": true,
+      "details": {
+        "failures": [],
+        "informational_underfull": [
+          "Underfull \\hbox (badness 1668) in paragraph at lines 8--11",
+          "Underfull \\vbox (badness 1490) has occurred while \\output is active []"
+        ]
+      }
+    },
+    {
+      "check": "pdf_seven_pages",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "pdf_fonts_embedded",
+      "passed": true,
+      "details": [
+        "ZMHDTJ+TeXGyreTermes-Regular-Identity-H CID Type 0C       Identity-H       yes yes yes      4  0",
+        "GAAAGF+FandolSong-Regular-Identity-H CID Type 0C       Identity-H       yes yes no       6  0",
+        "ZQBELD+TeXGyreTermes-BoldItalic-Identity-H CID Type 0C       Identity-H       yes yes yes      8  0",
+        "SZJWDS+TeXGyreTermes-Bold-Identity-H CID Type 0C       Identity-H       yes yes yes     10  0",
+        "VQCGRL+FandolSong-Bold-Identity-H    CID Type 0C       Identity-H       yes yes no      12  0",
+        "BZMRGG+TeXGyreTermes-Italic-Identity-H CID Type 0C       Identity-H       yes yes yes     20  0",
+        "PYJVUK+FandolKai-Regular-Identity-H  CID Type 0C       Identity-H       yes yes no      22  0",
+        "NOVLJK+CMMI10                        Type 1C           Builtin          yes yes yes     47  0",
+        "LNCUOG+CMR10                         Type 1C           Builtin          yes yes yes     48  0",
+        "RKSZHZ+CMMI7                         Type 1C           Builtin          yes yes yes     49  0",
+        "JTTSVY+LMMono10-Regular-Identity-H   CID Type 0C       Identity-H       yes yes yes     50  0",
+        "YAOOWF+CMSY10                        Type 1C           Builtin          yes yes yes     52  0",
+        "PDNSHM+MSBM10                        Type 1C           Builtin          yes yes yes     53  0",
+        "DKTCIL+CMSY7                         Type 1C           Builtin          yes yes yes     54  0",
+        "WOWLCE+CMR7                          Type 1C           Builtin          yes yes yes     55  0",
+        "ZPWDHX+CMR8                          Type 1C           Builtin          yes yes yes     63  0",
+        "RLSSCR+CMSY8                         Type 1C           Builtin          yes yes yes     64  0",
+        "VUUOIC+CMSY6                         Type 1C           Builtin          yes yes yes     65  0",
+        "QOFNOJ+CMR6                          Type 1C           Builtin          yes yes yes     66  0",
+        "DGTUDV+CMR5                          Type 1C           Builtin          yes yes yes     67  0",
+        "BLEOFX+CMEX10                        Type 1C           Builtin          yes yes yes     68  0",
+        "AHJUDR+CMMI8                         Type 1C           Builtin          yes yes yes     78  0"
+      ]
+    },
+    {
+      "check": "pdf_metric_and_identity_text",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "local_document_links",
+      "passed": true,
+      "details": {
+        "checked": 34,
+        "broken": []
+      }
+    },
+    {
+      "check": "historical_protected_material",
+      "passed": true,
+      "details": {
+        "checked": 9,
+        "changed": []
+      }
+    },
+    {
+      "check": "git_diff_check",
+      "passed": true,
+      "details": ""
+    }
+  ],
+  "counts": {
+    "total": 50,
+    "passed": 50,
+    "semantic_table_cells": 30,
+    "control_table_cells": 24
+  },
+  "independent_cpu_metrics": [
+    {
+      "arm": "GT",
+      "matching": 2.980844090335402,
+      "r_precision": [
+        0.53125,
+        0.6875,
+        0.8125
+      ],
+      "fid": -1.4210854715202004e-14,
+      "diversity": 9.366313017405739,
+      "diversity_all_pairs": 9.926073562487
+    },
+    {
+      "arm": "MDM_text_g2.5",
+      "matching": 3.289291353047658,
+      "r_precision": [
+        0.375,
+        0.6875,
+        0.8125
+      ],
+      "fid": 2.1165342160852845,
+      "diversity": 9.843901669075587,
+      "diversity_all_pairs": 10.157604642829149
+    },
+    {
+      "arm": "original_U100",
+      "matching": 3.4818239416765264,
+      "r_precision": [
+        0.40625,
+        0.65625,
+        0.78125
+      ],
+      "fid": 1.8688421192346425,
+      "diversity": 8.761565601268586,
+      "diversity_all_pairs": 9.257198953174614
+    },
+    {
+      "arm": "simple_text_imu",
+      "matching": 4.929579692551,
+      "r_precision": [
+        0.125,
+        0.46875,
+        0.5625
+      ],
+      "fid": 6.549916453006659,
+      "diversity": 7.067053596063323,
+      "diversity_all_pairs": 7.769803536148209
+    },
+    {
+      "arm": "simple_imu_only",
+      "matching": 7.184925737801601,
+      "r_precision": [
+        0.1875,
+        0.1875,
+        0.28125
+      ],
+      "fid": 13.872468817429834,
+      "diversity": 7.969490652885971,
+      "diversity_all_pairs": 8.246405798701861
+    }
+  ],
+  "visual_review": {
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "inspected_by": "primary_agent",
+    "result": "readable_tables_and_equations_no_clipping"
+  },
+  "execution_scope": {
+    "model_forwards": 0,
+    "training_updates": 0,
+    "new_generations": 0
+  },
+  "weight_identity_verification": "Inherited saved checkpoint identity; no checkpoint load or repeated weight hashing.",
+  "artifacts": [
+    {
+      "path": "docs/itm_rework/protocol/head32_semantics_20261014_v2/plan.json",
+      "sha256": "77b8380c026acd5ada0e73bc797cf110864177fad3af84c5143b81bcca246431"
+    },
+    {
+      "path": "scripts/audit_head_semantics.py",
+      "sha256": "3ef64b3df4d47fad74b0a9bc8a5e1081f0ea1fc7de8432476b9f204fe2d7b83b"
+    },
+    {
+      "path": "paper/latex-ITM/sec-cn/0_abstract.tex",
+      "sha256": "c79e5576866a089945a98b8abd8cd7559511a0b5a7e506619928c3c21da7642f"
+    },
+    {
+      "path": "paper/latex-ITM/sec-cn/1_introduction.tex",
+      "sha256": "97961e4a17218d19a0ce274efb534e8aecf5382895e0f22cad19c1d98f52cadd"
+    },
+    {
+      "path": "paper/latex-ITM/sec-cn/2_relatedworks.tex",
+      "sha256": "b8af1931bc73e934de3e698f64f31a7e097587a2f76b15c803e26f13412b086e"
+    },
+    {
+      "path": "paper/latex-ITM/sec-cn/3_method.tex",
+      "sha256": "f245987a5e956c3edae8e46a3bbf81492cd0e6bd2c39c704a5eb833fe4bc56b8"
+    },
+    {
+      "path": "paper/latex-ITM/sec-cn/4_experiments.tex",
+      "sha256": "7172d963f56538d12bc4b57183d62e069a2c45dc0c1829de8bda7cefa1422c55"
+    },
+    {
+      "path": "paper/latex-ITM/sec-cn/5_discussion.tex",
+      "sha256": "4209ffaf73da61fe083b5221dac4de8d83cc8de6df018fb26fd3d3e801393a6f"
+    },
+    {
+      "path": "paper/latex-ITM/sec-cn/6_conclusion.tex",
+      "sha256": "ff07c15d66d444d7134d3e212f0b8d6c183452de5f5f131700ab1f0697e5e634"
+    },
+    {
+      "path": "paper/latex-ITM/main-cn.tex",
+      "sha256": "4a3a54c30adef238382b44ad7c8fe2e9fe795dba2a0de0304a891340fea72efa"
+    },
+    {
+      "path": "paper/latex-ITM/sec-cn/references.bib",
+      "sha256": "07abcee2d2daa0987499b1438a981cbdf3d9cd359f5e394af10c005875323e15"
+    },
+    {
+      "path": "outputs/itm_rework/paper/chinese_head32_semantics_20261014_v1/main-cn.pdf",
+      "sha256": "e87c3e21c9afce452db07d0e6f21615629a7f9ebc95dabe6111bfd2e0e39a413"
+    },
+    {
+      "path": "outputs/itm_rework/paper/chinese_head32_semantics_20261014_v1/main-cn.log",
+      "sha256": "2200f4f0c6362573192ba54b9f7ccd687666b037f95785e6b706bb5c3b897f56"
+    },
+    {
+      "path": "docs/itm_rework/protocol/HEAD_VALIDATION32_SEMANTICS_20261014.md",
+      "sha256": "e57e5451c390f6c47764a1330404da0d5d220b93335acea8bd2aed40a4f9c8a2"
+    },
+    {
+      "path": "docs/itm_rework/README.md",
+      "sha256": "03f2b351e394d074c62a0bd2c88cb5d29dac24dec58e7937824c8245a2d3aed2"
+    },
+    {
+      "path": "paper/latex-ITM/README.md",
+      "sha256": "3a694219b3c9367d15b63025fe5b4475d498aa5b2f4817d9b6d2446fff4666fb"
+    },
+    {
+      "path": "outputs/itm_rework/protocol/head32_semantics_authorized_20261014_v2/artifacts/aggregates.json",
+      "sha256": "8c9f16056090bede6ab91629f6d9ca9c11a4322eb367a0fa56cde13a77fef9c2"
+    },
+    {
+      "path": "outputs/itm_rework/protocol/head32_semantics_authorized_20261014_v2/artifacts/rows.json",
+      "sha256": "51c8dc3f96d78a6917d08adf4391dc3d8b7ce69ec1ebd28b72410cf6d2f9cba6"
+    },
+    {
+      "path": "outputs/itm_rework/protocol/head32_semantics_authorized_20261014_v2/artifacts/summary.json",
+      "sha256": "bc6abef46d2fc892937c1a42bfb851dd37f2c1660c5cb4c39b5d03ca303de476"
+    }
+  ]
+}

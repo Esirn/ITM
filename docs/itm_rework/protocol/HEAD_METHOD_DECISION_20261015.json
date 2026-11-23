@@ -1,0 +1,18 @@
+{
+  "version": "head-method-decision-20261015-v1",
+  "status": "decided",
+  "main_method": "absolute",
+  "reference_difference": "retained_as_followup_candidate",
+  "user_instruction": "\u5173\u4e8e\u201c\u53c2\u7167\u5dee\u5206\u201d\uff0c\u6211\u7684\u60f3\u6cd5\u662f\u201c\u4fdd\u7559\u53c2\u7167\u5dee\u5206\u4f5c\u4e3a\u540e\u7eed\u5019\u9009\u201d\uff0c\u628a\u4e3b\u8981\u91cd\u5fc3\u653e\u5728\u7edd\u5bf9\u7f16\u7801\u3002",
+  "current_registry": {
+    "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/ACTIVE_HEAD_METHOD_20261015.json",
+    "sha256": "5396aaaf3ae099100044ac5fef11c18d54b5b31c0cb55becb2ab4a85850f1fde"
+  },
+  "previous_pending_record": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-head-full-20261014-v1/decision_pending.json",
+    "sha256": "13701f3be394608c871d31c8f57f93949f30e57b8165a7548a1d376607ebda14"
+  },
+  "paused_topic": "Do not prioritize012696 kick-count troubleshooting; revisit only as part of general condition/semantic evaluation.",
+  "historical_weights_and_results_retained": true,
+  "no_new_training_for_decision": true
+}

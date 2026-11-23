@@ -1,0 +1,50 @@
+{
+  "version": "full-head-completion-pipeline-v1",
+  "sampling_plan": {
+    "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_head_full_20261014_v1/plan.json",
+    "sha256": "05e9c5b26bd711f79df58d71a62b9ba866082b618ec3f4922dab368a292c43d9"
+  },
+  "artifacts": [
+    {
+      "path": "/home/a200/0proj/ITM/scripts/analyze_publication_head_full.py",
+      "sha256": "04bb9fc0a97c16c511a636300f4629debc6a4fa186cc905ede73508663ba1a7d"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/check_publication_head_full_frontend.cjs",
+      "sha256": "61fc4187a2b87fefb41bdc8f6a23e6aa8d0a1addc7f276e470a52c80749b7735"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/full-review.html",
+      "sha256": "546ab2c1547da40f25bea79df7d0f75ecc6b20693a1a421ef44d223c97183c1f"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/full-review.js",
+      "sha256": "7ab8ce1f6b25611b308442fd72ecd18660ca45606654b4c8be0ddcf3cdaefa4e"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/full-review.css",
+      "sha256": "35a89c61bc8876d41b382be26492015fec5d681135301f8da414cc2f512d8698"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/review-geometry.js",
+      "sha256": "84b2c8f59d29383ce8ef9ad0d5905e8c5bc413d4c8ba3db3179a7df38d921345"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/experiment-review.css",
+      "sha256": "0cdff0244cdd9ba4d416aefb06fdf0ecf0301792913b0b42b209675d15dd08fa"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/training-review.css",
+      "sha256": "4aa1fab6c22223383c6aa39107cdbaec633f84d7d896fa6a37e276d86256eb2d"
+    }
+  ],
+  "training_updates": 0,
+  "sampling_calls": 0,
+  "bootstrap_seed": 20261214,
+  "bootstrap_count": 2000,
+  "deadline_seconds": 37800,
+  "observer_session": 23904,
+  "sampling_session": 50923,
+  "chat_push_available": false,
+  "decision": "awaiting_user_after_completion"
+}

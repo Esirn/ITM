@@ -1,0 +1,124 @@
+{
+  "date": "2026-10-14",
+  "status": "passed",
+  "checks": [
+    {
+      "check": "source_and_same_conditions",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "diagnostic_source_and_asset_fingerprints",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "analytic_invariance_only",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "predicted_root_velocity_and_decoding",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "real_browser_head_view_and_LAN",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "explicit_LAN_authorization_and_binding",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "paper_preserved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "historical_material_preserved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "local_links_resolve",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "git_diff_check",
+      "passed": true,
+      "details": ""
+    }
+  ],
+  "counts": {
+    "total": 10,
+    "passed": 10
+  },
+  "geometry_tests": {
+    "observed_result": "3 tests passed with node tests/test_review_geometry.cjs",
+    "file": "tests/test_review_geometry.cjs"
+  },
+  "execution_scope": {
+    "model_forwards": 0,
+    "new_generations": 0,
+    "training_updates": 0,
+    "CPU_decode_calls": 2
+  },
+  "artifacts": [
+    {
+      "path": "docs/itm_rework/protocol/HEAD_DRIFT_001539_AND_VIEW_FIX_20261014.md",
+      "sha256": "9f4b443e1c2687da6ae855dfc8c67fb33cceee3f613ec18af3f7e56de5a2d090"
+    },
+    {
+      "path": "docs/itm_rework/README.md",
+      "sha256": "a8bb3acdfcb493ef810079056bc9f85f678e78c071c67a9140cb6a34cae22521"
+    },
+    {
+      "path": "docs/itm_rework/EXPERIMENT_WORKFLOW_20261014.md",
+      "sha256": "854ca0d8f2f95d70a776e11fdc128446662599e7dc4579ba2773ecdf10d2b7b5"
+    },
+    {
+      "path": "scripts/audit_head_drift_view_fix.py",
+      "sha256": "d2305635409aee3c1d1b5bd0d03add957c9bc1fdcd4871e7c2ebc914eccb977c"
+    },
+    {
+      "path": "outputs/itm_rework/analysis/diagnostics/head_drift_001539_20261014_v1/report.json",
+      "sha256": "58888c9b493b8ea338b216fe13ba18649735f3d6806003dcea46c122be19591c"
+    },
+    {
+      "path": "outputs/itm_rework/analysis/diagnostics/head_drift_001539_20261014_v1/decode_check.json",
+      "sha256": "487fef0b7097cc0e4f16616364a5043ae775f70facc7175858281a501fb2ab11"
+    },
+    {
+      "path": "outputs/itm_rework/analysis/frontend_head_trajectory_check_20261014_v2/browser_check.json",
+      "sha256": "6776687ca64002dc34a9d79b1de7e6b0cc8d61a35faa156d4c85e7d402c50588"
+    },
+    {
+      "path": "src/itm/demo/static/experiment-review.html",
+      "sha256": "4cfae3355abc37e905b408a3a97a35a3c3820d93ae285f4d031c0269e73bce10"
+    },
+    {
+      "path": "src/itm/demo/static/experiment-review.js",
+      "sha256": "c5e883f073037f9e440ea739348b47e46b896e1043e1838d75134379c812608a"
+    },
+    {
+      "path": "src/itm/demo/static/experiment-review.css",
+      "sha256": "0cdff0244cdd9ba4d416aefb06fdf0ecf0301792913b0b42b209675d15dd08fa"
+    },
+    {
+      "path": "src/itm/demo/static/review-geometry.js",
+      "sha256": "84b2c8f59d29383ce8ef9ad0d5905e8c5bc413d4c8ba3db3179a7df38d921345"
+    },
+    {
+      "path": "tests/test_review_geometry.cjs",
+      "sha256": "17da52e2e07b9f2cb430cc656d13c260671d3ceb8b8598ef34570d06b9a3fe52"
+    },
+    {
+      "path": "scripts/check_head_experiment_frontend.cjs",
+      "sha256": "2a27ba5544b06ca3a82115153f4cb3ce7b3a8fd8e6f813ccf1bc9000cd04eb63"
+    }
+  ]
+}

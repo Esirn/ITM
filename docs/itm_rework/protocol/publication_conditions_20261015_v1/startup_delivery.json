@@ -1,0 +1,23 @@
+{
+  "status": "running_verified",
+  "samples": 71,
+  "plan": {
+    "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_conditions_20261015_v1/plan.json",
+    "sha256": "e0d8702f8d66fa53fb5444e0aa489e7790f1cf37eefc541fd9c2f250a2082a52"
+  },
+  "browser": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-conditions-browser-start-20261015-v1/browser_check.json",
+    "sha256": "23ef2107d4ee69c60616d0e0bc79e72a770c1527a36295cbe4ef3e47517379f1"
+  },
+  "completion": {
+    "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_conditions_20261015_v1/completion_pipeline.json",
+    "sha256": "c94aa326c3d0a9162214131ec481b1450a023b666e86f4972d272f830ec8eac8"
+  },
+  "decision": {
+    "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/HEAD_METHOD_DECISION_20261015.json",
+    "sha256": "976cbac5de4b116d1a759378bca5d5b25cbf6b49cb3c39d7fe7395a45cf2d4a4"
+  },
+  "frozen_results_and_viewers_unchanged": true,
+  "paper_and_user_discussion_unchanged": true,
+  "tests_passed": 4
+}

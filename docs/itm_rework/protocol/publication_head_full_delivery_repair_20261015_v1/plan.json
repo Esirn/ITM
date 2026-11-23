@@ -1,0 +1,72 @@
+{
+  "version": "full-head-delivery-repair-20261015-v1",
+  "reason": "Rank-deficient512-dimensional covariance product sqrtm introduced3.15e-5 roundoff in independent checker; verify on covariance support, preserve published metrics.",
+  "sampling_plan": {
+    "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_head_full_20261014_v1/plan.json",
+    "sha256": "05e9c5b26bd711f79df58d71a62b9ba866082b618ec3f4922dab368a292c43d9"
+  },
+  "previous_failed_observer": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/protocol/publication_head_full_delivery_20261014_v1/observer.json",
+    "sha256": "8765894d93dc2a9365c29034d4e01f1552fb9a8424bb37e8cfe2f0e25d216a7d"
+  },
+  "previous_completion": {
+    "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_head_full_delivery_repair_20261015_v1/previous_completion_delivery.json",
+    "sha256": "a2c2b1e35ff043bc937b0c56ed535915a5a14ec21b15fb178d0e0703eb8310d6"
+  },
+  "previous_report": {
+    "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_head_full_delivery_repair_20261015_v1/previous_report.md",
+    "sha256": "451143cc6e50b8569f9d79811e596b8b59757366ef6cdd05946d0bc5311439b0"
+  },
+  "dependencies": [
+    {
+      "path": "/home/a200/0proj/ITM/scripts/complete_publication_head_delivery_v2.py",
+      "sha256": "19e5027b3edff95b9ad618e2577ecaa45e34aa759b375ba663afac9e1f62d993"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/publication_head_fid_verification.py",
+      "sha256": "b88c28eaa6ccade29d23e6ce06744a154b9d51beb95a4b6e6ca15e0e47fe3e7e"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/tests/test_publication_head_fid_verification.py",
+      "sha256": "baa728a151e34ad65b74ba301787909d8b724693348dc225c580fa7eacc3d414"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/check_publication_head_full_frontend.cjs",
+      "sha256": "61fc4187a2b87fefb41bdc8f6a23e6aa8d0a1addc7f276e470a52c80749b7735"
+    }
+  ],
+  "unchanged_result_artifacts": [
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-head-full-20261014-v1/summary.json",
+      "sha256": "6c5d50f0f24d75e19bb9df18b6fad9a7dfa675aac0260eb870c2cdfe0f0d0688"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-head-full-20261014-v1/audit.json",
+      "sha256": "7d39d0989c300d4a5e46ef1948df576bd0c89726b1446daaa8283e52b8f24bf0"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-head-full-20261014-v1/live.json",
+      "sha256": "1dbc013bc563ab274ee506cfed20403680a1268299f64b2fa02d76745268ad8c"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-head-full-20261014-v1/paired_analysis.json",
+      "sha256": "d550444948e0f1e3ab0e58be28c19cfe8d46eb642f91fdd9c126a517cd852372"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-head-full-20261014-v1/paired_sources.json",
+      "sha256": "b148a620b27909e4a07ba825411a6e2ed2ab491499a3994577e2b5afb4f29769"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-head-full-20261014-v1/decision_pending.json",
+      "sha256": "13701f3be394608c871d31c8f57f93949f30e57b8165a7548a1d376607ebda14"
+    }
+  ],
+  "budget": {
+    "seconds": 900,
+    "training_updates": 0,
+    "sampling_calls": 0,
+    "additional_generator_forwards": 0
+  },
+  "new_threshold": 1e-08,
+  "retention_decision": "pending_user"
+}

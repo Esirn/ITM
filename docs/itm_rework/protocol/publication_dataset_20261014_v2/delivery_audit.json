@@ -1,0 +1,110 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "name": "count_and_identity",
+      "status": "passed"
+    },
+    {
+      "name": "all1437_GT_poses",
+      "status": "passed"
+    },
+    {
+      "name": "all1437_head_slot4_signals",
+      "status": "passed"
+    },
+    {
+      "name": "all1437_true_timestamps",
+      "status": "passed"
+    },
+    {
+      "name": "all1437_captions",
+      "status": "passed"
+    },
+    {
+      "name": "all1437_finite_metric_rows",
+      "status": "passed"
+    },
+    {
+      "name": "CSV_exact_scalar_values",
+      "status": "passed"
+    },
+    {
+      "name": "all_public_artifact_hashes",
+      "status": "passed"
+    },
+    {
+      "name": "retained160_sources",
+      "status": "passed"
+    },
+    {
+      "name": "stratified128train_44strata",
+      "status": "passed"
+    },
+    {
+      "name": "all157val_priority",
+      "status": "passed"
+    },
+    {
+      "name": "pending_semantic_status",
+      "status": "passed"
+    },
+    {
+      "name": "train_only_statistics_verified",
+      "status": "passed"
+    },
+    {
+      "name": "unchanged_MDM_normalization_verified",
+      "status": "passed"
+    },
+    {
+      "name": "numeric_coordinate_roundtrip_verified",
+      "status": "passed"
+    },
+    {
+      "name": "real_browser285_pages",
+      "status": "passed"
+    },
+    {
+      "name": "head_projection_direction",
+      "status": "passed"
+    },
+    {
+      "name": "frozen_producer_and_dependencies",
+      "status": "passed"
+    }
+  ],
+  "sources": 1437,
+  "GT_frame_bindings": 160169,
+  "joint_position_scalar_bindings": 10571154,
+  "CSV_metric_scalar_bindings": 17244,
+  "public_artifact_hashes": 1444,
+  "analysis": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-data-20261014-v1/manifest.json",
+    "sha256": "c2f12c474cf9af75678c9373172cbe921f28828eea5a4455b4207c0795b6b45e"
+  },
+  "inputs": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_pairs_20261014_v1/combined_verification.json",
+    "sha256": "f430c41ca30a11cee6716a5348963645df249de285b37f03ea2a6eaaff72ece0"
+  },
+  "input_verification": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-data-20261014-v1/input_verification.json",
+    "sha256": "8a0fb743107ac0adcf22f0153f5bc16fc55847d977f9ea2f99a0328a8e5d6079"
+  },
+  "browser": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-data-browser-check-20261014-v2/browser_check.json",
+    "sha256": "840164c42b8257236695434dc26d280520af7bfae1fc3b6449e3083e0aaeea4f"
+  },
+  "code": {
+    "path": "/home/a200/0proj/ITM/scripts/audit_publication_dataset_delivery.py",
+    "sha256": "c71cb5d71fab7fd5687ed8c5cfd2c624be23654a1280732c6f006a63b335689b"
+  },
+  "unit_tests": {
+    "path": "/home/a200/0proj/ITM/tests/test_publication_dataset.py",
+    "sha256": "7140f578c192f7449f2ac3aba3179a8f86626ebde8dea339accc12732f18d7a5"
+  },
+  "model_calls": 0,
+  "FK_calls": 0,
+  "training_updates": 0,
+  "human_reviews_added": 0
+}

@@ -1,0 +1,8 @@
+{
+  "status": "failed",
+  "failure": {
+    "type": "ValueError",
+    "message": "Independent scipy covariance FID check failed"
+  },
+  "decision": "awaiting_user"
+}

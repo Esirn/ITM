@@ -1,0 +1,399 @@
+{
+  "version": "generation-insights-v1",
+  "sampling_plan": {
+    "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_head_full_20261014_v1/plan.json",
+    "sha256": "05e9c5b26bd711f79df58d71a62b9ba866082b618ec3f4922dab368a292c43d9"
+  },
+  "inputs": [
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/MDM-0-20261112/artifacts/pass.json",
+      "sha256": "acbb085f7d74ed800f22dc7ad3ebf74e08be68b7174dff95f65a9efd96b4087e"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/absolute-20261012-20261112/artifacts/pass.json",
+      "sha256": "b3603c7c6083b03cb8dd775204bb25f68d73d7be9a1696db1b1189e7d9cec657"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/delta-20261012-20261112/artifacts/pass.json",
+      "sha256": "fa60eea9233bb867c7528ca2b1c2ce42b9875e80d9bd5efde73d900fb58f4d9c"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/absolute-20261013-20261112/artifacts/pass.json",
+      "sha256": "ce83cfb66a9ae2b6612d790154b196e1c8fb80f41b81f43ba4a552888854cffc"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/delta-20261013-20261112/artifacts/pass.json",
+      "sha256": "fcebc1d634b665346f208a47d8158cb15619f709896836d8c7b335a28bc32239"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/absolute-20261014-20261112/artifacts/pass.json",
+      "sha256": "cd3c2c6e741839861de58bc2792a1c02a38a7ee938f9d57bcb6add7637b8b1f3"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/delta-20261014-20261112/artifacts/pass.json",
+      "sha256": "5f7b04ea32275a7d8f1a42eeb53e933fd8bad3fbc6f4a2940635c16e94dafbeb"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/MDM-0-20261113/artifacts/pass.json",
+      "sha256": "8763611d4990b3c931a1a2cf1da415a94232f5d6b2197dd6e486497d7c3a46be"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/absolute-20261012-20261113/artifacts/pass.json",
+      "sha256": "7584e4eb5f44ae896d55fa7039eb4f5432bf720c826034cb10f1a000e64ac0ae"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/delta-20261012-20261113/artifacts/pass.json",
+      "sha256": "d486d0651c7f7680100000ab2f650dd2184fd91c5ba01c175f639cfb96a846ea"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/absolute-20261013-20261113/artifacts/pass.json",
+      "sha256": "7c9dee2580100585d83c7a9aece544a4c389f5b93b0f050d89672715ceab949d"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/delta-20261013-20261113/artifacts/pass.json",
+      "sha256": "3f4ff9b054e291c733ad4e5cfcaca74d52efd914b703cbeb0499f5ea71b69168"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/absolute-20261014-20261113/artifacts/pass.json",
+      "sha256": "e1e556273ea68f02e6f78a347b1168a4e662e65d238a87481ad8b58df3520b45"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/delta-20261014-20261113/artifacts/pass.json",
+      "sha256": "96f21e74ea23328efe7a2c9f07399fed01bbcb1b46e7460105b2e39bf271f43e"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/MDM-0-20261114/artifacts/pass.json",
+      "sha256": "84da91d5fec670f3f484b97d5b14dcb640bfd1456d86a59ec9b59500a317ceb6"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/absolute-20261012-20261114/artifacts/pass.json",
+      "sha256": "c38acb0ed27e7d00817ab7ef70b4c2fed558edaa039a59f29c52d140f22d9eac"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/delta-20261012-20261114/artifacts/pass.json",
+      "sha256": "7fdde803e19841bf0f1d4f9358e7e74e540685b671c2c5fa8bbcbcc5a09ea484"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/absolute-20261013-20261114/artifacts/pass.json",
+      "sha256": "e91f55f8aeae7b17484dd3c9b406b31de80c375c8e160ca32698e44f23dc41d5"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/delta-20261013-20261114/artifacts/pass.json",
+      "sha256": "2d1c133cbd8e6dd8b9b3ea8f7249b3bec336cf0cb7f1bd50cfe444db343049a0"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/absolute-20261014-20261114/artifacts/pass.json",
+      "sha256": "3a7773eaf9b393ac2e07723e5f7ec3a55fbe07e5b2be57074c16a7ee0b8c97d6"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/delta-20261014-20261114/artifacts/pass.json",
+      "sha256": "146358dd6cf2c25392dadd51f315d9c679215d826f1032ae7096a9f522c1fada"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/MDM-0-20261112/artifacts/embeddings.npz",
+      "sha256": "4ce15fa9500d7a577134cc2b303d1350e7a9283d3039651da61dce097d90e971"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/absolute-20261012-20261112/artifacts/embeddings.npz",
+      "sha256": "511e1216452907942098ec0a710594fe5f1615d06db2e0ff6858b4897deea9e6"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/delta-20261012-20261112/artifacts/embeddings.npz",
+      "sha256": "b072124f54c3e60400b22904f58fc4ac62fb13e9364ff98ec00cbd246d4765bd"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/absolute-20261013-20261112/artifacts/embeddings.npz",
+      "sha256": "143bb3f5135992cc4ed98c4c61d3894556fed3c9b7e3451140eb7ee1c5834767"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/delta-20261013-20261112/artifacts/embeddings.npz",
+      "sha256": "4d3245f618ba5688123840b7aedd5d2ab5367aebc409a2e479651475794eb28c"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/absolute-20261014-20261112/artifacts/embeddings.npz",
+      "sha256": "ca25db2146302160c4b3f64da57eadeca6c1aabeed1c89218cb27dab6ed905f9"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/delta-20261014-20261112/artifacts/embeddings.npz",
+      "sha256": "61ccb8ba6b612d5d2aa429277d1f92331008464f121d8a9382213950ed070af0"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/MDM-0-20261113/artifacts/embeddings.npz",
+      "sha256": "abf80ed5b7cb9cfd13a244cee4b4b8b92619f11ba1d5575fc906583f56a221fa"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/absolute-20261012-20261113/artifacts/embeddings.npz",
+      "sha256": "0e451a9d5729662958924940e711ebdc8649dc7703b75e80a74d0a9f6c842878"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/delta-20261012-20261113/artifacts/embeddings.npz",
+      "sha256": "5ef7518371f4e0fb734afc4e6ed53e1c92b200975c375d40d56c2babd684b0bc"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/absolute-20261013-20261113/artifacts/embeddings.npz",
+      "sha256": "563574405338ead438c30d99756e7eada14b78c5b0d0918460b0d10202c69ba7"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/delta-20261013-20261113/artifacts/embeddings.npz",
+      "sha256": "8bc8809dba20385e342442ad494afe522950d69a338977f50a7afb8de0e6e15f"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/absolute-20261014-20261113/artifacts/embeddings.npz",
+      "sha256": "f873b51cb3443ba031663756b3a0b8265e7ee067c41578327e3a9ae50d34b8ff"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/delta-20261014-20261113/artifacts/embeddings.npz",
+      "sha256": "543968b53889182cb92e455f60cc39a1b2aefc5aad2ffa5993c0d623ad460947"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/MDM-0-20261114/artifacts/embeddings.npz",
+      "sha256": "fafcdf069e94a6b9db9e3272748ce58863a0cc6369546c42761bc7012e7231c4"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/absolute-20261012-20261114/artifacts/embeddings.npz",
+      "sha256": "735f0a433ac8e11548b0bcb2355bd04f131b357e47f4bd5428ecc37c2cc8d884"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/delta-20261012-20261114/artifacts/embeddings.npz",
+      "sha256": "5f6379eb30d8c22e74e7ee7d2e9daa063e86ae2761426ccf96ea7c5bb60689b0"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/absolute-20261013-20261114/artifacts/embeddings.npz",
+      "sha256": "0c05f3ad85c56a25fe9a6146b8182a210d148dd66a9395c0f7eea832d6e110ad"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/delta-20261013-20261114/artifacts/embeddings.npz",
+      "sha256": "81f973a13d4b978d7cf4cffaecb60ece43babb67c2acf3c85a12598702e00aeb"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/absolute-20261014-20261114/artifacts/embeddings.npz",
+      "sha256": "979ee51a742a7ea69718057c4042430ae68e2258372ea99d165b5002cea63b9b"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_full_authorized_20261014_v1/delta-20261014-20261114/artifacts/embeddings.npz",
+      "sha256": "25f92de6e242348ffd150502e4bdfb1437e76bc85441bbc2ee67a450b64aa20e"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/012696.npz",
+      "sha256": "30ccd36ba6a7b26b0a1b77e0228dbe2d8790f7941310077e726e846732ea2cc7"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/014437.npz",
+      "sha256": "3ba20ea8b1af17e56779a4588e297baa060d539b59f19efd96421f1a34775f79"
+    }
+  ],
+  "protected": [
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-head-full-20261014-v1/summary.json",
+      "sha256": "6c5d50f0f24d75e19bb9df18b6fad9a7dfa675aac0260eb870c2cdfe0f0d0688"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-head-full-20261014-v1/audit.json",
+      "sha256": "7d39d0989c300d4a5e46ef1948df576bd0c89726b1446daaa8283e52b8f24bf0"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-head-full-20261014-v1/live.json",
+      "sha256": "1dbc013bc563ab274ee506cfed20403680a1268299f64b2fa02d76745268ad8c"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-head-full-20261014-v1/paired_analysis.json",
+      "sha256": "d550444948e0f1e3ab0e58be28c19cfe8d46eb642f91fdd9c126a517cd852372"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-head-full-20261014-v1/decision_pending.json",
+      "sha256": "13701f3be394608c871d31c8f57f93949f30e57b8165a7548a1d376607ebda14"
+    }
+  ],
+  "source_order": [
+    "000133",
+    "000134",
+    "000139",
+    "000382",
+    "000433",
+    "000454",
+    "000510",
+    "000516",
+    "000807",
+    "000814",
+    "000881",
+    "000897",
+    "001002",
+    "001401",
+    "001443",
+    "001479",
+    "001522",
+    "001539",
+    "001735",
+    "001742",
+    "001829",
+    "001945",
+    "002059",
+    "002102",
+    "002105",
+    "002107",
+    "002137",
+    "002267",
+    "002273",
+    "002401",
+    "002590",
+    "002646",
+    "002867",
+    "002883",
+    "002891",
+    "002974",
+    "003006",
+    "003066",
+    "003250",
+    "003315",
+    "003360",
+    "003710",
+    "003741",
+    "003756",
+    "003773",
+    "003839",
+    "003967",
+    "004329",
+    "004330",
+    "004489",
+    "004494",
+    "004731",
+    "004750",
+    "004786",
+    "004986",
+    "005095",
+    "005144",
+    "005186",
+    "005212",
+    "005264",
+    "005275",
+    "005359",
+    "005441",
+    "005454",
+    "005462",
+    "005647",
+    "005850",
+    "005873",
+    "006142",
+    "006149",
+    "006169",
+    "006221",
+    "006222",
+    "006504",
+    "006574",
+    "006589",
+    "006834",
+    "006975",
+    "006982",
+    "007429",
+    "007438",
+    "007492",
+    "007558",
+    "007589",
+    "007635",
+    "007645",
+    "007660",
+    "007770",
+    "008433",
+    "008454",
+    "008475",
+    "008496",
+    "008506",
+    "008511",
+    "008657",
+    "008683",
+    "008859",
+    "008895",
+    "008984",
+    "009052",
+    "009058",
+    "009207",
+    "009357",
+    "009425",
+    "009535",
+    "009543",
+    "009608",
+    "009726",
+    "009863",
+    "010165",
+    "010381",
+    "010405",
+    "010479",
+    "011032",
+    "011128",
+    "011270",
+    "011297",
+    "011301",
+    "011378",
+    "011436",
+    "011577",
+    "011611",
+    "011698",
+    "011782",
+    "011796",
+    "011910",
+    "011940",
+    "011994",
+    "012220",
+    "012332",
+    "012347",
+    "012420",
+    "012477",
+    "012696",
+    "012712",
+    "012733",
+    "012807",
+    "012857",
+    "012946",
+    "012951",
+    "012998",
+    "013013",
+    "013093",
+    "013101",
+    "013262",
+    "013287",
+    "013431",
+    "013605",
+    "013671",
+    "013796",
+    "013937",
+    "014030",
+    "014119",
+    "014280",
+    "014362",
+    "014434",
+    "014437"
+  ],
+  "PCA": "Fit first2 axes to all157GT motion embeddings only; project outputs without refitting; display only, never recompute FID in2D.",
+  "event_sources": [
+    "012696",
+    "014437"
+  ],
+  "event_proxies": {
+    "height_prominence_m": 0.15,
+    "minimum_separation_s": 0.4,
+    "peak_is_not_kick_count": true,
+    "temporal_warping": false
+  },
+  "budget": {
+    "seconds": 180,
+    "embedding_populations": 21,
+    "generated_motion_arrays": 42,
+    "GT_motion_arrays": 2,
+    "generator_forwards": 0,
+    "training_updates": 0
+  },
+  "code": [
+    {
+      "path": "/home/a200/0proj/ITM/scripts/export_generation_insights.py",
+      "sha256": "682e8ebc6eaf26a1608fda4e80dbdd1f9a9af2ab8289c9a17aa684dca7873c59"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/generation_insights_metrics.py",
+      "sha256": "f75256b637851c1c9b96a725def004df7f6d07a06d6395756e9f3351752f00a2"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/tests/test_generation_insights.py",
+      "sha256": "5fc9e1431c77c867aa3fee71ed9a8b61dd8710ee7e5ccc3622028b2898abf35c"
+    }
+  ]
+}

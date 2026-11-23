@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "embedding_populations": 21,
+  "metric_replays": 3297,
+  "generated_motion_arrays": 42,
+  "GT_motion_arrays": 2,
+  "original_results_unchanged": true,
+  "training_updates": 0,
+  "generator_forwards": 0,
+  "elapsed_seconds": 50.734056442976,
+  "outputs": [
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/generation-insights-20261015-v1/event_metrics.json",
+      "sha256": "6efdcf65f5f2045cb1b87ae4e5c68f85e47b604b1b62e36a1be6648fce65c374"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/generation-insights-20261015-v1/events/012696.json",
+      "sha256": "10a52f0196224bb561c08e56242a881911c13a0aba6003a3f59895d26b405fe6"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/generation-insights-20261015-v1/events/014437.json",
+      "sha256": "31b710a8095bb4d7e5e71ff41e843b91054edc014228070dad2c3af0a8155341"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/generation-insights-20261015-v1/manifest.json",
+      "sha256": "69332aa6fc4bf1e38895ed899b2dd075e3f7778f3d43517764438ad649971114"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/generation-insights-20261015-v1/semantics.json",
+      "sha256": "9659f979647772c06e2ca9087001f89a5aa983ec0eb3bc27bfbde70c3568d109"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/generation-insights-20261015-v1/user_feedback.json",
+      "sha256": "32c0468266ccd522e05904068987e66d69108869d7f0c350fd4e0cb303da3712"
+    }
+  ]
+}

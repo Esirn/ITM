@@ -1,0 +1,98 @@
+{
+  "version": "active-head-method-v1",
+  "status": "selected_for_followup_development",
+  "main_method": "absolute",
+  "control_formula": "C=E(I)",
+  "reference_mode": "none",
+  "sensor_slots": [
+    4
+  ],
+  "missing_gate": "Disable only when IMU condition is missing; valid zero linear acceleration and constant orientation remain valid observations.",
+  "checkpoint_selection": "Final8000 update weights for all3 predeclared training seeds; representative is first seed20261012, never best-preview selection.",
+  "representative_seed": 20261012,
+  "training_seeds": [
+    20261012,
+    20261013,
+    20261014
+  ],
+  "checkpoints": {
+    "20261012": {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_reference_ablation_authorized_20261014_v1/20261012/artifacts/absolute/checkpoint-8000.pt",
+      "sha256": "22cdef19875418339cbcc1b34905a9db9a6509d6006c2485a951fe26d5f978eb"
+    },
+    "20261013": {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_reference_ablation_authorized_20261014_v1/20261013/artifacts/absolute/checkpoint-8000.pt",
+      "sha256": "2a0ef1d2ba7babbae973b377653a5c1a19a83af443bd940186c56aab81f7203f"
+    },
+    "20261014": {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_reference_ablation_authorized_20261014_v1/20261014/artifacts/absolute/checkpoint-8000.pt",
+      "sha256": "327a0321731c13db7e3411c69aa567586b82473872596bb7e8e3df130417eea6"
+    }
+  },
+  "historical_reference_difference_checkpoints": {
+    "20261012": {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_reference_ablation_authorized_20261014_v1/20261012/artifacts/delta/checkpoint-8000.pt",
+      "sha256": "8b84c6b441bf27216f47405419353545a7befe25b687a223a78dff5cd496db83"
+    },
+    "20261013": {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_reference_ablation_authorized_20261014_v1/20261013/artifacts/delta/checkpoint-8000.pt",
+      "sha256": "272c23ff0380b23e7bf77a15dc74bf7246adeac1714ed2da3bee2a5a1df01b19"
+    },
+    "20261014": {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_reference_ablation_authorized_20261014_v1/20261014/artifacts/delta/checkpoint-8000.pt",
+      "sha256": "642a9f79ad0332330766c920453c8f34d81be5d88e52448f20f1a308939c204d"
+    }
+  },
+  "training_plan": {
+    "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_head_reference_ablation_20261014_v1/plan.json",
+    "sha256": "40ce20c2fe04a5bb43ad69cb2176f81a89ce05add0efd129c7d653280293445a"
+  },
+  "dataset": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/dataset.json",
+    "sha256": "dece7f2a7d0180689586eb607462412bd8d2a63b72504a4fc277702f5787333e"
+  },
+  "common": {
+    "backbone": {
+      "path": "outputs/mdm/checkpoints_extracted/humanml_trans_enc_512/model000475000.pt",
+      "sha256": "ce43c1d4232fc2b897999d7996c2d2b889791d99585d87e1289af773ab56ab93",
+      "mode": "frozen_eval",
+      "mask_frames": false
+    },
+    "training_input_provenance": {
+      "payload": {
+        "artifacts": {
+          "mdm_args": {
+            "path": "/home/a200/0proj/ITM/outputs/mdm/checkpoints_extracted/humanml_trans_enc_512/args.json",
+            "sha256": "2feda496a83142e38fd22d2db860d4d054c9ed678e23362fd18a5c09f660683b"
+          }
+        }
+      }
+    }
+  },
+  "control_config": {
+    "sensor_feature_dim": 12,
+    "sensor_count": 6,
+    "latent_dim": 512,
+    "encoder_layers": 2,
+    "encoder_heads": 8,
+    "dropout": 0.1,
+    "imu_drop_probability": 0.1,
+    "encoder_variant": "ordered_concat",
+    "null_mode": "strict",
+    "time_encoding": "physical_sinusoidal",
+    "model_fps": 20.0,
+    "adapter_variant": "additive",
+    "reference_mode": "none"
+  },
+  "reason": "Task requires retaining valid static IMU information; user permits dropping reference if full comparative evaluation delays selection. Reference subtraction enforces zero control at the valid reference observation.",
+  "removal_scope": "Reference subtraction removed from the main method; historical implementation and checkpoints remain reproducible.",
+  "no_retraining_required": true,
+  "no_change_to_existing_weights": true,
+  "universal_superiority_claimed": false,
+  "evaluation_required": "Evaluate selected absolute models against common baselines for control, text semantics and quality; full comparison is not a prerequisite for this design choice.",
+  "scientific_limits": [
+    "Current generation results are4sources \u00d73training seeds \u00d71fixed sampling stream; fullval/test not complete.",
+    "Relative head error and world head error are separate metrics. Zero acceleration does not uniquely identify velocity or position.",
+    "Static-probe residuals are neural quantities, not certified body motion or real-device calibration."
+  ]
+}

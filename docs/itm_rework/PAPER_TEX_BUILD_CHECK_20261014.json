@@ -1,0 +1,394 @@
+{
+  "version": "chinese-tex-build-acceptance-v1",
+  "date": "2026-10-14",
+  "verified_at": "2026-10-14T08:58:03.890007+08:00",
+  "status": "passed_compile_and_visual_checks",
+  "counts": {
+    "passed": 18,
+    "total": 18
+  },
+  "environment": {
+    "xelatex": {
+      "path": "/home/a100/texlive/bin/x86_64-linux/xelatex",
+      "returncode": 0,
+      "version": "XeTeX 3.141592653-2.6-0.999998 (TeX Live 2026)\nkpathsea version 6.4.2\nCopyright 2026 SIL International, Jonathan Kew and Khaled Hosny.\nThere is NO warranty.  Redistribution of this software is\ncovered by the terms of both the XeTeX copyright and\nthe Lesser GNU General Public License.\nFor more information about these matters, see the file\nnamed COPYING and the XeTeX source.\nPrimary author of XeTeX: Jonathan Kew.\nCompiled with ICU version 78.2; using 78.2\nCompiled with zlib version 1.3.2; using 1.3.2\nCompiled with FreeType2 version 2.14.1; using 2.14.1\nCompiled with Graphite2 version 1.3.14; using 1.3.14\nCompiled with HarfBuzz version 12.3.2; using 12.3.2\nCompiled with libpng version 1.6.55; using 1.6.55\nCompiled with pplib version v2.2\nCompiled with fontconfig version 2.13.1; using 2.13.1"
+    },
+    "bibtex": {
+      "path": "/home/a100/texlive/bin/x86_64-linux/bibtex",
+      "returncode": 0,
+      "version": "BibTeX 0.99e (TeX Live 2026)\nkpathsea version 6.4.2\nCopyright 2026 Oren Patashnik.\nThere is NO warranty.  Redistribution of this software is\ncovered by the terms of both the BibTeX copyright and\nthe Lesser GNU General Public License.\nFor more information about these matters, see the file\nnamed COPYING and the BibTeX source.\nPrimary author of BibTeX: Oren Patashnik."
+    },
+    "latexmk": {
+      "path": "/home/a100/texlive/bin/x86_64-linux/latexmk",
+      "returncode": 0,
+      "version": "Latexmk, John Collins, 9 March 2026. Version 4.88"
+    }
+  },
+  "tex_assets": [
+    {
+      "name": "ctex.sty",
+      "path": "/home/a100/texlive/texmf-dist/tex/latex/ctex/ctex.sty",
+      "available": true
+    },
+    {
+      "name": "iftex.sty",
+      "path": "/home/a100/texlive/texmf-dist/tex/generic/iftex/iftex.sty",
+      "available": true
+    },
+    {
+      "name": "amsmath.sty",
+      "path": "/home/a100/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty",
+      "available": true
+    },
+    {
+      "name": "amssymb.sty",
+      "path": "/home/a100/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty",
+      "available": true
+    },
+    {
+      "name": "graphicx.sty",
+      "path": "/home/a100/texlive/texmf-dist/tex/latex/graphics/graphicx.sty",
+      "available": true
+    },
+    {
+      "name": "booktabs.sty",
+      "path": "/home/a100/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty",
+      "available": true
+    },
+    {
+      "name": "tabularx.sty",
+      "path": "/home/a100/texlive/texmf-dist/tex/latex/tools/tabularx.sty",
+      "available": true
+    },
+    {
+      "name": "array.sty",
+      "path": "/home/a100/texlive/texmf-dist/tex/latex/tools/array.sty",
+      "available": true
+    },
+    {
+      "name": "seqsplit.sty",
+      "path": "/home/a100/texlive/texmf-dist/tex/latex/seqsplit/seqsplit.sty",
+      "available": true
+    },
+    {
+      "name": "cite.sty",
+      "path": "/home/a100/texlive/texmf-dist/tex/latex/cite/cite.sty",
+      "available": true
+    },
+    {
+      "name": "xurl.sty",
+      "path": "/home/a100/texlive/texmf-dist/tex/latex/xurl/xurl.sty",
+      "available": true
+    },
+    {
+      "name": "hyperref.sty",
+      "path": "/home/a100/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty",
+      "available": true
+    },
+    {
+      "name": "IEEEtran.bst",
+      "path": "/home/a100/texlive/texmf-dist/bibtex/bst/ieeetran/IEEEtran.bst",
+      "available": true
+    },
+    {
+      "name": "FandolSong-Regular.otf",
+      "path": "/home/a100/texlive/texmf-dist/fonts/opentype/public/fandol/FandolSong-Regular.otf",
+      "available": true
+    },
+    {
+      "name": "FandolSong-Bold.otf",
+      "path": "/home/a100/texlive/texmf-dist/fonts/opentype/public/fandol/FandolSong-Bold.otf",
+      "available": true
+    },
+    {
+      "name": "FandolKai-Regular.otf",
+      "path": "/home/a100/texlive/texmf-dist/fonts/opentype/public/fandol/FandolKai-Regular.otf",
+      "available": true
+    },
+    {
+      "name": "texgyretermes-regular.otf",
+      "path": "/home/a100/texlive/texmf-dist/fonts/opentype/public/tex-gyre/texgyretermes-regular.otf",
+      "available": true
+    },
+    {
+      "name": "texgyretermes-bold.otf",
+      "path": "/home/a100/texlive/texmf-dist/fonts/opentype/public/tex-gyre/texgyretermes-bold.otf",
+      "available": true
+    },
+    {
+      "name": "texgyretermes-italic.otf",
+      "path": "/home/a100/texlive/texmf-dist/fonts/opentype/public/tex-gyre/texgyretermes-italic.otf",
+      "available": true
+    },
+    {
+      "name": "texgyretermes-bolditalic.otf",
+      "path": "/home/a100/texlive/texmf-dist/fonts/opentype/public/tex-gyre/texgyretermes-bolditalic.otf",
+      "available": true
+    }
+  ],
+  "build": {
+    "working_directory": "paper/latex-ITM",
+    "output_directory": "outputs/itm_rework/paper/chinese_tex_build_20261014_v2",
+    "command": [
+      "latexmk",
+      "-xelatex",
+      "-interaction=nonstopmode",
+      "-halt-on-error",
+      "-file-line-error",
+      "-latexoption=-no-shell-escape",
+      "-outdir=/home/a200/0proj/ITM/outputs/itm_rework/paper/chinese_tex_build_20261014_v2",
+      "main-cn.tex"
+    ],
+    "pages": 6,
+    "warnings": {
+      "overfull": 0,
+      "missing_character": 0,
+      "font_shape_substitution": 0,
+      "undefined_references_or_citations": 0,
+      "underfull": 1,
+      "cjk_family_redefinition": 1
+    },
+    "visual_review_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "layout_changes": [
+      "Load T1 fonts during IEEEtran class initialization, then file-based Termes Unicode fonts.",
+      "Explicit Fandol small-caps mapping for Chinese headings.",
+      "Remove unused lettersize option; enable xurl line breaks.",
+      "Split CFG increments across two aligned lines."
+    ],
+    "remaining_nonfatal_messages": [
+      "Explicit CJK family redefinition.",
+      "One Underfull paragraph; no clipping."
+    ]
+  },
+  "checks": [
+    {
+      "check": "complete_latexmk_build",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "bibtex_pass",
+      "passed": true,
+      "details": {
+        "bibitems": 21
+      }
+    },
+    {
+      "check": "no_missing_glyphs_font_substitution_or_unresolved_references",
+      "passed": true,
+      "details": {
+        "overfull": 0,
+        "missing_character": 0,
+        "font_shape_substitution": 0,
+        "undefined_references_or_citations": 0,
+        "underfull": 1,
+        "cjk_family_redefinition": 1
+      }
+    },
+    {
+      "check": "no_overfull_boxes",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "pdf_pages",
+      "passed": true,
+      "details": {
+        "pages": 6
+      }
+    },
+    {
+      "check": "all_pdf_fonts_embedded",
+      "passed": true,
+      "details": {
+        "fonts": 22
+      }
+    },
+    {
+      "check": "chinese_text_extractable",
+      "passed": true,
+      "details": {
+        "replacement_characters": 0
+      }
+    },
+    {
+      "check": "all_citations_in_compiled_bibliography",
+      "passed": true,
+      "details": {
+        "cited": 21,
+        "compiled": 21,
+        "missing": []
+      }
+    },
+    {
+      "check": "five_tables_compiled",
+      "passed": true,
+      "details": {
+        "tables": 5
+      }
+    },
+    {
+      "check": "val32_numbers_preserved_in_pdf",
+      "passed": true,
+      "details": {
+        "cells": 24
+      }
+    },
+    {
+      "check": "weight_identity_preserved_in_pdf",
+      "passed": true,
+      "details": {
+        "extraction": "pdftotext -raw; layout extraction interleaves two columns",
+        "expected_sha256": "be0d7fe7fb92e792ba36bdfe016e4a31f390583b987c5d4148cf5547a3518e11"
+      }
+    },
+    {
+      "check": "cfg_equations_preserved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "all_pages_rendered_and_visually_reviewed",
+      "passed": true,
+      "details": {
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "review": "Assistant visually inspected all six rendered pages; title, equations, tables and bibliography readable without clipping."
+      }
+    },
+    {
+      "check": "historical_evidence_and_discussion_unchanged",
+      "passed": true,
+      "details": {
+        "checked": 9,
+        "changed": []
+      }
+    },
+    {
+      "check": "updated_local_links_resolve",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "git_diff_check",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "required_tex_packages_and_fonts_available",
+      "passed": true,
+      "details": {
+        "checked": 20,
+        "missing": []
+      }
+    },
+    {
+      "check": "tex_binaries_available",
+      "passed": true,
+      "details": null
+    }
+  ],
+  "compiled_sources": [
+    {
+      "path": "paper/latex-ITM/main-cn.tex",
+      "sha256": "4a3a54c30adef238382b44ad7c8fe2e9fe795dba2a0de0304a891340fea72efa"
+    },
+    {
+      "path": "paper/latex-ITM/sec-cn/0_abstract.tex",
+      "sha256": "8d27dcf1e046428e36076cab735aeed2b608a43b7225f7aef2c9027da6aebd46"
+    },
+    {
+      "path": "paper/latex-ITM/sec-cn/1_introduction.tex",
+      "sha256": "a79b70b9b27bd02e7a601b8306fead20fe4a78c190faeb33b9c0054bd89a7d08"
+    },
+    {
+      "path": "paper/latex-ITM/sec-cn/2_relatedworks.tex",
+      "sha256": "b8af1931bc73e934de3e698f64f31a7e097587a2f76b15c803e26f13412b086e"
+    },
+    {
+      "path": "paper/latex-ITM/sec-cn/3_method.tex",
+      "sha256": "f245987a5e956c3edae8e46a3bbf81492cd0e6bd2c39c704a5eb833fe4bc56b8"
+    },
+    {
+      "path": "paper/latex-ITM/sec-cn/4_experiments.tex",
+      "sha256": "158a6cc69e09dc8c68c3169c85a63f1cf6dfae63e1e8383e6176303be599aa54"
+    },
+    {
+      "path": "paper/latex-ITM/sec-cn/5_discussion.tex",
+      "sha256": "0aa4c9437862b7f7a5793236ef1cf32652a7fca8c2806ebb7673d6ce7a318b9a"
+    },
+    {
+      "path": "paper/latex-ITM/sec-cn/6_conclusion.tex",
+      "sha256": "5a4d389f5b1e22e346738acaad983685ff6511653eea74a298992bdecb2a1e9d"
+    },
+    {
+      "path": "paper/latex-ITM/sec-cn/references.bib",
+      "sha256": "07abcee2d2daa0987499b1438a981cbdf3d9cd359f5e394af10c005875323e15"
+    },
+    {
+      "path": "paper/latex-ITM/IEEEtran.cls",
+      "sha256": "b0eb3567b81aec7fe98144a3ad283eeac2d31035bb19e0d9dcba7da190f18d9d"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "outputs/itm_rework/paper/chinese_tex_build_20261014_v2/main-cn.pdf",
+      "sha256": "4ae6f6839818f932d3ecddd389b7f34e9765e60716146ff12e4babe78b85086b",
+      "bytes": 493216
+    },
+    {
+      "path": "outputs/itm_rework/paper/chinese_tex_build_20261014_v2/main-cn.log",
+      "sha256": "4144b70a2e4b4929432b83ef2be75550c6134419acc388e8c92121b656ed1fc6",
+      "bytes": 47780
+    },
+    {
+      "path": "outputs/itm_rework/paper/chinese_tex_build_20261014_v2/main-cn.bbl",
+      "sha256": "1ae4c59ceb56352e749291c5c194cf83b06e99645e025fe9371bdfc4bdbb71b9",
+      "bytes": 7156
+    },
+    {
+      "path": "outputs/itm_rework/paper/chinese_tex_build_20261014_v2/main-cn.blg",
+      "sha256": "70a03271767ea53ca995c61e0b6a671c0b59789412315d21d2b8e06c1dc76ec6",
+      "bytes": 1421
+    },
+    {
+      "path": "outputs/itm_rework/paper/chinese_tex_build_20261014_v2/build-console.log",
+      "sha256": "9f989bcd8727ff28f98f255e1abf08e09bfb2862e98d786cde279900c26f3cc7",
+      "bytes": 33201
+    },
+    {
+      "path": "outputs/itm_rework/paper/chinese_tex_build_20261014_v2/main-cn.txt",
+      "sha256": "57e6c1133e03a300261430dbff7cc48610a73b27c53cc14f49404b75519b25ba",
+      "bytes": 45143
+    },
+    {
+      "path": "outputs/itm_rework/paper/chinese_tex_build_20261014_v2/main-cn-reading-order.txt",
+      "sha256": "9092e1e708e7441faf3830dac6bbb8c60d0feb1f7087c88479775d227bf21945",
+      "bytes": 36238
+    }
+  ],
+  "previous_static_record": {
+    "path": "docs/itm_rework/DISCUSSION_PROTOCOL_CHECK_20261012.json",
+    "sha256": "ba054cb60d648e077da98bbe739d3c9301d06ef0b7788300d466d60152dbfb2d",
+    "preserved_as_historical": true
+  },
+  "execution_scope": {
+    "training_updates": 0,
+    "model_forwards": 0,
+    "samples": 0,
+    "data_rebuilds": 0
+  }
+}

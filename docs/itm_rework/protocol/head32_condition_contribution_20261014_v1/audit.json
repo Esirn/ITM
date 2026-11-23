@@ -1,0 +1,190 @@
+{
+  "date": "2026-10-14",
+  "status": "passed",
+  "checks": [
+    {
+      "check": "GPU_queue_complete_and_bounded",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "frozen_dependencies_unchanged",
+      "passed": true,
+      "details": {
+        "checked": 287,
+        "changed": []
+      }
+    },
+    {
+      "check": "common_population",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "independent_control_formulas",
+      "passed": true,
+      "details": {
+        "scalars": 1344,
+        "differences": []
+      }
+    },
+    {
+      "check": "prediction_identity_and_matched_noise",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "exact_IMU_off_backbone_equivalence",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "equal_denominator_aggregate:MDM_text_g2.5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "equal_denominator_aggregate:original_U100",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "equal_denominator_aggregate:simple_text_imu",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "equal_denominator_aggregate:simple_imu_only",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "equal_denominator_aggregate:imu_off",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "equal_denominator_aggregate:text_off",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "new_semantic_metrics_independent_replay",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "scope_and_cpu_text_parity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "frontend_population:head32-common-20261014-v1",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "frontend_population:head32-conditions-20261014-v1",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "frontend_asset_identity_and_snapshot_bounds",
+      "passed": true,
+      "details": {
+        "assets": 136,
+        "SVG_sheets": 64,
+        "out_of_cell": 0
+      }
+    },
+    {
+      "check": "real_browser_review",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "historical_material_preserved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "paper_unchanged_this_step",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "local_report_links",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "git_diff_check",
+      "passed": true,
+      "details": ""
+    }
+  ],
+  "counts": {
+    "total": 22,
+    "passed": 22,
+    "control_scalar_replays": 1344
+  },
+  "execution_scope": {
+    "model_forwards": 0,
+    "training_updates": 0,
+    "new_generation": 0
+  },
+  "artifacts": [
+    {
+      "path": "docs/itm_rework/protocol/head32_condition_contribution_20261014_v1/plan.json",
+      "sha256": "df4a0d5d617d779a534963ba6b559e7d63f3b0d415289e0ebf267513c77c9984"
+    },
+    {
+      "path": "outputs/itm_rework/protocol/head32_condition_contribution_evaluation_20261014_v2/summary.json",
+      "sha256": "29a7c95e3cfbbec7fb8ca00149e3730f9dbb724d4e9b506656af92ac8586648a"
+    },
+    {
+      "path": "outputs/itm_rework/protocol/head32_condition_contribution_evaluation_20261014_v2/aggregates.json",
+      "sha256": "54f7bd16627fb5b4db2d98fae79c0c525d4d3e5fd834af6a8d48ad4e8f3a1d29"
+    },
+    {
+      "path": "outputs/itm_rework/protocol/head32_condition_contribution_evaluation_20261014_v2/rows.json",
+      "sha256": "951dd8488feab2e8b7a4fb464aceb81d19cabad157028f51b5cc6be0557e0287"
+    },
+    {
+      "path": "docs/itm_rework/EXPERIMENT_WORKFLOW_20261014.md",
+      "sha256": "0fce5a356e54e652700f85cc35a60ae57ce58dc9807a8f91af6a7b59e95eafe0"
+    },
+    {
+      "path": "docs/itm_rework/protocol/HEAD32_CONDITION_CONTRIBUTION_20261014.md",
+      "sha256": "1d7a94630817aa512e3339f33e21839b7ec0e2d3d7ff4634f323a7e068f62cb3"
+    },
+    {
+      "path": "docs/itm_rework/README.md",
+      "sha256": "8c44c05ab642ff9cca39927584d37031b917c4df872c479a9f79ff54da437b58"
+    },
+    {
+      "path": "scripts/audit_head_condition_delivery.py",
+      "sha256": "e8d72bcf25e268429163df81f83c59cb2332c8405d843f7a2ba534537968db00"
+    },
+    {
+      "path": "scripts/analyze_head_condition_contribution.py",
+      "sha256": "5d7384f84ad2319735b574cf0d3f7c1748f959a105d0c3746bc9a46deb708523"
+    },
+    {
+      "path": "src/itm/demo/static/experiment-review.html",
+      "sha256": "6840635d14b5fa3048024f5f9ddd19c70ea8efde8c6a9246cc14e1fdddc6df1d"
+    },
+    {
+      "path": "src/itm/demo/static/experiment-review.js",
+      "sha256": "2e3c58faa18fe4dcff625c0dfb5a76cb558c54e6de9e9ad006ed21fd807ef661"
+    },
+    {
+      "path": "src/itm/demo/static/experiment-review.css",
+      "sha256": "eb16d4dde45d0e6ed7fd2039daa098afc0f0df0d7afdca01d58d072395614e19"
+    },
+    {
+      "path": "outputs/itm_rework/analysis/frontend_check_20261014_v2/browser_check.json",
+      "sha256": "3cfb57d816a3c6989b0fde2e72a5a747f8e4fa4a746c72282f51e23a1c65f468"
+    }
+  ]
+}

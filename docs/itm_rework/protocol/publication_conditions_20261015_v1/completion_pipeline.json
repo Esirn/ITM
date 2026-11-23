@@ -1,0 +1,36 @@
+{
+  "status": "configured",
+  "plan": {
+    "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_conditions_20261015_v1/plan.json",
+    "sha256": "e0d8702f8d66fa53fb5444e0aa489e7790f1cf37eefc541fd9c2f250a2082a52"
+  },
+  "files": [
+    {
+      "path": "/home/a200/0proj/ITM/scripts/observe_publication_conditions.py",
+      "sha256": "b8d92d3f31c60f6edf27d0c49d82a91b321e3d5e40bf6cfab04648d1f5f4b7a0"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/check_publication_conditions_frontend.cjs",
+      "sha256": "f7882268099c0a1e14a3f37f0e5b697852bb2e53d5a732d2df661a555ef7d84f"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/condition-review.html",
+      "sha256": "194ad12904764d2c55f1aa70b80bb8af65c568a253f71a8bd6c0c39092958a62"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/condition-review.js",
+      "sha256": "2a87804290975ce3d8959743ec735dafa52d190ce4d68acd5e4f9cb25d80ff4d"
+    }
+  ],
+  "sampling_session": 68867,
+  "observer_session": 34790,
+  "completion_checks": [
+    "2340 generated motion/metadata bindings",
+    "actual donor-head fingerprints and exact timestamps",
+    "18 covariance-support FID checks",
+    "all157 sources plus seed/repeat browser checks"
+  ],
+  "generator_forwards": 0,
+  "training_updates": 0,
+  "absolute_seconds": 23400
+}

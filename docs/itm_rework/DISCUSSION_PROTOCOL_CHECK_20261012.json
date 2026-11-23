@@ -1,0 +1,523 @@
+{
+  "version": "discussion-protocol-static-acceptance-v1",
+  "date": "2026-10-12",
+  "status": "passed_static_checks",
+  "base_commit": "e519f2613c441cb28c44f4f78df8fa126d822dcd",
+  "checks": [
+    {
+      "check": "latex_structure:0_abstract.tex",
+      "passed": true,
+      "details": {
+        "unclosed_environments": [],
+        "environment_errors": [],
+        "brace_depth": 0
+      }
+    },
+    {
+      "check": "latex_math_delimiters:0_abstract.tex",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "latex_structure:1_introduction.tex",
+      "passed": true,
+      "details": {
+        "unclosed_environments": [],
+        "environment_errors": [],
+        "brace_depth": 0
+      }
+    },
+    {
+      "check": "latex_math_delimiters:1_introduction.tex",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "latex_structure:2_relatedworks.tex",
+      "passed": true,
+      "details": {
+        "unclosed_environments": [],
+        "environment_errors": [],
+        "brace_depth": 0
+      }
+    },
+    {
+      "check": "latex_math_delimiters:2_relatedworks.tex",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "latex_structure:3_method.tex",
+      "passed": true,
+      "details": {
+        "unclosed_environments": [],
+        "environment_errors": [],
+        "brace_depth": 0
+      }
+    },
+    {
+      "check": "latex_math_delimiters:3_method.tex",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "latex_structure:4_experiments.tex",
+      "passed": true,
+      "details": {
+        "unclosed_environments": [],
+        "environment_errors": [],
+        "brace_depth": 0
+      }
+    },
+    {
+      "check": "latex_math_delimiters:4_experiments.tex",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "latex_structure:5_discussion.tex",
+      "passed": true,
+      "details": {
+        "unclosed_environments": [],
+        "environment_errors": [],
+        "brace_depth": 0
+      }
+    },
+    {
+      "check": "latex_math_delimiters:5_discussion.tex",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "latex_structure:6_conclusion.tex",
+      "passed": true,
+      "details": {
+        "unclosed_environments": [],
+        "environment_errors": [],
+        "brace_depth": 0
+      }
+    },
+    {
+      "check": "latex_math_delimiters:6_conclusion.tex",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "citations_resolve",
+      "passed": true,
+      "details": {
+        "cited_keys": [
+          "chen2023mld",
+          "guo2022humanml3d",
+          "guo2024momask",
+          "guo2025motionlab",
+          "hong2025egolm",
+          "huang2018dip",
+          "jiang2023motiongpt",
+          "karunratanakul2023gmd",
+          "loper2015smpl",
+          "mahmood2019amass",
+          "mollyn2023imuposer",
+          "shin2024wham",
+          "tevet2023mdm",
+          "wang2025ego4o",
+          "xie2023omnicontrol",
+          "yang2024spatialsensors",
+          "yi2021transpose",
+          "yi2022pip",
+          "zhang2023controlnet",
+          "zhang2023t2mgpt",
+          "zhang2024motiondiffuse"
+        ],
+        "missing_keys": []
+      }
+    },
+    {
+      "check": "bibliography_structure",
+      "passed": true,
+      "details": {
+        "entries": 25
+      }
+    },
+    {
+      "check": "latex_labels_and_refs",
+      "passed": true,
+      "details": {
+        "labels": 11,
+        "references": [
+          "tab:rejected-head-loss"
+        ]
+      }
+    },
+    {
+      "check": "main_inputs_resolve",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "table_inventory",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "val32_table_cells:MDM_text_g2.5",
+      "passed": true,
+      "details": {
+        "expected": [
+          "0.163536",
+          "0.413664",
+          "0.174872",
+          "0.914183",
+          "0.984120",
+          "44.249881"
+        ],
+        "latex": [
+          "0.163536",
+          "0.413664",
+          "0.174872",
+          "0.914183",
+          "0.984120",
+          "44.249881"
+        ],
+        "protocol": [
+          "0.163536",
+          "0.413664",
+          "0.174872",
+          "0.914183",
+          "0.984120",
+          "44.249881"
+        ]
+      }
+    },
+    {
+      "check": "val32_table_cells:original_U100",
+      "passed": true,
+      "details": {
+        "expected": [
+          "0.132428",
+          "0.368437",
+          "0.152754",
+          "0.787783",
+          "0.852166",
+          "76.682677"
+        ],
+        "latex": [
+          "0.132428",
+          "0.368437",
+          "0.152754",
+          "0.787783",
+          "0.852166",
+          "76.682677"
+        ],
+        "protocol": [
+          "0.132428",
+          "0.368437",
+          "0.152754",
+          "0.787783",
+          "0.852166",
+          "76.682677"
+        ]
+      }
+    },
+    {
+      "check": "val32_table_cells:simple_text_imu",
+      "passed": true,
+      "details": {
+        "expected": [
+          "0.130305",
+          "0.375049",
+          "0.147411",
+          "0.985632",
+          "1.143554",
+          "118.725367"
+        ],
+        "latex": [
+          "0.130305",
+          "0.375049",
+          "0.147411",
+          "0.985632",
+          "1.143554",
+          "118.725367"
+        ],
+        "protocol": [
+          "0.130305",
+          "0.375049",
+          "0.147411",
+          "0.985632",
+          "1.143554",
+          "118.725367"
+        ]
+      }
+    },
+    {
+      "check": "val32_table_cells:simple_imu_only",
+      "passed": true,
+      "details": {
+        "expected": [
+          "0.098760",
+          "0.397758",
+          "0.133088",
+          "0.971743",
+          "1.131648",
+          "140.798636"
+        ],
+        "latex": [
+          "0.098760",
+          "0.397758",
+          "0.133088",
+          "0.971743",
+          "1.131648",
+          "140.798636"
+        ],
+        "protocol": [
+          "0.098760",
+          "0.397758",
+          "0.133088",
+          "0.971743",
+          "1.131648",
+          "140.798636"
+        ]
+      }
+    },
+    {
+      "check": "val32_population",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "val32_relative_change:observed_relative_position_mean_m",
+      "passed": true,
+      "details": {
+        "U_vs_MDM_percent": -19.02
+      }
+    },
+    {
+      "check": "val32_relative_change:observed_relative_velocity_RMSE_m_s",
+      "passed": true,
+      "details": {
+        "U_vs_MDM_percent": -10.93
+      }
+    },
+    {
+      "check": "val32_relative_change:root_relative_MPJPE_m",
+      "passed": true,
+      "details": {
+        "U_vs_MDM_percent": -12.65
+      }
+    },
+    {
+      "check": "val32_relative_change:observed_relative_jerk_mean_m_s3",
+      "passed": true,
+      "details": {
+        "U_vs_MDM_percent": 73.29
+      }
+    },
+    {
+      "check": "current_evidence_flags",
+      "passed": true,
+      "details": {
+        "formal_test": false,
+        "semantic_metrics_computed": false,
+        "strict_IMU_consistency_certified": false,
+        "total_compared_outputs": 128
+      }
+    },
+    {
+      "check": "weight_identity_in_manuscript",
+      "passed": true,
+      "details": {
+        "identity_source": "saved summary only; no checkpoint load or repeated weight hashing"
+      }
+    },
+    {
+      "check": "negative_candidate_change:5.21",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "negative_candidate_change:1.78",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "negative_candidate_change:31.87",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "negative_candidate_change:39.62",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "negative_result_population_separate",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "legacy_results_removed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "actual_method_contract",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "candidate_not_adopted",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "planned_matrix_present",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "data_and_budget_consistency",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "drop_missing_contact_semantics",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "static_and_calibration_boundary",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "markdown_local_links",
+      "passed": true,
+      "details": {
+        "checked": 23,
+        "broken": []
+      }
+    },
+    {
+      "check": "protected_material_unchanged",
+      "passed": true,
+      "details": {
+        "checked": 9,
+        "changed": []
+      }
+    },
+    {
+      "check": "metadata_pool_counts",
+      "passed": true,
+      "details": {
+        "train": 3384,
+        "val": 178,
+        "test_exclusive_index_sources": 695
+      }
+    },
+    {
+      "check": "tracked_diff_scope",
+      "passed": true,
+      "details": [
+        "paper/latex-ITM/README.md",
+        "paper/latex-ITM/sec-cn/0_abstract.tex",
+        "paper/latex-ITM/sec-cn/1_introduction.tex",
+        "paper/latex-ITM/sec-cn/2_relatedworks.tex",
+        "paper/latex-ITM/sec-cn/3_method.tex",
+        "paper/latex-ITM/sec-cn/4_experiments.tex",
+        "paper/latex-ITM/sec-cn/5_discussion.tex",
+        "paper/latex-ITM/sec-cn/6_conclusion.tex",
+        "paper/latex-ITM/sec-cn/references.bib"
+      ]
+    },
+    {
+      "check": "git_diff_check",
+      "passed": true,
+      "details": ""
+    }
+  ],
+  "counts": {
+    "passed": 47,
+    "total": 47,
+    "numeric_table_cells": 48
+  },
+  "artifacts": [
+    {
+      "path": "docs/itm_rework/DISCUSSION_RESPONSE_AND_PROTOCOL_20261012.md",
+      "sha256": "a2bf87add3b9cf83abac1859b27b7044ac783d1c5ed52687f01d72ba081d8efc"
+    },
+    {
+      "path": "docs/itm_rework/README.md",
+      "sha256": "e02932fd397ee29b10841148efd5d5fbc294b1867a83165a87c7526d07ff7f1a"
+    },
+    {
+      "path": "paper/latex-ITM/README.md",
+      "sha256": "f2cbfeb0e8af5196641f287ea3a5dc644a53dff4ebe1cc38df3cfeabe03474cb"
+    },
+    {
+      "path": "paper/latex-ITM/sec-cn/0_abstract.tex",
+      "sha256": "8d27dcf1e046428e36076cab735aeed2b608a43b7225f7aef2c9027da6aebd46"
+    },
+    {
+      "path": "paper/latex-ITM/sec-cn/1_introduction.tex",
+      "sha256": "a79b70b9b27bd02e7a601b8306fead20fe4a78c190faeb33b9c0054bd89a7d08"
+    },
+    {
+      "path": "paper/latex-ITM/sec-cn/2_relatedworks.tex",
+      "sha256": "b8af1931bc73e934de3e698f64f31a7e097587a2f76b15c803e26f13412b086e"
+    },
+    {
+      "path": "paper/latex-ITM/sec-cn/3_method.tex",
+      "sha256": "b8e1cbef998f3a09be955460c37d6fdf3e579845d30852103de2d1d228323a62"
+    },
+    {
+      "path": "paper/latex-ITM/sec-cn/4_experiments.tex",
+      "sha256": "158a6cc69e09dc8c68c3169c85a63f1cf6dfae63e1e8383e6176303be599aa54"
+    },
+    {
+      "path": "paper/latex-ITM/sec-cn/5_discussion.tex",
+      "sha256": "0aa4c9437862b7f7a5793236ef1cf32652a7fca8c2806ebb7673d6ce7a318b9a"
+    },
+    {
+      "path": "paper/latex-ITM/sec-cn/6_conclusion.tex",
+      "sha256": "5a4d389f5b1e22e346738acaad983685ff6511653eea74a298992bdecb2a1e9d"
+    },
+    {
+      "path": "paper/latex-ITM/sec-cn/references.bib",
+      "sha256": "07abcee2d2daa0987499b1438a981cbdf3d9cd359f5e394af10c005875323e15"
+    }
+  ],
+  "evidence_sources": [
+    {
+      "path": "outputs/itm_rework/protocol/head_validation32_evaluation_20261010_v1/aggregates.json",
+      "sha256": "a974b4669614871ddc6b3170c4ee23a3f45a0117703112e794ffb00164452380"
+    },
+    {
+      "path": "outputs/itm_rework/protocol/head_validation32_evaluation_20261010_v1/summary.json",
+      "sha256": "c6aee1d12628444f486e5d940c3a538dd5fc7662c87baf79d8571f21fdefa81e"
+    }
+  ],
+  "protected_material": {
+    "docs/PPT-20261010/20261011讨论内容与个人想法.md": "89134dcaaa3114f8b56b72656ee24d208640ce6d499625820476a2529a221ddb",
+    "docs/itm_rework/NEW_SESSION_PROMPT.md": "e12ae62744bd4b8c3a986efdd8bebeb1212181f33d06174860e2cf1ae162b8c3",
+    "docs/itm_rework/SESSION_CLOSEOUT_20261012.md": "2e012194e34184afab64dfda958f075aa7bcf6bca31982d3bc213277bb7e1c26",
+    "docs/itm_rework/CURRENT_STATE.md": "2050f034461481a9324d1e9190fc8bd27e2b5f9047b6c62b07583ef8aaadaf8f",
+    "docs/itm_rework/protocol/HEAD_VALIDATION32_EVALUATION_20261010.md": "f8d1a079153cee802a8e48b434149000bb18ecaa08d02b9ab56c9a491c955eb7",
+    "docs/itm_rework/protocol/HEAD_PRIMARY_CANDIDATE_EVALUATION_20261010.md": "c3a8e0da829ce3ceecde7d03292e9defa85a6997cb6e667c651cf6f90d39374f",
+    "paper/论文草稿.md": "1092507364eb14592d8d8b889b3cc23877783343c06d1c4f0d902de78b193088",
+    "outputs/itm_rework/protocol/head_validation32_evaluation_20261010_v1/aggregates.json": "a974b4669614871ddc6b3170c4ee23a3f45a0117703112e794ffb00164452380",
+    "outputs/itm_rework/protocol/head_primary_evaluation_20261010_v1/aggregates.json": "b447219a092650f57f0174fb49bca3b63fe49cb2ba9016ee5f53c8dbb3e629a7"
+  },
+  "execution_scope": {
+    "training_updates": 0,
+    "model_forwards": 0,
+    "samples": 0,
+    "data_rebuilds": 0,
+    "downloads": 0
+  },
+  "pdf_build": {
+    "xelatex_available": false,
+    "bibtex_available": false,
+    "performed": false,
+    "limitation": "No PDF compilation, pagination, fonts or overflow acceptance."
+  }
+}

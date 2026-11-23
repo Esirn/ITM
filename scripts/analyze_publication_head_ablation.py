@@ -1,0 +1,252 @@
+#!/usr/bin/env python3
+"""Independent CPU audit, seeded summaries and automatic completion analysis.
+
+The observer never trains, samples, selects checkpoints, or changes the queue.
+"""
+import argparse
+from collections import Counter
+import csv
+import hashlib
+import json
+from pathlib import Path
+import time
+
+import numpy as np
+import torch
+
+from itm.models.mdm_correction import artifact, read, verify, array_sha
+from itm.metrics.canonical_b0 import evaluate_motion
+from itm.metrics.sensor_relative import evaluate_sensor_relative
+from itm.metrics.humanml_semantics import evaluator_features, padded_motion, restore_embedding_order
+from analyze_head_condition_contribution import quality_proxy
+from evaluate_head_semantics import load_evaluator
+from run_expanded_canonical_training import ROOT, write
+
+
+def audit_and_analyze(plan_path,run,output,partial=False):
+    if output.exists():raise FileExistsError(output)
+    torch.set_num_threads(2);start=time.monotonic()
+    plan=read(plan_path);queue=read(run/'queue_status.json');public=Path(plan['analysis_directory'])
+    live=read(public/'live.json');points=list(live['points'])
+    if not partial:
+        assert queue['status']=='completed' and len(queue['completed_pairs'])==3
+        assert {(p['seed'],p['update']) for p in points}=={(s['seed'],u) for s in plan['seeds'] for u in plan['checkpoint_updates']}
+    assert points and len({(p['seed'],p['update']) for p in points})==len(points)
+    for item in plan['expected_artifacts']+plan['input_artifacts']:verify(item)
+    dataset=read(verify(plan['dataset']));records={r['motion_id']:r for r in dataset['records']}
+    validation=read(verify(plan['validation']))
+    mean,std=[np.load(verify(dataset[k])).astype(np.float32) for k in ('motion_mean','motion_std')]
+    previews=plan['previews'];gt={};contacts={};source_groups={};rows=[];curves=[];random_ids={};scalar_replays=0
+    for r in previews:
+        with np.load(verify(r['input'])) as z:
+            gt[r['motion_id']]=z['gt'].copy();raw=z['motion']*std+mean
+            contacts[r['motion_id']]=np.rint(raw[:,-4:]).astype(bool)
+    for public_point in points:
+        point=read(public/public_point['path']);seed,update=point['seed'],point['update']
+        assert all(point[k]==public_point[k] for k in ('seed','update','checkpoints'))
+        assert point['head_exposures_per_arm']==update*16
+        for arm in ('absolute','delta'):
+            ckpt=point['checkpoints'][arm];verify(ckpt)
+            validation_rows=read(verify(point['validation'][arm]['rows']))
+            assert len(validation_rows)==1140
+            for actual,expected in zip(validation_rows,validation):assert all(actual[k]==v for k,v in expected.items())
+            for split in ('train','val'):
+                value=float(np.mean([r['mse'] for r in validation_rows if r['split']==split]))
+                assert value==point['validation'][arm][split]
+            curves.append(dict(seed=seed,arm=arm,update=update,head_exposures=update*16,train_MSE=point['validation'][arm]['train'],
+                val_MSE=point['validation'][arm]['val'],validation_rows=point['validation'][arm]['rows'],checkpoint=ckpt))
+        if update==0:
+            assert point['validation']['absolute']['train']==point['validation']['delta']['train']
+            assert point['validation']['absolute']['val']==point['validation']['delta']['val']
+        for arm,method in point['methods'].items():
+            assert len(method['rows'])==method['valid_n']==4
+            assert {r['motion_id'] for r in method['rows']}=={r['motion_id'] for r in previews}
+            for k,value in method['means'].items():
+                values=[r['metrics'][k] for r in method['rows'] if r['metrics'][k] is not None]
+                assert value==(float(np.mean(values)) if values else None)
+            signature=tuple(verify(r['source']) for r in method['rows'])
+            if signature not in source_groups:source_groups[signature]=method
+            for row in method['rows']:
+                mid=row['motion_id'];path=verify(row['source']);metadata=read(path.with_suffix('.json'))
+                assert metadata['input']==records[mid]['input'] and metadata['sample_seed']==20261112
+                if arm!='MDM':assert metadata['checkpoint']==point['checkpoints'][arm] and metadata['update']==update and metadata['seed']==seed
+                random=metadata['random_plans'][0]
+                encoded=json.dumps(random['noise_draws'],sort_keys=True,separators=(',',':')).encode()
+                assert hashlib.sha256(encoded).hexdigest()==random['random_plan_id'] and len(random['noise_draws'])==1000
+                if mid in random_ids:assert random_ids[mid]==random['random_plan_id']
+                else:random_ids[mid]=random['random_plan_id']
+                with np.load(path) as z:
+                    np.testing.assert_array_equal(z['gt'][0],gt[mid]);assert z['frame_mask'].all()
+                    motion=z['motion'][0].copy()
+                metrics=evaluate_motion(motion,gt[mid],'head');metrics.update(evaluate_sensor_relative(motion,gt[mid],'head'))
+                metrics={k:v for k,v in metrics.items() if isinstance(v,(int,float)) and not isinstance(v,bool)}
+                metrics.update(quality_proxy(motion,contacts[mid]))
+                for k,v in metrics.items():
+                    assert row['metrics'][k]==v,(seed,update,arm,mid,k,row['metrics'][k],v)
+                    scalar_replays+=1
+                page=read(public/method['case_directory']/(mid+'.json'))
+                assert page['metrics']==row['metrics']
+                np.testing.assert_array_equal(np.asarray(page['motion']),motion);np.testing.assert_array_equal(np.asarray(page['gt']),gt[mid])
+                rows.append(dict(seed=seed,arm=arm,update=update,motion_id=mid,metrics=row['metrics'],source=row['source']))
+    # Re-run only the small official CPU evaluator, never the generator.
+    evaluator,vectorizer=load_evaluator(plan,torch.device('cpu'))
+    caption_lengths=np.array([r['caption_length'] for r in previews]);lengths=np.array([r['frames'] for r in previews])
+    words=np.stack([np.stack([vectorizer[t][0] for t in r['tokens']]).astype(np.float32) for r in previews])
+    positions=np.stack([np.stack([vectorizer[t][1] for t in r['tokens']]).astype(np.float32) for r in previews])
+    caption_order=np.argsort(caption_lengths)[::-1].copy();motion_order=np.argsort(lengths[caption_order])[::-1].copy()
+    eval_mean,eval_std=[np.load(verify(plan['semantic_assets'][k])).astype(np.float32) for k in ('evaluator_mean','evaluator_std')]
+    batches=0;parity=0.
+    for paths,method in source_groups.items():
+        features=[]
+        for path,r in zip(paths,previews):
+            assert path.stem==r['motion_id']
+            with np.load(path) as z:feature=z['normalized_humanml263'][0,:,0].T
+            features.append(padded_motion(evaluator_features(feature,mean,std,eval_mean,eval_std),r['frames']))
+        with torch.inference_mode():
+            text,motion=evaluator.get_co_embeddings(torch.from_numpy(words[caption_order]),torch.from_numpy(positions[caption_order]),
+                torch.from_numpy(caption_lengths[caption_order]),torch.from_numpy(np.stack(features)[caption_order]),torch.from_numpy(lengths[caption_order]))
+        text,motion=[restore_embedding_order(v.numpy(),caption_order,motion_order) for v in (text,motion)]
+        score=np.linalg.norm(text.astype(np.float64)-motion.astype(np.float64),axis=-1)
+        for actual,row in zip(score,method['rows']):
+            error=abs(float(actual)-row['metrics']['matching_score']);parity=max(parity,error);assert error<5e-6
+        batches+=1
+    log_checks=[];states=[]
+    for seed_plan in plan['seeds']:
+        seed=seed_plan['seed'];directory=run/str(seed)/'artifacts'
+        if not directory.exists():continue
+        state=read(run/str(seed)/'worker_status.json');states.append(state)
+        if not partial:assert state['status']=='completed' and state['updates']==dict(absolute=8000,delta=8000)
+        init=read(directory/'initialization_check.json');assert init['paired_tensor_identity'] and init['frozen_bias']
+        assert init['trainable_parameters']['absolute']==init['trainable_parameters']['delta']
+        streams=[]
+        for arm in ('absolute','delta'):
+            # Running logs may end in an unflushed group; only complete JSON lines are compared.
+            lines=(directory/(arm+'-updates.jsonl')).read_text().splitlines();values=[]
+            for line in lines:
+                try:values.append(json.loads(line))
+                except json.JSONDecodeError:
+                    if not partial:raise
+            streams.append(values)
+        if not partial:assert all(len(s)==8000 for s in streams)
+        n=min(map(len,streams))
+        for a,b in zip(streams[0][:n],streams[1][:n]):
+            assert all(a[k]==b[k] for k in ('update','epoch','first_exposure','last_exposure','noise_sha256'))
+            assert len(a['per_sequence_mse'])==len(b['per_sequence_mse'])==16
+        log_checks.append(dict(seed=seed,paired_updates_checked=n,paired_noise_arrays_checked=n*16))
+        if not partial:
+            for arm in ('absolute','delta'):
+                ckpt=torch.load(directory/arm/'checkpoint-8000.pt',map_location='cpu',weights_only=True)
+                assert ckpt['plan']==artifact(plan_path) and ckpt['dataset']==plan['dataset'] and ckpt['updates']==8000
+                assert ckpt['control_config']['reference_mode']==('none' if arm=='absolute' else 'static_delta')
+                assert ckpt['adapter_bias_frozen_zero'] and ckpt['frozen_parameters_verified']
+                assert ckpt['imu_normalization']==dataset['normalization']
+                assert all(torch.count_nonzero(v).item()==0 for k,v in ckpt['adapters'].items() if k.endswith('.bias'))
+    summaries=[]
+    for arm in ('absolute','delta'):
+        finals=[p for p in points if arm in p['methods'] and p['update']==8000]
+        if not finals:continue
+        metrics={}
+        for key in finals[0]['methods'][arm]['means']:
+            values=[p['methods'][arm]['means'][key] for p in finals if p['methods'][arm]['means'][key] is not None]
+            metrics[key]=dict(mean=float(np.mean(values)) if values else None,training_seed_std=float(np.std(values,ddof=1)) if len(values)>1 else None,
+                valid_training_seeds=len(values),source_count_per_seed=4,sampling_repeats=1)
+        summaries.append(dict(arm=arm,training_seeds=[p['seed'] for p in finals],update=8000,metrics=metrics,
+            train_MSE=[p['validation'][arm]['train'] for p in finals],val_MSE=[p['validation'][arm]['val'] for p in finals]))
+    output.mkdir(parents=True);write(output/'rows.json',rows);write(output/'curves.json',curves);write(output/'final_seed_summary.json',summaries)
+    columns=['seed','arm','update','motion_id']+sorted(rows[0]['metrics'])
+    with (output/'per_source.csv').open('w',newline='',encoding='utf-8-sig') as stream:
+        writer=csv.DictWriter(stream,fieldnames=columns);writer.writeheader()
+        for r in rows:writer.writerow(dict(**{k:r[k] for k in columns if k in r},**r['metrics']))
+    result=dict(status='passed_partial_checkpoint_audit' if partial else 'passed',plan=artifact(plan_path),queue=artifact(run/'queue_status.json'),
+        completed_public_points=len(points),public_rows=len(rows),unique_generated_arrays=4*len(source_groups),
+        scalar_metric_replays=scalar_replays,paired_training_log_checks=log_checks,
+        official_CPU_evaluator_batches=batches,matching_max_abs_replay_error=parity,
+        three_training_seeds_complete=not partial,full_population_sampling_complete=False,FID=None,R_precision=None,conditional_Multimodality=None,
+        random_groups_fixed_across_models_seeds_checkpoints=True,generated_model_forwards=0,new_generations=0,
+        elapsed_seconds=time.monotonic()-start,code=artifact(Path(__file__)),interpretation='Three seeded training runs; four-source fixed-noise generation diagnostics, not a formal benchmark.')
+    write(output/'audit.json',result)
+    if not partial:
+        plots(output,curves,points);report(output,plan,summaries,states)
+        live=read(public/'live.json');live['summary']='completion_summary.json';live['completion_analysis_status']='passed'
+        write(public/'completion_summary.json',dict(audit=result,final_seed_summary=summaries,
+            report=artifact(output/'report.md'),curves=artifact(output/'training_curves.png'),per_source_csv=artifact(output/'per_source.csv')))
+        write(public/'live.json',live)
+    print({k:result[k] for k in ('status','completed_public_points','unique_generated_arrays','scalar_metric_replays','matching_max_abs_replay_error')},flush=True)
+    return result
+
+
+def plots(output,curves,points):
+    import matplotlib
+    matplotlib.use('Agg')
+    import matplotlib.pyplot as plt
+    fig,axes=plt.subplots(2,2,figsize=(12,8))
+    for i,seed in enumerate(sorted({r['seed'] for r in curves})):
+        for arm,style in (('absolute','-'),('delta','--')):
+            values=sorted((r for r in curves if r['seed']==seed and r['arm']==arm),key=lambda r:r['update'])
+            x=[r['update'] for r in values]
+            for axis,key in ((axes[0,0],'train_MSE'),(axes[0,1],'val_MSE')):axis.plot(x,[r[key] for r in values],style,label=f'{seed} {arm}')
+            ps=sorted((p for p in points if p['seed']==seed and arm in p['methods']),key=lambda p:p['update'])
+            for axis,key in ((axes[1,0],'observed_relative_position_mean_m'),(axes[1,1],'observed_relative_jerk_mean_m_s3')):
+                axis.plot([p['update'] for p in ps],[p['methods'][arm]['means'][key] for p in ps],style,label=f'{seed} {arm}')
+    for ax,title in zip(axes.flat,['Fixed train denoising MSE (128sources ×4timesteps)','Fixed val denoising MSE (157sources ×4timesteps)','Four-source preview head position (m)','Four-source preview head jerk (m/s³)']):
+        ax.set_title(title);ax.set_xlabel('Optimizer updates per arm');ax.grid(alpha=.2);ax.legend(fontsize=7)
+    fig.suptitle('Head-only reference ablation | final budget8000 | previews do not select weights')
+    fig.tight_layout()
+    for suffix in ('png','pdf'):fig.savefig(output/('training_curves.'+suffix),dpi=160)
+    plt.close(fig)
+
+
+def report(output,plan,summaries,states):
+    lines=['# 单头绝对编码／参照差分：三种子训练完成','',
+        '每臂8000updates／128000head实例曝光，冻结相同MDM与CLIP，两臂适配器bias固定零。共6个训练状态；验证覆盖128个分层train及全部157val，每个来源4个固定时间步与噪声。',
+        '', '固定4来源的生成预览使用同一采样种子20261112，1000DDPM、textCFG2.5／IMU1／joint1。以下均值与标准差先在4来源内平均，再跨3个训练种子计算；不是3个采样重复或正式test。',
+        '', '| 编码 | val去噪MSE（3种子） | 头部位置m | 头部速度m/s | 头部jerk m/s³ | Matching |','| --- | --- | --- | --- | --- | --- |']
+    for s in summaries:
+        def value(key):
+            r=s['metrics'][key];return f"{r['mean']:.6f} ± {r['training_seed_std']:.6f}"
+        lines.append('| '+s['arm']+' | '+', '.join(f'{v:.6f}' for v in s['val_MSE'])+' | '+' | '.join(value(k) for k in ('observed_relative_position_mean_m','observed_relative_velocity_RMSE_m_s','observed_relative_jerk_mean_m_s3','matching_score'))+' |')
+    lines.extend(['','未计算FID、R-precision或条件Multimodality；只有4个固定预览来源，不能替代完整共同评价。训练上限不证明100epoch最优；最终预算权重固定，不按曲线最低点选取。',
+        '', '002137长caption被冻结MDM的22-token CLIP上下文截断，末尾右臂侧伸未进入条件；原文、有效条件与评测器截断另有记录。物理输入使用离线GT坐标映射，头部关节／GT接触／地面均为代理。',
+        '', f"实际训练实例曝光合计{sum(s['training_exposures'] for s in states)}；生成预览与基准合计{sum(s['preview_samples'] for s in states)}；峰值显存{max(s['peak_allocated_bytes'] for s in states)/1024**2:.1f}MiB。",
+        '', '下一项为冻结最终权重的全来源、3次采样重复共同控制／语义／质量评价，再补条件错配、静态诊断及强基线。',
+        '', '[实时与完成后的前端](http://10.21.22.119:8001/static/training-review.html)。'])
+    (output/'report.md').write_text('\n'.join(lines)+'\n')
+
+
+def observe(plan_path,run,output):
+    plan=read(plan_path);public=Path(plan['analysis_directory'])
+    status_path=public/'completion_observer.json'
+    if status_path.exists():raise FileExistsError(status_path)
+    start=time.monotonic();write(status_path,dict(status='waiting_for_training',plan=artifact(plan_path),code=artifact(Path(__file__)),
+        poll_seconds=10,model_generations=0,deadline_seconds=plan['queue_budget']['absolute_seconds']+1200))
+    try:
+        while time.monotonic()-start<plan['queue_budget']['absolute_seconds']+1200:
+            queue=read(run/'queue_status.json')
+            if queue['status']=='failed':raise RuntimeError('Training queue failed: '+str(queue.get('failure')))
+            if queue['status']=='completed':break
+            time.sleep(10)
+        else:raise TimeoutError('Completion observer deadline')
+        write(status_path,dict(status='analyzing',queue=artifact(run/'queue_status.json'),code=artifact(Path(__file__))))
+        result=audit_and_analyze(plan_path,run,output)
+        command=['/home/a200/miniconda3/bin/node',str(ROOT/'scripts/check_publication_training_frontend.cjs'),str(public.parent/'publication-head-training-browser-final-20261014-v1')]
+        completed=__import__('subprocess').run(command,cwd=ROOT,capture_output=True,text=True,timeout=300)
+        (output/'browser.log').write_text(completed.stdout+completed.stderr)
+        if completed.returncode:raise RuntimeError('Final browser audit failed '+str(completed.returncode))
+        write(status_path,dict(status='completed',analysis=artifact(output/'audit.json'),browser=artifact(public.parent/'publication-head-training-browser-final-20261014-v1/browser_check.json'),
+            elapsed_seconds=time.monotonic()-start,code=artifact(Path(__file__)),training_queue_changed=False))
+    except BaseException as error:
+        write(status_path,dict(status='failed',failure=dict(type=type(error).__name__,message=str(error)),elapsed_seconds=time.monotonic()-start,training_queue_changed=False))
+        live=read(public/'live.json');live['completion_analysis_status']='failed';live['completion_failure']=str(error)
+        if read(run/'queue_status.json')['status']=='failed':live['status']='failed'
+        write(public/'live.json',live);raise
+
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__);sub=parser.add_subparsers(dest='action',required=True)
+    for action in ('analyze','observe'):
+        p=sub.add_parser(action)
+        for key in ('plan','run','output'):p.add_argument('--'+key,type=Path,required=True)
+        if action=='analyze':p.add_argument('--partial',action='store_true')
+    args=parser.parse_args()
+    if args.action=='observe':observe(args.plan.resolve(),args.run.resolve(),args.output.resolve())
+    else:audit_and_analyze(args.plan.resolve(),args.run.resolve(),args.output.resolve(),args.partial)

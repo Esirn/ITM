@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "published_results_unchanged": true,
+  "frozen_sampling_code_and_checkpoints_unchanged": true,
+  "paper_and_user_history_unchanged": true,
+  "original_failure_preserved": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/protocol/publication_head_full_delivery_20261014_v1/observer.json",
+    "sha256": "8765894d93dc2a9365c29034d4e01f1552fb9a8424bb37e8cfe2f0e25d216a7d"
+  },
+  "new_observer": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/protocol/publication_head_full_delivery_20261015_v2/observer.json",
+    "sha256": "454412d7570b11e2ffffc5d2959e03a4978d728c689c34670d05d1dc765447ff"
+  },
+  "browser": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/protocol/publication_head_full_delivery_20261015_v2/browser/browser_check.json",
+    "sha256": "1ac2732e5b47dd9bb7eb63ecca40f98430287c19b363f626b9dffa0e9e06c31f"
+  },
+  "max_FID_independent_error": 1.2789769243681803e-13,
+  "training_updates": 0,
+  "sampling_calls": 0,
+  "decision": "awaiting_user",
+  "review_guide": {
+    "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/HEAD_FULL_COMPARISON_REVIEW_20261015.md",
+    "sha256": "3be4a717da965a47cd16891b074643b3180a4b8c9231c03b8cf685a356326f1c"
+  }
+}

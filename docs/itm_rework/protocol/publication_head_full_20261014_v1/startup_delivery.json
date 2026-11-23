@@ -1,0 +1,99 @@
+{
+  "status": "running_verified",
+  "plan": {
+    "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_head_full_20261014_v1/plan.json",
+    "sha256": "05e9c5b26bd711f79df58d71a62b9ba866082b618ec3f4922dab368a292c43d9"
+  },
+  "live_samples": 90,
+  "protected_artifacts": [
+    {
+      "path": "/home/a200/0proj/ITM/docs/PPT-20261010/20261011\u8ba8\u8bba\u5185\u5bb9\u4e0e\u4e2a\u4eba\u60f3\u6cd5.md",
+      "sha256": "89134dcaaa3114f8b56b72656ee24d208640ce6d499625820476a2529a221ddb"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/NEW_SESSION_PROMPT.md",
+      "sha256": "e12ae62744bd4b8c3a986efdd8bebeb1212181f33d06174860e2cf1ae162b8c3"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/SESSION_CLOSEOUT_20261012.md",
+      "sha256": "2e012194e34184afab64dfda958f075aa7bcf6bca31982d3bc213277bb7e1c26"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/CURRENT_STATE.md",
+      "sha256": "2050f034461481a9324d1e9190fc8bd27e2b5f9047b6c62b07583ef8aaadaf8f"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/HEAD_VALIDATION32_EVALUATION_20261010.md",
+      "sha256": "f8d1a079153cee802a8e48b434149000bb18ecaa08d02b9ab56c9a491c955eb7"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/HEAD_PRIMARY_CANDIDATE_EVALUATION_20261010.md",
+      "sha256": "c3a8e0da829ce3ceecde7d03292e9defa85a6997cb6e667c651cf6f90d39374f"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/paper/\u8bba\u6587\u8349\u7a3f.md",
+      "sha256": "1092507364eb14592d8d8b889b3cc23877783343c06d1c4f0d902de78b193088"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/protocol/head_validation32_evaluation_20261010_v1/aggregates.json",
+      "sha256": "a974b4669614871ddc6b3170c4ee23a3f45a0117703112e794ffb00164452380"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/protocol/head_primary_evaluation_20261010_v1/aggregates.json",
+      "sha256": "b447219a092650f57f0174fb49bca3b63fe49cb2ba9016ee5f53c8dbb3e629a7"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/paper/latex-ITM/sec-cn/0_abstract.tex",
+      "sha256": "c79e5576866a089945a98b8abd8cd7559511a0b5a7e506619928c3c21da7642f"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/paper/latex-ITM/sec-cn/1_introduction.tex",
+      "sha256": "97961e4a17218d19a0ce274efb534e8aecf5382895e0f22cad19c1d98f52cadd"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/paper/latex-ITM/sec-cn/2_relatedworks.tex",
+      "sha256": "b8af1931bc73e934de3e698f64f31a7e097587a2f76b15c803e26f13412b086e"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/paper/latex-ITM/sec-cn/3_method.tex",
+      "sha256": "f245987a5e956c3edae8e46a3bbf81492cd0e6bd2c39c704a5eb833fe4bc56b8"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/paper/latex-ITM/sec-cn/4_experiments.tex",
+      "sha256": "7172d963f56538d12bc4b57183d62e069a2c45dc0c1829de8bda7cefa1422c55"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/paper/latex-ITM/sec-cn/5_discussion.tex",
+      "sha256": "4209ffaf73da61fe083b5221dac4de8d83cc8de6df018fb26fd3d3e801393a6f"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/paper/latex-ITM/sec-cn/6_conclusion.tex",
+      "sha256": "ff07c15d66d444d7134d3e212f0b8d6c183452de5f5f131700ab1f0697e5e634"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/paper/latex-ITM/main-cn.tex",
+      "sha256": "4a3a54c30adef238382b44ad7c8fe2e9fe795dba2a0de0304a891340fea72efa"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/paper/latex-ITM/sec-cn/references.bib",
+      "sha256": "07abcee2d2daa0987499b1438a981cbdf3d9cd359f5e394af10c005875323e15"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/paper/latex-ITM/README.md",
+      "sha256": "3a694219b3c9367d15b63025fe5b4475d498aa5b2f4817d9b6d2446fff4666fb"
+    }
+  ],
+  "all_six_checkpoints_unchanged": true,
+  "expected_artifacts_verified": true,
+  "browser": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-head-full-browser-start-20261014-v2/browser_check.json",
+    "sha256": "a5248e4263080a471f91ef588ffe82226adf32256bc8cae9b0889099687de3aa"
+  },
+  "completion_pipeline": {
+    "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_head_full_20261014_v1/completion_pipeline.json",
+    "sha256": "1c4225162f4ae908146c53ff46dddf4ca1bdd2cde13356aa87977fc0461fcaf5"
+  },
+  "training_updates": 0,
+  "decision": "awaiting_user_after_completion",
+  "offline_chat_push_available": false
+}

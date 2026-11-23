@@ -1,0 +1,47 @@
+{
+  "status": "passed_active_training_delivery",
+  "reported_validation_scalars_checked": 12,
+  "reported_generation_scalars_checked": 16,
+  "paper_files_preserved": 10,
+  "protected_material_preserved": 9,
+  "unit_tests_passed": 6,
+  "git_diff_check": true,
+  "queue": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_head_reference_ablation_authorized_20261014_v1/queue_status.json",
+    "sha256": "95d37c157e73ba074ccc67c73c7cd10bf36c8bed4fab9f4b9ee17f75cfa84e3b"
+  },
+  "status_reference_is_live": true,
+  "owned_processes": [
+    {
+      "pid": 2444156,
+      "script": "run_publication_head_ablation.py",
+      "action": "execute"
+    },
+    {
+      "pid": 2444375,
+      "script": "run_publication_head_ablation.py",
+      "action": "worker"
+    },
+    {
+      "pid": 2453325,
+      "script": "analyze_publication_head_ablation.py",
+      "action": "observe"
+    }
+  ],
+  "training_session": 23754,
+  "completion_observer_session": 29259,
+  "report": {
+    "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/HEAD_REFERENCE_ABLATION_TRAINING_20261014.md",
+    "sha256": "9fc2d6b6bc8e6636cd2789f77262e83fb11f91d4907fc6f681845d9ed6e79be2"
+  },
+  "complete_training_claimed": false,
+  "process_query_scope": "host, read-only exact project queue match",
+  "browser": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-head-training-browser-20261014-v2/browser_check.json",
+    "sha256": "5c629afee7af2a9a1a2204d989874b6ebfafc258054f94242c98f7a241f0cb65"
+  },
+  "all_dataset_text_scope": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-head-reference-20261014-v1/native_text_dataset_scope.json",
+    "sha256": "8be9d50c43423c73b91a80c4cd2a198c0a707ec3555fc26255efb95e697277ff"
+  }
+}

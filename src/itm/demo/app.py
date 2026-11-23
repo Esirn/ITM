@@ -32,6 +32,7 @@ from itm.data.manifest import read_jsonl
 ROOT = Path(__file__).resolve().parents[3]
 STATIC = ROOT / "src/itm/demo/static"
 RUN_ROOT = ROOT / "outputs/demo_runs"
+ANALYSIS_ROOT = ROOT / "outputs/itm_rework/analysis"
 EXPERIMENT_ROOTS = {
     "stage1": ROOT / "outputs/mdm_control/experiments",
     "stage2": ROOT / "outputs/mdm_control/experiments_stage2",
@@ -104,6 +105,20 @@ class GenerateRequest(BaseModel):
 
 app = FastAPI(title="ITM Condition Lab")
 app.mount("/static", StaticFiles(directory=STATIC), name="static")
+app.mount("/analysis-assets", StaticFiles(directory=ANALYSIS_ROOT, check_dir=False), name="analysis-assets")
+
+
+@app.get("/api/analysis")
+def list_analysis():
+    steps = []
+    for path in ANALYSIS_ROOT.glob("*/step.json"):
+        try:
+            value = json.loads(path.read_text())
+            if value.get("status") == "complete":
+                steps.append({key: value[key] for key in ("id", "title", "order", "sources", "methods")})
+        except (OSError, ValueError, KeyError):
+            continue
+    return sorted(steps, key=lambda value: value["order"])
 
 
 @app.get("/")
