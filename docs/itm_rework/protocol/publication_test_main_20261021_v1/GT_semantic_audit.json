@@ -1,0 +1,3082 @@
+{
+  "status": "numeric_reference_frozen",
+  "matching_mean": 2.80154905584436,
+  "R_precision_top1": 0.513671875,
+  "rows": [
+    {
+      "motion_id": "000091",
+      "matching_score": 1.98259305169451,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "000099",
+      "matching_score": 1.9649330828411864,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "000115",
+      "matching_score": 2.2221157259512365,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "000189",
+      "matching_score": 3.585981212331273,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "000324",
+      "matching_score": 5.149117119400383,
+      "rank": 8,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "000339",
+      "matching_score": 3.119767217636663,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "000350",
+      "matching_score": 1.086781682490804,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "000358",
+      "matching_score": 2.470487114782847,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "000379",
+      "matching_score": 5.322979819791332,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "000475",
+      "matching_score": 1.2664261121865634,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "000534",
+      "matching_score": 2.740610418546458,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "000576",
+      "matching_score": 2.572437678366464,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "000638",
+      "matching_score": 2.2316841600061106,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "000665",
+      "matching_score": 7.585738503792576,
+      "rank": 8,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "000708",
+      "matching_score": 2.2848483561606576,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "000710",
+      "matching_score": 3.3901485565002156,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "000813",
+      "matching_score": 1.0470566379114388,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "000818",
+      "matching_score": 3.651378518217916,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "000824",
+      "matching_score": 8.647495038927518,
+      "rank": 15,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "000825",
+      "matching_score": 2.842697871931296,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "000886",
+      "matching_score": 1.2080843517621604,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "000909",
+      "matching_score": 3.8562572322845035,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "000974",
+      "matching_score": 1.3447340538232913,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001014",
+      "matching_score": 2.435019782122993,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001083",
+      "matching_score": 1.1853656579848972,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001152",
+      "matching_score": 8.316161471365517,
+      "rank": 11,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001179",
+      "matching_score": 2.4796886444879984,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001193",
+      "matching_score": 1.0916827475903232,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001214",
+      "matching_score": 3.160773316600013,
+      "rank": 6,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001262",
+      "matching_score": 1.6436272108318257,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001278",
+      "matching_score": 2.2393031733040063,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001307",
+      "matching_score": 1.9057756832856065,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001315",
+      "matching_score": 1.9519679064544655,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001330",
+      "matching_score": 4.7557720576472216,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001332",
+      "matching_score": 3.161277009013736,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001359",
+      "matching_score": 1.275040452566362,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001419",
+      "matching_score": 2.3714968409502863,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001420",
+      "matching_score": 1.94236399902576,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001454",
+      "matching_score": 0.9023449245338448,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001463",
+      "matching_score": 1.1579265131913095,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001467",
+      "matching_score": 1.3419261329977608,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001473",
+      "matching_score": 1.4532216539149494,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001483",
+      "matching_score": 2.194236066828593,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001523",
+      "matching_score": 5.042283768932464,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001533",
+      "matching_score": 3.1394774991982097,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001534",
+      "matching_score": 6.926668231593884,
+      "rank": 9,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001577",
+      "matching_score": 0.8824801765909451,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001589",
+      "matching_score": 0.9499745841941709,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001636",
+      "matching_score": 1.2832095423945096,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001647",
+      "matching_score": 3.6593068874794445,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001648",
+      "matching_score": 1.9558083705371945,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001676",
+      "matching_score": 2.2617448410922223,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001695",
+      "matching_score": 1.697520225135119,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001723",
+      "matching_score": 2.6861829387290457,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001752",
+      "matching_score": 1.7745807721904783,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001755",
+      "matching_score": 6.369174531836125,
+      "rank": 12,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001759",
+      "matching_score": 7.4498172080056975,
+      "rank": 11,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001775",
+      "matching_score": 2.6389904098310906,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001840",
+      "matching_score": 1.8216933291464659,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001843",
+      "matching_score": 2.1678475235921497,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001851",
+      "matching_score": 1.2850955939048296,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001861",
+      "matching_score": 1.9058516727308332,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001897",
+      "matching_score": 2.2734960602223215,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001919",
+      "matching_score": 1.6915778649229967,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001981",
+      "matching_score": 4.23837348382514,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001983",
+      "matching_score": 4.036195859308018,
+      "rank": 5,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "001999",
+      "matching_score": 2.856321533171716,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "002049",
+      "matching_score": 2.4526711592809187,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "002055",
+      "matching_score": 2.584401427321759,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "002070",
+      "matching_score": 2.941741025392125,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "002091",
+      "matching_score": 1.4780030991841895,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "002160",
+      "matching_score": 1.7203242117288062,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "002252",
+      "matching_score": 2.902273538127128,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "002302",
+      "matching_score": 0.9193304574826947,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "002364",
+      "matching_score": 1.542018405448741,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "002388",
+      "matching_score": 3.8277772299057946,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "002473",
+      "matching_score": 5.1853937239990415,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "002514",
+      "matching_score": 1.7965296863787583,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "002531",
+      "matching_score": 4.029546253627283,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "002573",
+      "matching_score": 2.3147670072363256,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "002606",
+      "matching_score": 5.0363394492435205,
+      "rank": 5,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "002733",
+      "matching_score": 1.9155555738793004,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "002749",
+      "matching_score": 4.8910728313120275,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "002755",
+      "matching_score": 2.2697590116148785,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "002795",
+      "matching_score": 1.2858213896751538,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "002799",
+      "matching_score": 3.5424265722931794,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "002824",
+      "matching_score": 2.892586619928889,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "002870",
+      "matching_score": 5.658674860059506,
+      "rank": 6,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "002888",
+      "matching_score": 2.6026822412665296,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "002897",
+      "matching_score": 3.3103371427133728,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "002900",
+      "matching_score": 1.9915554413156284,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "002919",
+      "matching_score": 2.1910669596329266,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003062",
+      "matching_score": 1.4626972474025175,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003095",
+      "matching_score": 2.150729832172662,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003142",
+      "matching_score": 1.8157260027172955,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003151",
+      "matching_score": 2.991557035237196,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003193",
+      "matching_score": 0.963922405037009,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003224",
+      "matching_score": 3.913977383118137,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003227",
+      "matching_score": 1.2262507250187205,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003245",
+      "matching_score": 1.1176060072247704,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003350",
+      "matching_score": 2.0216076703791286,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003379",
+      "matching_score": 1.381107242780465,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003423",
+      "matching_score": 3.0997807911497803,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003424",
+      "matching_score": 0.9680698265478992,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003481",
+      "matching_score": 0.8834086736457649,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003491",
+      "matching_score": 0.8488886901527842,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003575",
+      "matching_score": 4.120863057074801,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003584",
+      "matching_score": 6.2382260707984765,
+      "rank": 13,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003592",
+      "matching_score": 2.8261579002515553,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003596",
+      "matching_score": 1.6639879292867272,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003669",
+      "matching_score": 1.926982749018547,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003703",
+      "matching_score": 1.2001149263925883,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003723",
+      "matching_score": 4.417913585185479,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003752",
+      "matching_score": 1.1645810910594303,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003779",
+      "matching_score": 1.0897921757150488,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003780",
+      "matching_score": 5.525411033606324,
+      "rank": 7,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003859",
+      "matching_score": 1.297351452232363,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003881",
+      "matching_score": 4.196203515971069,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003902",
+      "matching_score": 2.2091540951525808,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003910",
+      "matching_score": 0.7401718028249186,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003934",
+      "matching_score": 3.2385629154320275,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003954",
+      "matching_score": 3.287021251111123,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003973",
+      "matching_score": 3.5499981907519453,
+      "rank": 6,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "003997",
+      "matching_score": 2.37224734297085,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004033",
+      "matching_score": 3.703759555789736,
+      "rank": 5,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004067",
+      "matching_score": 6.898773529084126,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004075",
+      "matching_score": 2.264202277163405,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004098",
+      "matching_score": 2.3444239200841026,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004117",
+      "matching_score": 4.387846588637751,
+      "rank": 6,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004120",
+      "matching_score": 1.2763468823595452,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004124",
+      "matching_score": 2.841593280705857,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004157",
+      "matching_score": 1.9278131971756152,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004180",
+      "matching_score": 3.7054894761579074,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004183",
+      "matching_score": 2.9817154009548825,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004264",
+      "matching_score": 4.153465815715836,
+      "rank": 6,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004273",
+      "matching_score": 1.7620510560669538,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004281",
+      "matching_score": 3.459095096785183,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004297",
+      "matching_score": 2.6389091476448647,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004307",
+      "matching_score": 4.377924041173728,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004311",
+      "matching_score": 3.3715456528987047,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004318",
+      "matching_score": 1.1827237216757374,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004319",
+      "matching_score": 3.957305559275624,
+      "rank": 7,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004320",
+      "matching_score": 1.1549042823389886,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004344",
+      "matching_score": 2.7391523047437913,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004364",
+      "matching_score": 3.1992721606305867,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004394",
+      "matching_score": 5.464724647030338,
+      "rank": 7,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004411",
+      "matching_score": 0.9924240833528991,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004412",
+      "matching_score": 4.352830658642068,
+      "rank": 6,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004432",
+      "matching_score": 5.598941396991797,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004458",
+      "matching_score": 1.9695357206515585,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004488",
+      "matching_score": 1.8668754039744324,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004499",
+      "matching_score": 2.4212959872520927,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004504",
+      "matching_score": 1.2596925477449228,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004517",
+      "matching_score": 1.2028024686703307,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004545",
+      "matching_score": 2.40584776629463,
+      "rank": 6,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004602",
+      "matching_score": 1.23802029858304,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004621",
+      "matching_score": 3.321251886501294,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004652",
+      "matching_score": 1.9329336783550297,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004668",
+      "matching_score": 1.6753716303821413,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004695",
+      "matching_score": 3.8160499400067835,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004719",
+      "matching_score": 2.0029173093860506,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004720",
+      "matching_score": 1.3979094102164513,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004736",
+      "matching_score": 2.0869088364850215,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004808",
+      "matching_score": 1.5303996603365664,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004811",
+      "matching_score": 3.3206187099458897,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004854",
+      "matching_score": 6.334256982991253,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004864",
+      "matching_score": 3.0246390260892193,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004865",
+      "matching_score": 1.0458669625283408,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004873",
+      "matching_score": 1.9179022431451658,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004945",
+      "matching_score": 5.71482426634222,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004947",
+      "matching_score": 1.5916232300371087,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004968",
+      "matching_score": 1.9964316907379551,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "004988",
+      "matching_score": 1.6120469004229727,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005009",
+      "matching_score": 3.459393950579976,
+      "rank": 5,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005033",
+      "matching_score": 1.8783242953083465,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005050",
+      "matching_score": 1.9461550080934957,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005069",
+      "matching_score": 3.508780303233611,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005077",
+      "matching_score": 4.23305967075691,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005084",
+      "matching_score": 8.173139430975091,
+      "rank": 15,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005119",
+      "matching_score": 1.6876341990687933,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005141",
+      "matching_score": 3.513279852405922,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005180",
+      "matching_score": 4.654269366216086,
+      "rank": 9,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005217",
+      "matching_score": 2.4046286846156577,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005274",
+      "matching_score": 1.4325942261300322,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005277",
+      "matching_score": 1.9610939109351557,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005308",
+      "matching_score": 1.3211620515622968,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005312",
+      "matching_score": 1.9875304274855297,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005364",
+      "matching_score": 1.9440131089587147,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005396",
+      "matching_score": 1.5469215209356444,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005433",
+      "matching_score": 1.1526943269241487,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005457",
+      "matching_score": 2.1787548041318856,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005477",
+      "matching_score": 1.6462876987740827,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005481",
+      "matching_score": 6.804245276413076,
+      "rank": 5,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005485",
+      "matching_score": 2.0028096250496077,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005504",
+      "matching_score": 8.896420645434205,
+      "rank": 11,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005540",
+      "matching_score": 2.0938881808793757,
+      "rank": 6,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005555",
+      "matching_score": 3.655384715382111,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005596",
+      "matching_score": 6.643008049080988,
+      "rank": 7,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005621",
+      "matching_score": 2.858919158378987,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005636",
+      "matching_score": 2.696702748627898,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005697",
+      "matching_score": 3.6431939138346587,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005698",
+      "matching_score": 1.7489045027020562,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005722",
+      "matching_score": 0.8878491622346116,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005726",
+      "matching_score": 0.6570025578082281,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005787",
+      "matching_score": 1.8200214755351936,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005803",
+      "matching_score": 1.4808442848956247,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005813",
+      "matching_score": 3.6433738888643323,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005833",
+      "matching_score": 2.340188709056545,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005851",
+      "matching_score": 1.9797595913026462,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "005932",
+      "matching_score": 3.254506841389784,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006005",
+      "matching_score": 3.371893716464214,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006065",
+      "matching_score": 1.6386959415966618,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006137",
+      "matching_score": 2.2420006888373454,
+      "rank": 5,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006213",
+      "matching_score": 1.485752665809255,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006235",
+      "matching_score": 7.503209281333356,
+      "rank": 15,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006236",
+      "matching_score": 1.3018184084879079,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006245",
+      "matching_score": 2.673905782393058,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006258",
+      "matching_score": 11.161388435079031,
+      "rank": 25,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006263",
+      "matching_score": 1.9406911652053345,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006295",
+      "matching_score": 1.0719721635319186,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006306",
+      "matching_score": 3.500199637756648,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006343",
+      "matching_score": 4.040385668332572,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006426",
+      "matching_score": 3.776824652315765,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006432",
+      "matching_score": 3.8593512772051355,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006512",
+      "matching_score": 2.556928348484436,
+      "rank": 5,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006567",
+      "matching_score": 1.3909234584663606,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006570",
+      "matching_score": 1.031297272190653,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006573",
+      "matching_score": 1.6733356895064873,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006640",
+      "matching_score": 2.99594489022289,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006692",
+      "matching_score": 2.0030497232054567,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006712",
+      "matching_score": 6.408117220566815,
+      "rank": 9,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006718",
+      "matching_score": 6.29564293393947,
+      "rank": 5,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006724",
+      "matching_score": 2.848688350588694,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006733",
+      "matching_score": 5.027154466940706,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006755",
+      "matching_score": 2.6638837574540997,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006774",
+      "matching_score": 3.805263247543134,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006784",
+      "matching_score": 1.4284431339286936,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006819",
+      "matching_score": 1.6414869792799398,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006871",
+      "matching_score": 1.4314420600857969,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "006992",
+      "matching_score": 2.7289814178138547,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007027",
+      "matching_score": 1.7958065504754508,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007041",
+      "matching_score": 2.2895513785284485,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007085",
+      "matching_score": 2.757191244047403,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007126",
+      "matching_score": 1.224012176785536,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007165",
+      "matching_score": 1.760085029904817,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007240",
+      "matching_score": 1.0685120310817953,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007291",
+      "matching_score": 1.721951479948323,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007384",
+      "matching_score": 4.838217932112494,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007444",
+      "matching_score": 3.2757620018648907,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007451",
+      "matching_score": 2.8041138789291753,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007514",
+      "matching_score": 1.7902913633454876,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007516",
+      "matching_score": 2.2378505393266703,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007523",
+      "matching_score": 2.4927763870906485,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007549",
+      "matching_score": 1.6195019600263056,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007572",
+      "matching_score": 5.997352222528968,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007617",
+      "matching_score": 2.567303009203464,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007659",
+      "matching_score": 1.3008145727227214,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007666",
+      "matching_score": 1.2019647217785894,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007676",
+      "matching_score": 3.4089526601964817,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007678",
+      "matching_score": 8.407397465956656,
+      "rank": 5,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007693",
+      "matching_score": 1.52032066741734,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007756",
+      "matching_score": 1.4422828962439853,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007767",
+      "matching_score": 2.4739067228762077,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007772",
+      "matching_score": 4.0977359213141,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007820",
+      "matching_score": 2.0771913214587765,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007862",
+      "matching_score": 2.1568574926330526,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007886",
+      "matching_score": 2.0223048049767947,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007888",
+      "matching_score": 3.010871701105122,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "007893",
+      "matching_score": 4.08699635230901,
+      "rank": 5,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008006",
+      "matching_score": 6.195823220018784,
+      "rank": 11,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008053",
+      "matching_score": 9.264018667941707,
+      "rank": 19,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008114",
+      "matching_score": 0.9596993326489334,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008117",
+      "matching_score": 1.9329976443357433,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008131",
+      "matching_score": 4.492702046897533,
+      "rank": 5,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008157",
+      "matching_score": 3.778602844321749,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008170",
+      "matching_score": 2.426026084854446,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008173",
+      "matching_score": 6.750583234261741,
+      "rank": 10,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008208",
+      "matching_score": 3.5359704910383813,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008216",
+      "matching_score": 3.1701783571563356,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008235",
+      "matching_score": 0.9403608168917923,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008266",
+      "matching_score": 2.776425069210795,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008292",
+      "matching_score": 1.761753332399248,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008296",
+      "matching_score": 4.280180951318537,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008310",
+      "matching_score": 2.917098445211096,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008339",
+      "matching_score": 2.2934191028082624,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008343",
+      "matching_score": 1.174531105918092,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008357",
+      "matching_score": 2.675995228985313,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008360",
+      "matching_score": 1.456376127901735,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008381",
+      "matching_score": 1.8337783666641212,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008383",
+      "matching_score": 5.720221407627018,
+      "rank": 7,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008457",
+      "matching_score": 4.28786025269728,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008463",
+      "matching_score": 2.383144024022949,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008500",
+      "matching_score": 1.372923020443067,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008528",
+      "matching_score": 1.1419227060107748,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008560",
+      "matching_score": 1.689253543892338,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008592",
+      "matching_score": 2.94727126551564,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008620",
+      "matching_score": 2.2919339210450653,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008633",
+      "matching_score": 1.4844458089578587,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008707",
+      "matching_score": 2.46131263361417,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008730",
+      "matching_score": 2.6924054018302086,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008739",
+      "matching_score": 0.9524247127395887,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008774",
+      "matching_score": 1.1616784989407394,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008801",
+      "matching_score": 1.1902838807986542,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008862",
+      "matching_score": 1.2131656998909621,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008888",
+      "matching_score": 2.5755732523384847,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008900",
+      "matching_score": 0.636067541824212,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008905",
+      "matching_score": 1.6110640339004543,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008936",
+      "matching_score": 6.870438959631065,
+      "rank": 16,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008953",
+      "matching_score": 1.9924211581620608,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008970",
+      "matching_score": 2.3919237664733792,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "008998",
+      "matching_score": 1.443551901313327,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009077",
+      "matching_score": 3.145491412143282,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009096",
+      "matching_score": 1.1758877003870862,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009123",
+      "matching_score": 4.267736685202126,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009184",
+      "matching_score": 3.9671598482452883,
+      "rank": 6,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009252",
+      "matching_score": 6.761890440812078,
+      "rank": 5,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009302",
+      "matching_score": 1.8763720368109444,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009303",
+      "matching_score": 2.270170297696502,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009349",
+      "matching_score": 1.4331677108529721,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009400",
+      "matching_score": 9.303355404016239,
+      "rank": 17,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009441",
+      "matching_score": 0.816367479084834,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009455",
+      "matching_score": 2.8948816620134634,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009462",
+      "matching_score": 6.478772175129386,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009517",
+      "matching_score": 3.9387307893920136,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009519",
+      "matching_score": 2.398388264370337,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009539",
+      "matching_score": 2.0589070290901987,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009562",
+      "matching_score": 4.594939519627593,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009566",
+      "matching_score": 1.705829716858421,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009577",
+      "matching_score": 4.447474410661366,
+      "rank": 7,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009579",
+      "matching_score": 2.0892553322042375,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009613",
+      "matching_score": 3.8590773154508393,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009643",
+      "matching_score": 1.7665390759896729,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009712",
+      "matching_score": 1.7156070760361328,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009771",
+      "matching_score": 0.6326493560437615,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009816",
+      "matching_score": 0.6334053486836778,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009871",
+      "matching_score": 4.07327609959237,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009910",
+      "matching_score": 0.8460751716316549,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009924",
+      "matching_score": 3.2922428061493227,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009946",
+      "matching_score": 2.031592683129218,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009960",
+      "matching_score": 6.95446235574144,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009968",
+      "matching_score": 5.716884705970616,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009972",
+      "matching_score": 0.7209556712749323,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "009977",
+      "matching_score": 1.805036062433981,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010003",
+      "matching_score": 2.8424587399952714,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010007",
+      "matching_score": 3.394827032466056,
+      "rank": 5,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010037",
+      "matching_score": 3.498059561724223,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010141",
+      "matching_score": 2.26605208793598,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010157",
+      "matching_score": 8.474428508787144,
+      "rank": 15,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010233",
+      "matching_score": 2.120947622419539,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010280",
+      "matching_score": 2.3553756501372125,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010286",
+      "matching_score": 0.6260331732297834,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010298",
+      "matching_score": 2.9463277488659254,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010305",
+      "matching_score": 1.847553483493928,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010315",
+      "matching_score": 9.478210521335033,
+      "rank": 13,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010342",
+      "matching_score": 1.3805688117317276,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010343",
+      "matching_score": 1.50451652967195,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010439",
+      "matching_score": 3.1075872892100316,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010441",
+      "matching_score": 1.9418913930966482,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010495",
+      "matching_score": 2.711971091582374,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010546",
+      "matching_score": 6.306653281245007,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010552",
+      "matching_score": 3.137585968398372,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010576",
+      "matching_score": 1.335604514874983,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010588",
+      "matching_score": 1.3913705478601122,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010618",
+      "matching_score": 2.442205384773166,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010639",
+      "matching_score": 1.2737450299326896,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010642",
+      "matching_score": 1.9510865664540775,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010651",
+      "matching_score": 3.8671699882639357,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010671",
+      "matching_score": 6.66593469958054,
+      "rank": 12,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010706",
+      "matching_score": 1.2158862562804744,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010759",
+      "matching_score": 2.908315777230113,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010795",
+      "matching_score": 1.8874051474435447,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010817",
+      "matching_score": 3.112055315414138,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010850",
+      "matching_score": 2.8334904406870782,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010878",
+      "matching_score": 3.2355735780257096,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010898",
+      "matching_score": 1.1938844414603578,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010909",
+      "matching_score": 2.305603917300438,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010919",
+      "matching_score": 2.3728460406865977,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010928",
+      "matching_score": 3.635832858456547,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "010967",
+      "matching_score": 6.228712185608838,
+      "rank": 9,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011014",
+      "matching_score": 3.6592194448662423,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011028",
+      "matching_score": 2.6040537738194187,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011035",
+      "matching_score": 2.0329637875236304,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011055",
+      "matching_score": 1.25644163305506,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011073",
+      "matching_score": 4.015899472251698,
+      "rank": 5,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011101",
+      "matching_score": 2.6555092185685276,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011289",
+      "matching_score": 4.431054098663603,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011363",
+      "matching_score": 10.22677949297839,
+      "rank": 24,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011379",
+      "matching_score": 1.3610135163632082,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011385",
+      "matching_score": 2.4848920639552876,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011406",
+      "matching_score": 0.7747340707264886,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011430",
+      "matching_score": 1.9775779896233676,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011471",
+      "matching_score": 2.555148450532611,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011484",
+      "matching_score": 2.0953965302391526,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011493",
+      "matching_score": 3.2032735908808427,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011550",
+      "matching_score": 2.0372221971697826,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011573",
+      "matching_score": 1.603066563146796,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011589",
+      "matching_score": 1.0883513310099213,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011608",
+      "matching_score": 2.253133222489579,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011629",
+      "matching_score": 3.042088272622189,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011632",
+      "matching_score": 4.070493866981478,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011643",
+      "matching_score": 4.520602749518355,
+      "rank": 7,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011684",
+      "matching_score": 1.9321009159991043,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011694",
+      "matching_score": 2.0075597334086814,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011717",
+      "matching_score": 4.1158823427489795,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011732",
+      "matching_score": 3.6468961799245467,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011757",
+      "matching_score": 1.8324692038527397,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011798",
+      "matching_score": 1.3529922983500784,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011825",
+      "matching_score": 4.060705351487995,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "011935",
+      "matching_score": 2.783398517109623,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012021",
+      "matching_score": 2.417840468555384,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012049",
+      "matching_score": 1.4070746813738344,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012094",
+      "matching_score": 1.4151337245418116,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012098",
+      "matching_score": 2.0494539277822694,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012117",
+      "matching_score": 3.1624729780304306,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012145",
+      "matching_score": 2.5233030803290197,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012158",
+      "matching_score": 1.8690595676497346,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012167",
+      "matching_score": 5.026244094097731,
+      "rank": 6,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012168",
+      "matching_score": 1.6930623314442217,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012195",
+      "matching_score": 3.613283405136933,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012238",
+      "matching_score": 5.123674203993497,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012264",
+      "matching_score": 1.3808615681704988,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012302",
+      "matching_score": 4.352510754657635,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012306",
+      "matching_score": 1.5467960890163581,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012309",
+      "matching_score": 1.994085659349022,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012321",
+      "matching_score": 2.0556389816902656,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012330",
+      "matching_score": 2.299662595234958,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012437",
+      "matching_score": 1.6263252024436952,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012498",
+      "matching_score": 2.912170980246665,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012515",
+      "matching_score": 2.6945174776686622,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012555",
+      "matching_score": 1.9967328215872122,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012558",
+      "matching_score": 5.011568011872451,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012559",
+      "matching_score": 2.678853514064018,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012568",
+      "matching_score": 2.7252088823609744,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012584",
+      "matching_score": 1.7407450060030394,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012601",
+      "matching_score": 1.4215187365584625,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012602",
+      "matching_score": 2.0294311545267174,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012625",
+      "matching_score": 1.058883035021157,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012644",
+      "matching_score": 3.0610373873238483,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012655",
+      "matching_score": 1.9840155992128936,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012670",
+      "matching_score": 1.627149639631238,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012691",
+      "matching_score": 2.918818777871269,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012782",
+      "matching_score": 3.0502122836468044,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012789",
+      "matching_score": 2.0665660445494276,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012791",
+      "matching_score": 2.0318812280006013,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012877",
+      "matching_score": 1.3874442585916849,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012925",
+      "matching_score": 0.7712501477614878,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012985",
+      "matching_score": 1.3663167325864638,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "012993",
+      "matching_score": 3.6789666699460724,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013003",
+      "matching_score": 4.2021674015626,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013023",
+      "matching_score": 2.761416390668557,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013031",
+      "matching_score": 4.608443096953224,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013046",
+      "matching_score": 2.972140878683081,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013071",
+      "matching_score": 3.3192685459291766,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013130",
+      "matching_score": 3.817042300582325,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013182",
+      "matching_score": 8.15859715055104,
+      "rank": 11,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013221",
+      "matching_score": 2.7698137619118963,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013336",
+      "matching_score": 2.090282348605744,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013343",
+      "matching_score": 2.687568724829747,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013344",
+      "matching_score": 2.465541905645867,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013350",
+      "matching_score": 5.06211660816784,
+      "rank": 9,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013373",
+      "matching_score": 2.0719449510537666,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013419",
+      "matching_score": 1.735181838975093,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013423",
+      "matching_score": 2.300454061837818,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013454",
+      "matching_score": 3.2466980698429952,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013469",
+      "matching_score": 2.39517575070234,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013471",
+      "matching_score": 2.425449668891988,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013511",
+      "matching_score": 4.7258303322307125,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013514",
+      "matching_score": 6.231912710316113,
+      "rank": 6,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013549",
+      "matching_score": 6.79064163054817,
+      "rank": 8,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013567",
+      "matching_score": 2.408241827594918,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013586",
+      "matching_score": 0.8592275821687844,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013587",
+      "matching_score": 6.560930768086119,
+      "rank": 6,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013636",
+      "matching_score": 1.733818729660907,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013647",
+      "matching_score": 1.551035300596756,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013648",
+      "matching_score": 5.933714382015023,
+      "rank": 8,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013695",
+      "matching_score": 0.6059078104467347,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013719",
+      "matching_score": 1.3572313803509402,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013728",
+      "matching_score": 1.9388781402285284,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013735",
+      "matching_score": 3.192187479121254,
+      "rank": 6,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013745",
+      "matching_score": 3.1172914590593304,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013754",
+      "matching_score": 3.660106686885753,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013777",
+      "matching_score": 0.9910273005388307,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013812",
+      "matching_score": 0.9879358875085787,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013846",
+      "matching_score": 2.510594493493863,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013849",
+      "matching_score": 0.9651320912201049,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013963",
+      "matching_score": 1.7082680306097655,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "013981",
+      "matching_score": 2.7108774831352713,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "014012",
+      "matching_score": 4.283492784968671,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "014020",
+      "matching_score": 1.7035674712809652,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "014021",
+      "matching_score": 3.5843394216388718,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "014025",
+      "matching_score": 1.1570647543487023,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "014043",
+      "matching_score": 1.0187462993288088,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "014049",
+      "matching_score": 1.2844942366127048,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "014108",
+      "matching_score": 1.7442207021937437,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "014109",
+      "matching_score": 0.7833407517313734,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "014160",
+      "matching_score": 2.20032972381004,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "014205",
+      "matching_score": 1.7374304653928754,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "014244",
+      "matching_score": 9.406446445240556,
+      "rank": 16,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "014247",
+      "matching_score": 2.2944677459536806,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "014279",
+      "matching_score": 2.401368612996997,
+      "rank": 4,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "014305",
+      "matching_score": 1.6198914542742613,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "014336",
+      "matching_score": 3.3718590575682503,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "014420",
+      "matching_score": 1.3790231119882261,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "014428",
+      "matching_score": 0.9939690780249875,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "014445",
+      "matching_score": 1.2849838710512722,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "014457",
+      "matching_score": 2.427900297899822,
+      "rank": 3,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "014472",
+      "matching_score": 1.7360960650955022,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "014477",
+      "matching_score": 1.8312817662647645,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "014496",
+      "matching_score": 1.328605950662253,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "014506",
+      "matching_score": 1.9899608223537597,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "014536",
+      "matching_score": 3.2400960827589276,
+      "rank": 2,
+      "semantic_review": "pending_review_dataset_annotation"
+    },
+    {
+      "motion_id": "014541",
+      "matching_score": 1.0789234034811859,
+      "rank": 1,
+      "semantic_review": "pending_review_dataset_annotation"
+    }
+  ],
+  "manual_semantic_admission": false,
+  "model_generations": 0,
+  "source_selection_changed": false
+}

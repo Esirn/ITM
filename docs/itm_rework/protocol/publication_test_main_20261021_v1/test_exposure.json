@@ -1,0 +1,13 @@
+{
+  "scope": "GT/caption/reference preparation before frozen-model inference",
+  "prior_processing_known": true,
+  "MDM_pretraining_unseen_certified": false,
+  "selection_changed": false,
+  "manual_semantic_admission": false,
+  "model_generations": 0,
+  "training_updates": 0,
+  "dataset": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_test_inputs_20261021_v1/dataset.json",
+    "sha256": "014ae5a880edcfb10a73b61e269e48282b8b7487b1bf67648c8175ca7714c0c4"
+  }
+}

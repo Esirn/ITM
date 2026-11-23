@@ -1,0 +1,93 @@
+{
+  "version": "publication-test-direct-display-repair-20261023-v2",
+  "scientific_plan": {
+    "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_test_direct_20261023_v1/plan.json",
+    "sha256": "4c4b56af4af231ede8cc106ad45b692f7f754a1cd3246981ac57672d0da59ef5"
+  },
+  "numeric": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/protocol/publication_test_direct_20261023_v1/numeric_delivery.json",
+    "sha256": "cddd803d7e311e7ba45c7d65e8f9161c1533191dd1e9292bc752c911555bf45d"
+  },
+  "dependencies": [
+    {
+      "path": "/home/a200/0proj/ITM/scripts/repair_publication_test_direct_display_20261023_v2.py",
+      "sha256": "e2bcc5725072ad6582b01da00c35fd2fae24132898685d9228df1b0d7c256ad7"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_test_direct_20261023_v1/plan.json",
+      "sha256": "4c4b56af4af231ede8cc106ad45b692f7f754a1cd3246981ac57672d0da59ef5"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/protocol/publication_test_direct_20261023_v1/numeric_delivery.json",
+      "sha256": "cddd803d7e311e7ba45c7d65e8f9161c1533191dd1e9292bc752c911555bf45d"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-test-direct-20261023-v1/report_audit.json",
+      "sha256": "1843894ab1af8860a6fa1a64161cb695ecd02e5da08d627310ffc1b382ef9c8d"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-test-direct-20261023-v1/results.json",
+      "sha256": "4741652b99323e630dcaaa3c7bdf602bb46b5e76723a53434de0086ab33f8db5"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-test-direct-20261023-v1/index.html",
+      "sha256": "f7f4111801b9f5850077dbc92c570bb4334d603f28a10de064d4561bf9f637ec"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_test_direct_authorized_20261023_v1/queue_status.json",
+      "sha256": "5db2115fc20585335a92b455125670d5af25cdd8a0730cc4a2a393263115863c"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_test_direct_authorized_20261023_v1/worker_status.json",
+      "sha256": "1bc0c22eb2c2e8fdbab20177097014c3f92e65cb6299b4a78f7fe8cda44cc0f5"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/protocol/publication_test_direct_results_20261023_v1-browser/failure.json",
+      "sha256": "6fbb2b19b05152c1b6b8af96f6976554b979170a01a15eb56eceb581c94ff371"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/protocol/publication_test_direct_20261023_v1/browser/failure.json",
+      "sha256": "12ba80a6dda1576d486db5c443eed8cc7397d0d4be78d7ff57308446ba4818f2"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/outputs/itm_rework/protocol/publication_test_direct_20261023_v1/controlled_browser_stop.json",
+      "sha256": "5d407bc59918c0af014523c03a9f086ac749c64b840fe5f8ae107411ba57b391"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/test-direct-v2-review.html",
+      "sha256": "5195fe8d4a16542a3949acd3141f99a3c404d8818e709bc489d83fe359f31454"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/src/itm/demo/static/test-direct-v2-review.js",
+      "sha256": "9426f85dc8f4fdbf18caffadeba550f4feb42b00b0ece2b77a9ec9fefb9616a7"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/check_publication_test_direct_v2_20261023.cjs",
+      "sha256": "08390c45b3aa11a981287d4d3e5199114951d70e4b85a75d9c6bd1e4990f21f3"
+    },
+    {
+      "path": "/home/a200/0proj/ITM/scripts/check_publication_test_direct_results_v2_20261023.cjs",
+      "sha256": "7308a4aced0b79f259e547db34a1df4f43331f82a585e60dec2ef9ee5fadb230"
+    }
+  ],
+  "correction": "Generative progress job.id is optional; deterministic progress uses active_model. Fresh v2 page reads unchanged v1 predictions; no numerical/model change.",
+  "original_failure_preserved": true,
+  "verified_existing_predictions": 3072,
+  "results": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-test-direct-results-20261023-v2/results.json",
+    "sha256": "4741652b99323e630dcaaa3c7bdf602bb46b5e76723a53434de0086ab33f8db5"
+  },
+  "page": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/analysis/publication-test-direct-results-20261023-v2/index.html",
+    "sha256": "d7225c69a13c39741698d3bf6eb0b125745ba28ebc1c5b0e878cb7c1b6e5ab89"
+  },
+  "budget": {
+    "absolute_seconds": 2400,
+    "per_check_seconds": 1200,
+    "first_failure_stop": true,
+    "automatic_failure_retry": false,
+    "model_calls": 0,
+    "training_updates": 0
+  },
+  "formal_test_admitted": false
+}

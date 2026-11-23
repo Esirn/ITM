@@ -1,0 +1,554 @@
+{
+  "status": "passed",
+  "previous_plan": {
+    "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_robustness_recovery_20261021_v4/plan.json",
+    "sha256": "58a6d477107d06088635b6015b551aeca62fcc57c3301e713a08b2c7b12c056b"
+  },
+  "previous_queue": {
+    "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v4/queue_status.json",
+    "sha256": "f237f3480ee2080b7fdd868478cdd3b66c9fcb8370e89b015528a96c6c506104"
+  },
+  "inherited_prior_audit": {
+    "path": "/home/a200/0proj/ITM/docs/itm_rework/protocol/publication_robustness_recovery_20261021_v4/interruption_audit.json",
+    "sha256": "41680491f52f7229fc990f5650e57c0d9dc26647cc2ec227b02f5591b8d9c003"
+  },
+  "verified_completed_outputs": 1472,
+  "newly_replayed_outputs": 320,
+  "required_prediction_files_reverified": 2144,
+  "scalar_replays": 9920,
+  "source_noise_groups": 32,
+  "corruption_fingerprint_groups": 96,
+  "cumulative_scalar_replays": 45632,
+  "completed_jobs": 46,
+  "remaining_jobs": 8,
+  "remaining_outputs": 256,
+  "inherited": [
+    {
+      "job": "absolute-20261012-20261112--acc_noise",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/absolute-20261012-20261112--acc_noise/artifacts/pass.json",
+        "sha256": "b5cf63e877bfdd78d6cf66b984effa2ead20f1c3f5a47b5347b9cfba83dc6114"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/absolute-20261012-20261112--acc_noise/worker_status.json",
+        "sha256": "56088f5aea5751896edc1b3f323cff92dd6d1eb8be719aff5f6d428a3e788815"
+      }
+    },
+    {
+      "job": "controlnet-20261012-20261112--acc_noise",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/controlnet-20261012-20261112--acc_noise/artifacts/pass.json",
+        "sha256": "7748a32d747be85e13d4e469ea3bd81fbf07dcaad948eaacc6703154b194defa"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/controlnet-20261012-20261112--acc_noise/worker_status.json",
+        "sha256": "27dcd13a9f565564d47b9e7d1a8b6e2f9758b45bbfeef9e3081134519d5a26eb"
+      }
+    },
+    {
+      "job": "absolute-20261012-20261112--mount_rotation",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/absolute-20261012-20261112--mount_rotation/artifacts/pass.json",
+        "sha256": "c92ff8b4b40bab7645c022185835bd5ad277620e57b12f6770a4c9d9dde20a5d"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/absolute-20261012-20261112--mount_rotation/worker_status.json",
+        "sha256": "bcda3b907503ab7953b6a9c7891eaf82e49effe9214c8ef9ec50838640624ef3"
+      }
+    },
+    {
+      "job": "controlnet-20261012-20261112--mount_rotation",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/controlnet-20261012-20261112--mount_rotation/artifacts/pass.json",
+        "sha256": "7879b3c3d742e5387358692fc2e52ea63b39883adb61dca0165628de3be32141"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/controlnet-20261012-20261112--mount_rotation/worker_status.json",
+        "sha256": "dda10bc7881000be62eb4a145284ae3fa68a2219c3d7bd9f2b0bd84864274a6a"
+      }
+    },
+    {
+      "job": "absolute-20261012-20261112--middle_gap",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/absolute-20261012-20261112--middle_gap/artifacts/pass.json",
+        "sha256": "6b2652d1aab4549418dd5a51dfe2eef6fc6e32c492b0c560915589f679c1bc93"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/absolute-20261012-20261112--middle_gap/worker_status.json",
+        "sha256": "bfdeef0c15b27b6ca9be43a5cde1e1b456f3078bae17acde5d3e82f43ce3f515"
+      }
+    },
+    {
+      "job": "controlnet-20261012-20261112--middle_gap",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/controlnet-20261012-20261112--middle_gap/artifacts/pass.json",
+        "sha256": "abb8c0513422576ce5c1d2c2f73ce539f046aa861b3fd310bce51862bc1d0d6f"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/controlnet-20261012-20261112--middle_gap/worker_status.json",
+        "sha256": "7f85c81af5b5c46f8018d4aa6880f2eebee9fe6798727abc2ff328b14be61381"
+      }
+    },
+    {
+      "job": "absolute-20261013-20261112--acc_noise",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/absolute-20261013-20261112--acc_noise/artifacts/pass.json",
+        "sha256": "786d6d346203bab78306a6bf0f3ecba9e3f40fb36e0e70e8eb012727d00450d6"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/absolute-20261013-20261112--acc_noise/worker_status.json",
+        "sha256": "dfac7149fdcf6723294f9aec809f3fed8e17d8988db56808f20d6eff716d2f07"
+      }
+    },
+    {
+      "job": "controlnet-20261013-20261112--acc_noise",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/controlnet-20261013-20261112--acc_noise/artifacts/pass.json",
+        "sha256": "b3a39b1559138d38c29d402028853b9b9cb33c1c288bd4cdef2a818ec0c9d4f6"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/controlnet-20261013-20261112--acc_noise/worker_status.json",
+        "sha256": "9f606431cf1d7e276fa3f6b82fa895659a655655a216eb81fa51842e91aa457f"
+      }
+    },
+    {
+      "job": "absolute-20261013-20261112--mount_rotation",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/absolute-20261013-20261112--mount_rotation/artifacts/pass.json",
+        "sha256": "7cb1d71017db851e0b6ce8e32e469fc718326ac609032080f04981edc252e172"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/absolute-20261013-20261112--mount_rotation/worker_status.json",
+        "sha256": "35e7ea35f47c0b90bce1a44220139bfe0b5cd6aad0453714ff5cdca11ffde558"
+      }
+    },
+    {
+      "job": "controlnet-20261013-20261112--mount_rotation",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/controlnet-20261013-20261112--mount_rotation/artifacts/pass.json",
+        "sha256": "233bf222e5bcb02dd10a0123c4a47b0792392140225dce20ed348809d63c3c4a"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/controlnet-20261013-20261112--mount_rotation/worker_status.json",
+        "sha256": "99b704fc5532e2791acf3d6f0dbb4d0ba2455922fc45fd2dd9a495ea1722c37c"
+      }
+    },
+    {
+      "job": "absolute-20261013-20261112--middle_gap",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/absolute-20261013-20261112--middle_gap/artifacts/pass.json",
+        "sha256": "ccfb1e3232255bd469071208f7aebed56c645c3494f62028a65e781cdaa40914"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/absolute-20261013-20261112--middle_gap/worker_status.json",
+        "sha256": "cb8c70cfce48a68aaf988eede46b3abc06852cb35fa268bf43f7d967d1d137e5"
+      }
+    },
+    {
+      "job": "controlnet-20261013-20261112--middle_gap",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/controlnet-20261013-20261112--middle_gap/artifacts/pass.json",
+        "sha256": "f86703520860cc99b86a53dbe6ece35060379720b2a89810ff7a0fe54b212ec6"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/controlnet-20261013-20261112--middle_gap/worker_status.json",
+        "sha256": "591e5b491ec6d2a848a40f04921f0bfbb816b97c6f07c1fd5528da3ebdb4a1cd"
+      }
+    },
+    {
+      "job": "absolute-20261014-20261112--acc_noise",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/absolute-20261014-20261112--acc_noise/artifacts/pass.json",
+        "sha256": "2ba5451221fa4d942436ae66eb36195da19fbfbb8cd09beb842ed1e3c23f091d"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/absolute-20261014-20261112--acc_noise/worker_status.json",
+        "sha256": "9f2c38ffbb6a17fa2670082e9ec7c27103b13adaf42e8cdb65db346daa6bbaff"
+      }
+    },
+    {
+      "job": "controlnet-20261014-20261112--acc_noise",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/controlnet-20261014-20261112--acc_noise/artifacts/pass.json",
+        "sha256": "b7bba5c07467a132d9155075b1c6723c7b766042aebda28c6a8769772da36297"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/controlnet-20261014-20261112--acc_noise/worker_status.json",
+        "sha256": "dc2b157b436f7f833a2685f6563cdc474452791b428b53e089751547102c6d98"
+      }
+    },
+    {
+      "job": "absolute-20261014-20261112--mount_rotation",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/absolute-20261014-20261112--mount_rotation/artifacts/pass.json",
+        "sha256": "fd72ab792faaba26f700829fe9f00187b7b1541b935fd6f5b36d33f769d41aed"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/absolute-20261014-20261112--mount_rotation/worker_status.json",
+        "sha256": "fda2d14d20fd89e3b8497d7c2fe370ef2020547e2f281266adad5f15f4920bcf"
+      }
+    },
+    {
+      "job": "controlnet-20261014-20261112--mount_rotation",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/controlnet-20261014-20261112--mount_rotation/artifacts/pass.json",
+        "sha256": "93e4902a545eaee8e1a5c64537c2244f409e5080ae5ee7f77a07574221f442b5"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/controlnet-20261014-20261112--mount_rotation/worker_status.json",
+        "sha256": "e9b9e007b7affbd29c3babed0b8ee766d7e9a4ca301697f5a4164787d8140160"
+      }
+    },
+    {
+      "job": "absolute-20261014-20261112--middle_gap",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/absolute-20261014-20261112--middle_gap/artifacts/pass.json",
+        "sha256": "0b0c1c55bad068d6cd588365b6ba77026a15aa8c5f8eb082fe9c030b5c580728"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_authorized_20261020_v1/absolute-20261014-20261112--middle_gap/worker_status.json",
+        "sha256": "6c4b1a3de36dc9ccbc30010d3ea1b1e47e31e9f7f810e1773baf2e0515df37a7"
+      }
+    },
+    {
+      "job": "controlnet-20261014-20261112--middle_gap",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/controlnet-20261014-20261112--middle_gap/artifacts/pass.json",
+        "sha256": "db03a0617f7272a216adf6ae8fd216cd7ee104a1d9480114a1e96104ca74747d"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/controlnet-20261014-20261112--middle_gap/worker_status.json",
+        "sha256": "6bb944690fe662828aa25f6673b6c2fc7d1957fd34f80616ace92dcba7a1322f"
+      }
+    },
+    {
+      "job": "absolute-20261012-20261113--acc_noise",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/absolute-20261012-20261113--acc_noise/artifacts/pass.json",
+        "sha256": "3bd65902949dce2466a4ff021744a81e94b4318ce5f9d3e3eb8591064f6a96b7"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/absolute-20261012-20261113--acc_noise/worker_status.json",
+        "sha256": "8103df7ed5e2f0a9c41b49fdb101b42683b696168904b36ef3498e0b9e00dd99"
+      }
+    },
+    {
+      "job": "controlnet-20261012-20261113--acc_noise",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/controlnet-20261012-20261113--acc_noise/artifacts/pass.json",
+        "sha256": "07dde324573f0bac19824d1f6a9398789003e25535f5a9acd4e4ddf8f8c5b474"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/controlnet-20261012-20261113--acc_noise/worker_status.json",
+        "sha256": "2bd8ac503387d06ad8ac6ff4c023f7a1d9e89f0869c66f34877ab504182b9c66"
+      }
+    },
+    {
+      "job": "absolute-20261012-20261113--mount_rotation",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/absolute-20261012-20261113--mount_rotation/artifacts/pass.json",
+        "sha256": "77fa4d9ae2d06fc965c247cbe4fb66daba5ec4a86a2f1582bd07d927a87b3262"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/absolute-20261012-20261113--mount_rotation/worker_status.json",
+        "sha256": "fc0ccd43256268b8519dc3f5aa1be34162a5b2914ac3a6c6bed7cc7bdb5d64dd"
+      }
+    },
+    {
+      "job": "controlnet-20261012-20261113--mount_rotation",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/controlnet-20261012-20261113--mount_rotation/artifacts/pass.json",
+        "sha256": "bc30c0bb3ccf8f280eb0e973ae90428a64676b50df55de125de53c8634563ff4"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/controlnet-20261012-20261113--mount_rotation/worker_status.json",
+        "sha256": "eb6862277de6ac334bb350f520b0f7e623a6491fb3d4349f1ad8e2ccf6cb7d0c"
+      }
+    },
+    {
+      "job": "absolute-20261012-20261113--middle_gap",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/absolute-20261012-20261113--middle_gap/artifacts/pass.json",
+        "sha256": "1a14b97cddd5a44900a8cff15cbe4842d614c436ed83c488cc2e8968f3b0b670"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/absolute-20261012-20261113--middle_gap/worker_status.json",
+        "sha256": "26e6b319b3a832f160923694b1c32453a0424689ff3a42bfcf5e297c7c15fb68"
+      }
+    },
+    {
+      "job": "controlnet-20261012-20261113--middle_gap",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/controlnet-20261012-20261113--middle_gap/artifacts/pass.json",
+        "sha256": "655f6da7f3b6a3e91a1c1b57f3a4abedf451b704f5ad168b4840c6cedcad34bd"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/controlnet-20261012-20261113--middle_gap/worker_status.json",
+        "sha256": "8f0a0bbde680dfcd7154d4acfceb23c64d9b865cb28e408955b4c062163babc7"
+      }
+    },
+    {
+      "job": "absolute-20261013-20261113--acc_noise",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/absolute-20261013-20261113--acc_noise/artifacts/pass.json",
+        "sha256": "f80f4511fd609bfef3492f55d3f85981785c69b817d1114b7bfea92fb3e98eb9"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/absolute-20261013-20261113--acc_noise/worker_status.json",
+        "sha256": "70e6600d4ac46cf9f02fbfdc006f6dcb2d8a113d066b8a268bd2e84e5bb1f5e2"
+      }
+    },
+    {
+      "job": "controlnet-20261013-20261113--acc_noise",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/controlnet-20261013-20261113--acc_noise/artifacts/pass.json",
+        "sha256": "06fd1a7748b956bedae764a65460d9144ef32a6550cc3f208d7aa0e52f783d72"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/controlnet-20261013-20261113--acc_noise/worker_status.json",
+        "sha256": "9d9a271fbb30e460b95c16cedbbb25b4a4526904589d3096e211814624885cb1"
+      }
+    },
+    {
+      "job": "absolute-20261013-20261113--mount_rotation",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/absolute-20261013-20261113--mount_rotation/artifacts/pass.json",
+        "sha256": "af30574c5d657f3018ec24e5752fa5c9af405bd7ab2ca2fc0f2b0315926a468e"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/absolute-20261013-20261113--mount_rotation/worker_status.json",
+        "sha256": "f8459417e152b55f59712f1d11d115ac02cc8fe5ac8d276f3a63a2a2969cc4f4"
+      }
+    },
+    {
+      "job": "controlnet-20261013-20261113--mount_rotation",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/controlnet-20261013-20261113--mount_rotation/artifacts/pass.json",
+        "sha256": "8c88091f7b5e3bfbf403add6c6a71ea2d4e049a7d8b449b5bf885a6e8ddf3f2f"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/controlnet-20261013-20261113--mount_rotation/worker_status.json",
+        "sha256": "3d960279c5d480f321b154bd8672db088f38e9678ed190d7dccf499ffbadaec0"
+      }
+    },
+    {
+      "job": "absolute-20261013-20261113--middle_gap",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/absolute-20261013-20261113--middle_gap/artifacts/pass.json",
+        "sha256": "73cfcdeaaa728c02545b7e1ce8a2c44f18e5e5766691c6166a3f2807fc21b8ac"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/absolute-20261013-20261113--middle_gap/worker_status.json",
+        "sha256": "7274fa9b8673cf4806d1f27c9adf43d6498f328791ff86f3cbf2e8fc75847656"
+      }
+    },
+    {
+      "job": "controlnet-20261013-20261113--middle_gap",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/controlnet-20261013-20261113--middle_gap/artifacts/pass.json",
+        "sha256": "00ac213512fcbbe626622d045f485cd874ef96239cf315d3fb381e61fbf6ccd9"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/controlnet-20261013-20261113--middle_gap/worker_status.json",
+        "sha256": "f85b9d2249b18b7208f2e86249786a3ece4fcbd7482a4d0b4f8c31d913db78ff"
+      }
+    },
+    {
+      "job": "absolute-20261014-20261113--acc_noise",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/absolute-20261014-20261113--acc_noise/artifacts/pass.json",
+        "sha256": "0865ab6d7fab444ae336f8d9f97c5f33735fcf1ed680c5e89db0e72a2f6cb118"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/absolute-20261014-20261113--acc_noise/worker_status.json",
+        "sha256": "a84822cf654d1371efcf65b98c9846126f2b35862e910f56f1a7fe5f716808ad"
+      }
+    },
+    {
+      "job": "controlnet-20261014-20261113--acc_noise",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/controlnet-20261014-20261113--acc_noise/artifacts/pass.json",
+        "sha256": "16fb0e9c498ae896e4cbf6340fe0f9f2c52a09cd5e4de18118fef494e2e2771d"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/controlnet-20261014-20261113--acc_noise/worker_status.json",
+        "sha256": "4e916c730bc5ed54e52ebc8ff346372cb8957d8c54bb9e73cfc8d588e27ea7a2"
+      }
+    },
+    {
+      "job": "absolute-20261014-20261113--mount_rotation",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/absolute-20261014-20261113--mount_rotation/artifacts/pass.json",
+        "sha256": "7c4b32af5655d92b8e47b40a8a34925746e3150c98d2db5b16bbecffbab125e2"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/absolute-20261014-20261113--mount_rotation/worker_status.json",
+        "sha256": "586bab09cf473c9b2a274577d1c2224f94a7692aa6ab1677a3a045a42dcf64ec"
+      }
+    },
+    {
+      "job": "controlnet-20261014-20261113--mount_rotation",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/controlnet-20261014-20261113--mount_rotation/artifacts/pass.json",
+        "sha256": "33b918c38ff44592539ed4a1a431826651314d746538c3df0e52e973feccf65f"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/controlnet-20261014-20261113--mount_rotation/worker_status.json",
+        "sha256": "14f3404d63e43fdcb673e938211c91290f750660e3cb67496706867bffaf17a4"
+      }
+    },
+    {
+      "job": "absolute-20261014-20261113--middle_gap",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/absolute-20261014-20261113--middle_gap/artifacts/pass.json",
+        "sha256": "70949698371086ea397dcfc29ffcaf638622282459f37647bd8f3622f78c6346"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v2/absolute-20261014-20261113--middle_gap/worker_status.json",
+        "sha256": "77db23ce38a0f270ad784853d7ed59d9ccd2f5b8ab171c955444d42b10572851"
+      }
+    },
+    {
+      "job": "controlnet-20261014-20261113--middle_gap",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v3/controlnet-20261014-20261113--middle_gap/artifacts/pass.json",
+        "sha256": "55d8d0c9aa67dcfd28c718b70c2aed0f8aeb3f81a09a7b054d747aeabf46c126"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v3/controlnet-20261014-20261113--middle_gap/worker_status.json",
+        "sha256": "03b4eedb5e1dd33a35ce118fe390c267da3eee74f7cf310e4d5d004d9a880c40"
+      }
+    },
+    {
+      "job": "absolute-20261012-20261114--acc_noise",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v4/absolute-20261012-20261114--acc_noise/artifacts/pass.json",
+        "sha256": "19e0b7c52d7b6a0a4b5bf8b49c43882dc447b3300ed2886827427a539786bc6b"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v4/absolute-20261012-20261114--acc_noise/worker_status.json",
+        "sha256": "9a5299b8455b850bdf29619cdf2debe0ecf3c9d240170a853b0e3eacc4d57584"
+      }
+    },
+    {
+      "job": "controlnet-20261012-20261114--acc_noise",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v4/controlnet-20261012-20261114--acc_noise/artifacts/pass.json",
+        "sha256": "c15ac52356041760801388dc1110adbce3649c1fb3c616204d3fa2a77a7f6563"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v4/controlnet-20261012-20261114--acc_noise/worker_status.json",
+        "sha256": "52af16ed91197c89d1a6f573d2318a7f7f0ca0918a1e1330d2ed1334c770f87e"
+      }
+    },
+    {
+      "job": "absolute-20261012-20261114--mount_rotation",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v4/absolute-20261012-20261114--mount_rotation/artifacts/pass.json",
+        "sha256": "f0c382c4acb732e905c1232f63201a03922dfcd173e0cdaede44a8537a7beecd"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v4/absolute-20261012-20261114--mount_rotation/worker_status.json",
+        "sha256": "1e32e1ce54e04a698128a4d864e66b1712ee606734097a0e9ae27231b7ff6fc6"
+      }
+    },
+    {
+      "job": "controlnet-20261012-20261114--mount_rotation",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v4/controlnet-20261012-20261114--mount_rotation/artifacts/pass.json",
+        "sha256": "a8b878eec3f23067bbd12f4c8876786de0da2446ec3db0df0eee32ef6bbe3e0e"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v4/controlnet-20261012-20261114--mount_rotation/worker_status.json",
+        "sha256": "c3981a778b9b5ab332eabadbddf5750b163705ea3529e23cdd20b0d65fbde9e5"
+      }
+    },
+    {
+      "job": "absolute-20261012-20261114--middle_gap",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v4/absolute-20261012-20261114--middle_gap/artifacts/pass.json",
+        "sha256": "ab5903279cc78e3cef455189287693497c509097d6af97d239289b7b1a3bf992"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v4/absolute-20261012-20261114--middle_gap/worker_status.json",
+        "sha256": "4e4f8baf39cac6c6913242990b9b419d71e16c8c857f7575cedf1c6dea000526"
+      }
+    },
+    {
+      "job": "controlnet-20261012-20261114--middle_gap",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v4/controlnet-20261012-20261114--middle_gap/artifacts/pass.json",
+        "sha256": "965967eca29cfd85ca804f4fa9870f74dbcc39a607d2f17ec4a8558e449e467a"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v4/controlnet-20261012-20261114--middle_gap/worker_status.json",
+        "sha256": "b2d9dec75c6039e29e6aed49c30b4db32c5d7406d8d575c5151b3e5b11c3e6a8"
+      }
+    },
+    {
+      "job": "absolute-20261013-20261114--acc_noise",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v4/absolute-20261013-20261114--acc_noise/artifacts/pass.json",
+        "sha256": "dcf0d84254026c8cf988a83faf25943fb3884bfd01a6b66943951c0831db4ae1"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v4/absolute-20261013-20261114--acc_noise/worker_status.json",
+        "sha256": "6515214baa58df11bfbcad2c894869cc36afa86bf531a2a79e3df4431853344b"
+      }
+    },
+    {
+      "job": "controlnet-20261013-20261114--acc_noise",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v4/controlnet-20261013-20261114--acc_noise/artifacts/pass.json",
+        "sha256": "dbbd8f975621414376be82f81c49f8855d997c165899196ad1711caf1fa8098f"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v4/controlnet-20261013-20261114--acc_noise/worker_status.json",
+        "sha256": "b04b9e7000f898841568e7056dfc0c871f387c419c832de1211512bc7405ab11"
+      }
+    },
+    {
+      "job": "absolute-20261013-20261114--mount_rotation",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v4/absolute-20261013-20261114--mount_rotation/artifacts/pass.json",
+        "sha256": "31fd6f9e28a17d7ea135c873849e1c693b503c84a3a2a2f1473f93408ec4e684"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v4/absolute-20261013-20261114--mount_rotation/worker_status.json",
+        "sha256": "76e005e74652e89da881a618a74848c6a1160f2e434b2999f1bc42d44da78695"
+      }
+    },
+    {
+      "job": "controlnet-20261013-20261114--mount_rotation",
+      "result": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v4/controlnet-20261013-20261114--mount_rotation/artifacts/pass.json",
+        "sha256": "b5716403f3d06f8dc6e7f8f2c67ebd9fb3af40ee0a3468dd0a901d89ef7d6ce0"
+      },
+      "state": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/method/publication_robustness_recovery_authorized_20261021_v4/controlnet-20261013-20261114--mount_rotation/worker_status.json",
+        "sha256": "d490d30875553d225bca2f3369a2e3cae799badff50c17dbed6b3a0d89d77651"
+      }
+    }
+  ],
+  "free_bytes": 74041786368,
+  "observed_group_allocations_bytes": [
+    59035648,
+    59047936,
+    59035648,
+    59052032,
+    59052032,
+    59047936,
+    59027456,
+    59027456,
+    59027456,
+    59019264
+  ],
+  "per_job_output_bound_bytes": 118112256,
+  "remaining_output_bound_bytes": 944898048,
+  "additional_delivery_reserve_bytes": 536870912,
+  "minimum_disk_reserve_bytes": 8589934592,
+  "required_start_free_bytes": 10071703552,
+  "failure": "Previousv4 stopped between complete jobs at the unchanged storage reserve. User has freed disk capacity; preserve all previous failures and use the same scientific configuration.",
+  "training_updates": 0,
+  "model_generations": 0
+}

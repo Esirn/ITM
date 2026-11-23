@@ -1,0 +1,2888 @@
+{
+  "status": "passed",
+  "rows": [
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "000382",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.38219072767796425,
+      "projected_control_RMS": 0.13755332002665144,
+      "projected_control_max_abs": 0.7032516002655029
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "000382",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3843282318554808,
+      "projected_control_RMS": 0.13930553538484203,
+      "projected_control_max_abs": 0.7105536460876465
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "000382",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.38347323147755535,
+      "projected_control_RMS": 0.1385641492492515,
+      "projected_control_max_abs": 0.7051124572753906
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "000382",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "000897",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3977499223221452,
+      "projected_control_RMS": 0.11109896524397,
+      "projected_control_max_abs": 0.822907567024231
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "000897",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3408916779424479,
+      "projected_control_RMS": 0.10599424261510267,
+      "projected_control_max_abs": 0.5906662940979004
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "000897",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3848042213704393,
+      "projected_control_RMS": 0.10580317420614391,
+      "projected_control_max_abs": 0.6743118166923523
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "000897",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "003839",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.39193941834744084,
+      "projected_control_RMS": 0.14471023430786964,
+      "projected_control_max_abs": 0.804956316947937
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "003839",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.40033368864879926,
+      "projected_control_RMS": 0.14968212896574465,
+      "projected_control_max_abs": 0.8094274997711182
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "003839",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.4009073675320534,
+      "projected_control_RMS": 0.14887371780507586,
+      "projected_control_max_abs": 0.8127691745758057
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "003839",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "005212",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3943595952003722,
+      "projected_control_RMS": 0.14516651982260828,
+      "projected_control_max_abs": 0.7755348682403564
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "005212",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.39566349276344215,
+      "projected_control_RMS": 0.14577285669440687,
+      "projected_control_max_abs": 0.7729517221450806
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "005212",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.39536525489735547,
+      "projected_control_RMS": 0.14597336091041452,
+      "projected_control_max_abs": 0.7756743431091309
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "005212",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "006142",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.40111730836831017,
+      "projected_control_RMS": 0.09193927391845019,
+      "projected_control_max_abs": 0.6278347373008728
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "006142",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.351360551624936,
+      "projected_control_RMS": 0.11598158495892838,
+      "projected_control_max_abs": 0.6263478994369507
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "006142",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.39430679025885007,
+      "projected_control_RMS": 0.093699482115892,
+      "projected_control_max_abs": 0.6586962938308716
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "006142",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "007645",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.40296440152310276,
+      "projected_control_RMS": 0.1480356540706314,
+      "projected_control_max_abs": 0.8029517531394958
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "007645",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.39840992539757136,
+      "projected_control_RMS": 0.14675937409319154,
+      "projected_control_max_abs": 0.8003013730049133
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "007645",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.4022987224665521,
+      "projected_control_RMS": 0.14780862227069788,
+      "projected_control_max_abs": 0.8045154809951782
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "007645",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "007770",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3936007344421605,
+      "projected_control_RMS": 0.14469863018961227,
+      "projected_control_max_abs": 0.8040950894355774
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "007770",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.39595178532053876,
+      "projected_control_RMS": 0.14667556873090928,
+      "projected_control_max_abs": 0.8009005784988403
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "007770",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3950306181638254,
+      "projected_control_RMS": 0.14588175403935585,
+      "projected_control_max_abs": 0.8038743138313293
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "007770",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "008496",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.39506871412601346,
+      "projected_control_RMS": 0.14392663967611535,
+      "projected_control_max_abs": 0.7696086168289185
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "008496",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3941313071134674,
+      "projected_control_RMS": 0.14363384731489018,
+      "projected_control_max_abs": 0.7686195373535156
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "008496",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3953317615129018,
+      "projected_control_RMS": 0.14413565998962866,
+      "projected_control_max_abs": 0.7740771770477295
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "008496",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "008859",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.4105345153457036,
+      "projected_control_RMS": 0.11351166208015503,
+      "projected_control_max_abs": 0.7892600297927856
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "008859",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3580359492686988,
+      "projected_control_RMS": 0.11751557449260033,
+      "projected_control_max_abs": 0.5900297164916992
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "008859",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.39545553369867326,
+      "projected_control_RMS": 0.10860275733959317,
+      "projected_control_max_abs": 0.7839294672012329
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "008859",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "010165",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.39302936529563426,
+      "projected_control_RMS": 0.14517743716671958,
+      "projected_control_max_abs": 0.7220087051391602
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "010165",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.38929953521885374,
+      "projected_control_RMS": 0.1428467379410749,
+      "projected_control_max_abs": 0.7252046465873718
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "010165",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.39318567891389883,
+      "projected_control_RMS": 0.14571502439276526,
+      "projected_control_max_abs": 0.7372006177902222
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "010165",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "011698",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3866457103456135,
+      "projected_control_RMS": 0.13892191751605357,
+      "projected_control_max_abs": 0.7618775367736816
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "011698",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3902587965399802,
+      "projected_control_RMS": 0.14076199920376387,
+      "projected_control_max_abs": 0.7683740854263306
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "011698",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.38820180206433924,
+      "projected_control_RMS": 0.14016634931977248,
+      "projected_control_max_abs": 0.7691645622253418
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "011698",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "012420",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.41007199529479765,
+      "projected_control_RMS": 0.12034004002707559,
+      "projected_control_max_abs": 0.8182910680770874
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "012420",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.33726081749337267,
+      "projected_control_RMS": 0.11549167253330837,
+      "projected_control_max_abs": 0.6161589622497559
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "012420",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.4024584799413102,
+      "projected_control_RMS": 0.11767619496167799,
+      "projected_control_max_abs": 0.838364839553833
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261012,
+      "motion_id": "012420",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "000382",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3607555928517365,
+      "projected_control_RMS": 0.13128339391592367,
+      "projected_control_max_abs": 0.6944668292999268
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "000382",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3590830998480824,
+      "projected_control_RMS": 0.13180221393469804,
+      "projected_control_max_abs": 0.694192111492157
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "000382",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3606369783759366,
+      "projected_control_RMS": 0.1312401042813787,
+      "projected_control_max_abs": 0.695523738861084
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "000382",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "000897",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.43651902273207666,
+      "projected_control_RMS": 0.11981242485056863,
+      "projected_control_max_abs": 0.895782470703125
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "000897",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3613909041349647,
+      "projected_control_RMS": 0.10358379434219299,
+      "projected_control_max_abs": 0.572473406791687
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "000897",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.4259039246284945,
+      "projected_control_RMS": 0.11429210127020488,
+      "projected_control_max_abs": 0.7757980823516846
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "000897",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "003839",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.38340133151512323,
+      "projected_control_RMS": 0.14635217787154134,
+      "projected_control_max_abs": 0.7684035301208496
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "003839",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3847055096004992,
+      "projected_control_RMS": 0.14710802764751946,
+      "projected_control_max_abs": 0.761327862739563
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "003839",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3841516666513055,
+      "projected_control_RMS": 0.14673398915143085,
+      "projected_control_max_abs": 0.7655313014984131
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "003839",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "005212",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.369968251849139,
+      "projected_control_RMS": 0.1384868320881147,
+      "projected_control_max_abs": 0.7231224775314331
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "005212",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.37068597020244515,
+      "projected_control_RMS": 0.13893470439852912,
+      "projected_control_max_abs": 0.7159632444381714
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "005212",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.370188430274025,
+      "projected_control_RMS": 0.13882846346479086,
+      "projected_control_max_abs": 0.7182843089103699
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "005212",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "006142",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.4761935672849764,
+      "projected_control_RMS": 0.12017360513044546,
+      "projected_control_max_abs": 0.885570764541626
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "006142",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.36278085041892205,
+      "projected_control_RMS": 0.11131088710122784,
+      "projected_control_max_abs": 0.606906533241272
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "006142",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.4758913259740835,
+      "projected_control_RMS": 0.1193729462591058,
+      "projected_control_max_abs": 0.8220987319946289
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "006142",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "007645",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3907365353909314,
+      "projected_control_RMS": 0.14821265947033552,
+      "projected_control_max_abs": 0.7623960971832275
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "007645",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3876569563541066,
+      "projected_control_RMS": 0.14714449151625275,
+      "projected_control_max_abs": 0.7581514120101929
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "007645",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3906481400724159,
+      "projected_control_RMS": 0.14817688503125553,
+      "projected_control_max_abs": 0.7558149695396423
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "007645",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "007770",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.386842515661054,
+      "projected_control_RMS": 0.145407029904774,
+      "projected_control_max_abs": 0.7469136118888855
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "007770",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3880649229736049,
+      "projected_control_RMS": 0.14653643627733182,
+      "projected_control_max_abs": 0.7543860673904419
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "007770",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3874405409998315,
+      "projected_control_RMS": 0.14563340048397996,
+      "projected_control_max_abs": 0.7524124979972839
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "007770",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "008496",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.37352652004436226,
+      "projected_control_RMS": 0.13953870549220657,
+      "projected_control_max_abs": 0.7352064847946167
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "008496",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.37079105823184005,
+      "projected_control_RMS": 0.13817156400690705,
+      "projected_control_max_abs": 0.7327136993408203
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "008496",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.37294057613251846,
+      "projected_control_RMS": 0.13902004455266906,
+      "projected_control_max_abs": 0.7333433628082275
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "008496",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "008859",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.4315215307374587,
+      "projected_control_RMS": 0.11774292710188299,
+      "projected_control_max_abs": 0.9039633274078369
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "008859",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.36059179106060263,
+      "projected_control_RMS": 0.11214611348931629,
+      "projected_control_max_abs": 0.587358295917511
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "008859",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.4177380111373455,
+      "projected_control_RMS": 0.11129743523025573,
+      "projected_control_max_abs": 0.7559939622879028
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "008859",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "010165",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.37123504641488625,
+      "projected_control_RMS": 0.13825051356132628,
+      "projected_control_max_abs": 0.7088595032691956
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "010165",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3647410973532583,
+      "projected_control_RMS": 0.1351726129279805,
+      "projected_control_max_abs": 0.6940375566482544
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "010165",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.36982038677597234,
+      "projected_control_RMS": 0.13723278412601767,
+      "projected_control_max_abs": 0.7041575908660889
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "010165",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "011698",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.38647632645925173,
+      "projected_control_RMS": 0.14313469791241187,
+      "projected_control_max_abs": 0.752914309501648
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "011698",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.38574439010805556,
+      "projected_control_RMS": 0.1436641024883919,
+      "projected_control_max_abs": 0.7472417950630188
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "011698",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3856864384280608,
+      "projected_control_RMS": 0.1427708614562476,
+      "projected_control_max_abs": 0.7443090677261353
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "011698",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "012420",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.4093420817735727,
+      "projected_control_RMS": 0.12490177484966862,
+      "projected_control_max_abs": 0.8345798254013062
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "012420",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3331560826279527,
+      "projected_control_RMS": 0.11031920052013618,
+      "projected_control_max_abs": 0.6114779710769653
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "012420",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3991402189082744,
+      "projected_control_RMS": 0.12054713657042457,
+      "projected_control_max_abs": 0.7908134460449219
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261013,
+      "motion_id": "012420",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "000382",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.34867706997573267,
+      "projected_control_RMS": 0.11067468414897812,
+      "projected_control_max_abs": 0.5802116394042969
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "000382",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.34725011469669625,
+      "projected_control_RMS": 0.11140552347083592,
+      "projected_control_max_abs": 0.5384894013404846
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "000382",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.34914360005900497,
+      "projected_control_RMS": 0.11113341714293372,
+      "projected_control_max_abs": 0.5386006832122803
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "000382",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "000897",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3970172719912339,
+      "projected_control_RMS": 0.10328538704833687,
+      "projected_control_max_abs": 0.701429009437561
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "000897",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.33198094807965495,
+      "projected_control_RMS": 0.09150918997361335,
+      "projected_control_max_abs": 0.5245543718338013
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "000897",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3825908917293483,
+      "projected_control_RMS": 0.09922733802421854,
+      "projected_control_max_abs": 0.6601263880729675
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "000897",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "003839",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.35983156022534407,
+      "projected_control_RMS": 0.11910863924403096,
+      "projected_control_max_abs": 0.6442202925682068
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "003839",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.36206693177076077,
+      "projected_control_RMS": 0.12084357575274213,
+      "projected_control_max_abs": 0.5738073587417603
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "003839",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3597832862926732,
+      "projected_control_RMS": 0.11977541795931491,
+      "projected_control_max_abs": 0.5733184814453125
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "003839",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "005212",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3515742754976946,
+      "projected_control_RMS": 0.11464192071963163,
+      "projected_control_max_abs": 0.5627430081367493
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "005212",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.35245691875202273,
+      "projected_control_RMS": 0.11555545491790772,
+      "projected_control_max_abs": 0.561289370059967
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "005212",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.35213359867875305,
+      "projected_control_RMS": 0.11530285704281876,
+      "projected_control_max_abs": 0.5582805275917053
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "005212",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "006142",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.4155921644559222,
+      "projected_control_RMS": 0.10901693996264933,
+      "projected_control_max_abs": 0.6658222675323486
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "006142",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.33412648779063325,
+      "projected_control_RMS": 0.09554778088857448,
+      "projected_control_max_abs": 0.5296609401702881
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "006142",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.4041413783928265,
+      "projected_control_RMS": 0.10542038936831584,
+      "projected_control_max_abs": 0.6128599643707275
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "006142",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "007645",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.35697728076694946,
+      "projected_control_RMS": 0.11984266078228033,
+      "projected_control_max_abs": 0.6416763067245483
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "007645",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3561979753631175,
+      "projected_control_RMS": 0.11903643978319026,
+      "projected_control_max_abs": 0.5854260325431824
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "007645",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3563963786039378,
+      "projected_control_RMS": 0.11962006960490404,
+      "projected_control_max_abs": 0.5855851173400879
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "007645",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "007770",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.35728687042652224,
+      "projected_control_RMS": 0.11686578547808106,
+      "projected_control_max_abs": 0.5825674533843994
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "007770",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.35896757963302944,
+      "projected_control_RMS": 0.11915806131363642,
+      "projected_control_max_abs": 0.5887073278427124
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "007770",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3580355452571511,
+      "projected_control_RMS": 0.11774971900616628,
+      "projected_control_max_abs": 0.5877398252487183
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "007770",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "008496",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.35422075941330194,
+      "projected_control_RMS": 0.11529423141131208,
+      "projected_control_max_abs": 0.5572851300239563
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "008496",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.35634014037888456,
+      "projected_control_RMS": 0.11551421551708933,
+      "projected_control_max_abs": 0.5446486473083496
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "008496",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.35452339265999794,
+      "projected_control_RMS": 0.115595527792033,
+      "projected_control_max_abs": 0.5492086410522461
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "008496",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "008859",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.42224777758359683,
+      "projected_control_RMS": 0.11603583504076098,
+      "projected_control_max_abs": 0.9662643671035767
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "008859",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3505884596839565,
+      "projected_control_RMS": 0.1041508727609548,
+      "projected_control_max_abs": 0.5348959565162659
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "008859",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.4048754834573457,
+      "projected_control_RMS": 0.10996050582853975,
+      "projected_control_max_abs": 0.9026764631271362
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "008859",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "010165",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3482086728207838,
+      "projected_control_RMS": 0.11334511646266766,
+      "projected_control_max_abs": 0.5658617615699768
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "010165",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.34944319719916095,
+      "projected_control_RMS": 0.11309517754918154,
+      "projected_control_max_abs": 0.5334302186965942
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "010165",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.34880317917854303,
+      "projected_control_RMS": 0.11393696632682089,
+      "projected_control_max_abs": 0.5381143093109131
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "010165",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "011698",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.35422593438088346,
+      "projected_control_RMS": 0.11495362729308815,
+      "projected_control_max_abs": 0.59303218126297
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "011698",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3572300006885921,
+      "projected_control_RMS": 0.11709776295798902,
+      "projected_control_max_abs": 0.5810186862945557
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "011698",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3561272837258777,
+      "projected_control_RMS": 0.11635299543862915,
+      "projected_control_max_abs": 0.5834354162216187
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "011698",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "012420",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.396371312561562,
+      "projected_control_RMS": 0.11379758248670097,
+      "projected_control_max_abs": 0.8661734461784363
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "012420",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3231138776341491,
+      "projected_control_RMS": 0.09748125509938746,
+      "projected_control_max_abs": 0.5147221088409424
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "012420",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.3867779454909665,
+      "projected_control_RMS": 0.1106472776399286,
+      "projected_control_max_abs": 0.8185867071151733
+    },
+    {
+      "arm": "absolute",
+      "training_seed": 20261014,
+      "motion_id": "012420",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "000382",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.013964158716988206,
+      "projected_control_RMS": 0.007660577305250014,
+      "projected_control_max_abs": 0.06769448518753052
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "000382",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "000382",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.006181019757947,
+      "projected_control_RMS": 0.002446563994152527,
+      "projected_control_max_abs": 0.04291475936770439
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "000382",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "000897",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.15366164747674244,
+      "projected_control_RMS": 0.06891504835906731,
+      "projected_control_max_abs": 0.593302845954895
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "000897",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "000897",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.14254589399621026,
+      "projected_control_RMS": 0.06286445900546268,
+      "projected_control_max_abs": 0.6592578291893005
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "000897",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "003839",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.07385051243735032,
+      "projected_control_RMS": 0.0553436678686063,
+      "projected_control_max_abs": 0.26582443714141846
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "003839",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "003839",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.014771380782761087,
+      "projected_control_RMS": 0.004687191353182125,
+      "projected_control_max_abs": 0.02780560590326786
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "003839",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "005212",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.02286212249847555,
+      "projected_control_RMS": 0.015253338672843684,
+      "projected_control_max_abs": 0.09128586947917938
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "005212",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "005212",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.007071593473514924,
+      "projected_control_RMS": 0.002593467427623954,
+      "projected_control_max_abs": 0.022359488531947136
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "005212",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "006142",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.18383906597493593,
+      "projected_control_RMS": 0.0848907306501038,
+      "projected_control_max_abs": 0.851190447807312
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "006142",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "006142",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.17547365162452674,
+      "projected_control_RMS": 0.07847173863754656,
+      "projected_control_max_abs": 0.9089565277099609
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "006142",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "007645",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.05563091662414189,
+      "projected_control_RMS": 0.04030019374934791,
+      "projected_control_max_abs": 0.2190954089164734
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "007645",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "007645",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.012939205108179396,
+      "projected_control_RMS": 0.003772815528073616,
+      "projected_control_max_abs": 0.01812759041786194
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "007645",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "007770",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.03757664771685855,
+      "projected_control_RMS": 0.026073588661847995,
+      "projected_control_max_abs": 0.13267797231674194
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "007770",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "007770",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.014648076083467779,
+      "projected_control_RMS": 0.004644532769249795,
+      "projected_control_max_abs": 0.026015879586338997
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "007770",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "008496",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.02080202384611751,
+      "projected_control_RMS": 0.013203572138552142,
+      "projected_control_max_abs": 0.08969468623399734
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "008496",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "008496",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.012003525961588175,
+      "projected_control_RMS": 0.004301790062347829,
+      "projected_control_max_abs": 0.03379068896174431
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "008496",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "008859",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.20327518722201848,
+      "projected_control_RMS": 0.10212298523550667,
+      "projected_control_max_abs": 0.7350426912307739
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "008859",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "008859",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.1608940936838698,
+      "projected_control_RMS": 0.06537406399910962,
+      "projected_control_max_abs": 0.6884731650352478
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "008859",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "010165",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.023647571391016226,
+      "projected_control_RMS": 0.011784894054023578,
+      "projected_control_max_abs": 0.08675231039524078
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "010165",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "010165",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.016651575221224776,
+      "projected_control_RMS": 0.0057178953839058,
+      "projected_control_max_abs": 0.06258286535739899
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "010165",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "011698",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.030629403225902328,
+      "projected_control_RMS": 0.02229984552714453,
+      "projected_control_max_abs": 0.11839215457439423
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "011698",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "011698",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.01050782269121461,
+      "projected_control_RMS": 0.00405119090670736,
+      "projected_control_max_abs": 0.05176888033747673
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "011698",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "012420",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.18260142479039618,
+      "projected_control_RMS": 0.09251063634708591,
+      "projected_control_max_abs": 0.8462924957275391
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "012420",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "012420",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.18017502052635848,
+      "projected_control_RMS": 0.09482687852650148,
+      "projected_control_max_abs": 0.8141486644744873
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261012,
+      "motion_id": "012420",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "000382",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.03377387779126242,
+      "projected_control_RMS": 0.022257103362945015,
+      "projected_control_max_abs": 0.12128156423568726
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "000382",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "000382",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.008346724146281206,
+      "projected_control_RMS": 0.0037931930164401104,
+      "projected_control_max_abs": 0.07025380432605743
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "000382",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "000897",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.1950349618803947,
+      "projected_control_RMS": 0.09737303643153432,
+      "projected_control_max_abs": 0.811192512512207
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "000897",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "000897",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.1768941890191282,
+      "projected_control_RMS": 0.07836295978985514,
+      "projected_control_max_abs": 0.8361380100250244
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "000897",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "003839",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.03313963795471293,
+      "projected_control_RMS": 0.02367345887808217,
+      "projected_control_max_abs": 0.1467406451702118
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "003839",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "003839",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.013569458520112154,
+      "projected_control_RMS": 0.0054809518399035,
+      "projected_control_max_abs": 0.03973909094929695
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "003839",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "005212",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.05705325310056779,
+      "projected_control_RMS": 0.041037657221179566,
+      "projected_control_max_abs": 0.1873011440038681
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "005212",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "005212",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.007909862304464488,
+      "projected_control_RMS": 0.003145485361456823,
+      "projected_control_max_abs": 0.0308340135961771
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "005212",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "006142",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.19173192561853963,
+      "projected_control_RMS": 0.09112551151397304,
+      "projected_control_max_abs": 0.6781270503997803
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "006142",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "006142",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.1852447652985454,
+      "projected_control_RMS": 0.08235509740228618,
+      "projected_control_max_abs": 0.6550127267837524
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "006142",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "007645",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.11746829981745262,
+      "projected_control_RMS": 0.088290575810754,
+      "projected_control_max_abs": 0.3791709542274475
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "007645",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "007645",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.012484005279400717,
+      "projected_control_RMS": 0.0053579030921761745,
+      "projected_control_max_abs": 0.02641383372247219
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "007645",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "007770",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.04926849648467357,
+      "projected_control_RMS": 0.03460008673304046,
+      "projected_control_max_abs": 0.14878341555595398
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "007770",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "007770",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.014234871402067084,
+      "projected_control_RMS": 0.004998394843057001,
+      "projected_control_max_abs": 0.024585964158177376
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "007770",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "008496",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.03935018435063249,
+      "projected_control_RMS": 0.03027622235706343,
+      "projected_control_max_abs": 0.14842316508293152
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "008496",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "008496",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.014449911100954716,
+      "projected_control_RMS": 0.007993011074077263,
+      "projected_control_max_abs": 0.04295793175697327
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "008496",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "008859",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.20598720437254078,
+      "projected_control_RMS": 0.11236203655908822,
+      "projected_control_max_abs": 0.8731446266174316
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "008859",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "008859",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.19196926295358033,
+      "projected_control_RMS": 0.09321466690090517,
+      "projected_control_max_abs": 0.8079233169555664
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "008859",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "010165",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.04207254005418566,
+      "projected_control_RMS": 0.02722915075360654,
+      "projected_control_max_abs": 0.1504848450422287
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "010165",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "010165",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.024458420503765392,
+      "projected_control_RMS": 0.011661349513693225,
+      "projected_control_max_abs": 0.09194346517324448
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "010165",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "011698",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.05824511710406667,
+      "projected_control_RMS": 0.04223344381060171,
+      "projected_control_max_abs": 0.1783393770456314
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "011698",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "011698",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.011003765641506156,
+      "projected_control_RMS": 0.004668889168710356,
+      "projected_control_max_abs": 0.05633164569735527
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "011698",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "012420",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.16148154550475016,
+      "projected_control_RMS": 0.0804886003293886,
+      "projected_control_max_abs": 0.7532092928886414
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "012420",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "012420",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.17050909190643374,
+      "projected_control_RMS": 0.08478121032161463,
+      "projected_control_max_abs": 0.7081182599067688
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261013,
+      "motion_id": "012420",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "000382",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.014135631880260664,
+      "projected_control_RMS": 0.007110734408810289,
+      "projected_control_max_abs": 0.06616802513599396
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "000382",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "000382",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.00796600397210108,
+      "projected_control_RMS": 0.0038248346444719364,
+      "projected_control_max_abs": 0.06635488569736481
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "000382",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "000897",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.17006380099423496,
+      "projected_control_RMS": 0.08170134305248608,
+      "projected_control_max_abs": 0.6878931522369385
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "000897",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "000897",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.15991528012299128,
+      "projected_control_RMS": 0.0692875936429013,
+      "projected_control_max_abs": 0.7169572710990906
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "000897",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "003839",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.058660940568943325,
+      "projected_control_RMS": 0.04336062338730992,
+      "projected_control_max_abs": 0.19993704557418823
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "003839",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "003839",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.013279862489180208,
+      "projected_control_RMS": 0.005108354516212983,
+      "projected_control_max_abs": 0.03486695513129234
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "003839",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "005212",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.02360036803000786,
+      "projected_control_RMS": 0.016452097629582177,
+      "projected_control_max_abs": 0.09651218354701996
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "005212",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "005212",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.007585846946816648,
+      "projected_control_RMS": 0.0033220171072419753,
+      "projected_control_max_abs": 0.029294637963175774
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "005212",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "006142",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.16240045694782929,
+      "projected_control_RMS": 0.07250355040767857,
+      "projected_control_max_abs": 0.5395998954772949
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "006142",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "006142",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.15505795078410328,
+      "projected_control_RMS": 0.06617279239125916,
+      "projected_control_max_abs": 0.595348060131073
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "006142",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "007645",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.019584150427895894,
+      "projected_control_RMS": 0.013709524126448496,
+      "projected_control_max_abs": 0.11536495387554169
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "007645",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "007645",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.00948290324994338,
+      "projected_control_RMS": 0.0029525980736644568,
+      "projected_control_max_abs": 0.017315760254859924
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "007645",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "007770",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.04039817525355692,
+      "projected_control_RMS": 0.028513785645525806,
+      "projected_control_max_abs": 0.12963125109672546
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "007770",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "007770",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.01782875561384881,
+      "projected_control_RMS": 0.0062956041916374375,
+      "projected_control_max_abs": 0.03584074229001999
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "007770",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "008496",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.017381628959467352,
+      "projected_control_RMS": 0.009533469916520758,
+      "projected_control_max_abs": 0.06721684336662292
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "008496",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "008496",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.011954143267470383,
+      "projected_control_RMS": 0.004462255381190009,
+      "projected_control_max_abs": 0.043969474732875824
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "008496",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "008859",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.1911620687213332,
+      "projected_control_RMS": 0.08915810719426549,
+      "projected_control_max_abs": 0.9290122985839844
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "008859",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "008859",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.17397238502038487,
+      "projected_control_RMS": 0.07670098000520859,
+      "projected_control_max_abs": 0.7591313123703003
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "008859",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "010165",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.031126299165972426,
+      "projected_control_RMS": 0.013532913628833465,
+      "projected_control_max_abs": 0.10697170346975327
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "010165",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "010165",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.022653830043005096,
+      "projected_control_RMS": 0.00775005270454575,
+      "projected_control_max_abs": 0.07509913295507431
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "010165",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "011698",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.029999339927665104,
+      "projected_control_RMS": 0.02098249734379121,
+      "projected_control_max_abs": 0.12685388326644897
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "011698",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "011698",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.011844943669552657,
+      "projected_control_RMS": 0.0054489746647577286,
+      "projected_control_max_abs": 0.046082355082035065
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "011698",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "012420",
+      "variant": "observed",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.17164903319343439,
+      "projected_control_RMS": 0.09018603789556165,
+      "projected_control_max_abs": 0.7541056275367737
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "012420",
+      "variant": "physical_static",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "012420",
+      "variant": "zero_acc_orientation",
+      "condition_present": 1.0,
+      "encoded_control_RMS": 0.16904616965519614,
+      "projected_control_RMS": 0.07966669129153321,
+      "projected_control_max_abs": 0.8042740821838379
+    },
+    {
+      "arm": "delta",
+      "training_seed": 20261014,
+      "motion_id": "012420",
+      "variant": "missing",
+      "condition_present": 0.0,
+      "encoded_control_RMS": 0.0,
+      "projected_control_RMS": 0.0,
+      "projected_control_max_abs": 0.0
+    }
+  ],
+  "CPU_encoder_forwards": 432,
+  "MDM_calls": 0,
+  "interpretation": "Projected neural residual magnitude has no physical units; it is not a head-control error or proof of semantic success."
+}

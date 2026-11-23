@@ -1,0 +1,1098 @@
+{
+  "status": "passed",
+  "rows": [
+    {
+      "motion_id": "000382",
+      "variant": "clean",
+      "head_IMU_sha256": "5a44b41608090ba79ef1ad44f492735068c07a4583a7a3ef8c0077fca8c48c44",
+      "IMU_valid_sha256": "a364b89af24a49e99bfd60b6e24ce04ab9e6bb6e6cc93b8e5d2122fa511de50c",
+      "timestamps_sha256": "50db9009f1ffdd8cd580622f546a7e52e4545313966ed57ffb32c789dc8f8d05",
+      "complete_frames": 94
+    },
+    {
+      "motion_id": "000382",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "f681753e32c88e49b323e515b9122b3559c40fca582799e2253bb5b19bd7a32d",
+      "IMU_valid_sha256": "a364b89af24a49e99bfd60b6e24ce04ab9e6bb6e6cc93b8e5d2122fa511de50c",
+      "timestamps_sha256": "50db9009f1ffdd8cd580622f546a7e52e4545313966ed57ffb32c789dc8f8d05",
+      "complete_frames": 94
+    },
+    {
+      "motion_id": "000382",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "f169ddcd6b46e5732efa68988ea994eebcdb51c6327696b3777264d3a64be263",
+      "IMU_valid_sha256": "a364b89af24a49e99bfd60b6e24ce04ab9e6bb6e6cc93b8e5d2122fa511de50c",
+      "timestamps_sha256": "50db9009f1ffdd8cd580622f546a7e52e4545313966ed57ffb32c789dc8f8d05",
+      "complete_frames": 94
+    },
+    {
+      "motion_id": "000382",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "5a44b41608090ba79ef1ad44f492735068c07a4583a7a3ef8c0077fca8c48c44",
+      "IMU_valid_sha256": "ffdbe4056dc5f3545512b1a803746fba55e7e3d2e1c2baec0295e9b0f36a584d",
+      "timestamps_sha256": "50db9009f1ffdd8cd580622f546a7e52e4545313966ed57ffb32c789dc8f8d05",
+      "complete_frames": 94
+    },
+    {
+      "motion_id": "000807",
+      "variant": "clean",
+      "head_IMU_sha256": "a0935686c8a48f48cc43a26ea9a64aa96c7463f863339159b179ba514dbb581e",
+      "IMU_valid_sha256": "b58c6c52413a1a4f94dcae539a02a09736cf9d96e5d32d2331ff17a99ffa08e3",
+      "timestamps_sha256": "5efc03b354661b33458dd4b82b9a9ff2d665ce9cc53b2f2310978cf7cd20b544",
+      "complete_frames": 82
+    },
+    {
+      "motion_id": "000807",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "25ac7bb8a2c4a9f6daab1d1f4c491e69e36c5fe2aca3cba63588ffa77d92344b",
+      "IMU_valid_sha256": "b58c6c52413a1a4f94dcae539a02a09736cf9d96e5d32d2331ff17a99ffa08e3",
+      "timestamps_sha256": "5efc03b354661b33458dd4b82b9a9ff2d665ce9cc53b2f2310978cf7cd20b544",
+      "complete_frames": 82
+    },
+    {
+      "motion_id": "000807",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "87c69c75de9d0662334ee521f8ee8bc7f2bb293a852ca19bfb1684f368c1368b",
+      "IMU_valid_sha256": "b58c6c52413a1a4f94dcae539a02a09736cf9d96e5d32d2331ff17a99ffa08e3",
+      "timestamps_sha256": "5efc03b354661b33458dd4b82b9a9ff2d665ce9cc53b2f2310978cf7cd20b544",
+      "complete_frames": 82
+    },
+    {
+      "motion_id": "000807",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "a0935686c8a48f48cc43a26ea9a64aa96c7463f863339159b179ba514dbb581e",
+      "IMU_valid_sha256": "ccfc9812910409d1fd22043e5421190b1e3ff2c29325056d3bfa567b0b3352de",
+      "timestamps_sha256": "5efc03b354661b33458dd4b82b9a9ff2d665ce9cc53b2f2310978cf7cd20b544",
+      "complete_frames": 82
+    },
+    {
+      "motion_id": "002107",
+      "variant": "clean",
+      "head_IMU_sha256": "aaabe4b97ced2a6f0c07e198ee23da2208b0d1d0533e2ff1e4db005bb36a128e",
+      "IMU_valid_sha256": "c41e47dd586d594cdf2343f679a27f7356ee2fd054d5389af574610c91f217b7",
+      "timestamps_sha256": "19d33f6a361a82426e711c5955da1ff53963427fe671ef6a448155c7c2dedf07",
+      "complete_frames": 196
+    },
+    {
+      "motion_id": "002107",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "66ae18f366f270c98c6a8d5fc464f01832900332f3b6c3898c1fbc4f15810d17",
+      "IMU_valid_sha256": "c41e47dd586d594cdf2343f679a27f7356ee2fd054d5389af574610c91f217b7",
+      "timestamps_sha256": "19d33f6a361a82426e711c5955da1ff53963427fe671ef6a448155c7c2dedf07",
+      "complete_frames": 196
+    },
+    {
+      "motion_id": "002107",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "f03e2235a0b142fccb4dfdc106ed7be147ac40f86e2f9b519bafdded4e743e76",
+      "IMU_valid_sha256": "c41e47dd586d594cdf2343f679a27f7356ee2fd054d5389af574610c91f217b7",
+      "timestamps_sha256": "19d33f6a361a82426e711c5955da1ff53963427fe671ef6a448155c7c2dedf07",
+      "complete_frames": 196
+    },
+    {
+      "motion_id": "002107",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "aaabe4b97ced2a6f0c07e198ee23da2208b0d1d0533e2ff1e4db005bb36a128e",
+      "IMU_valid_sha256": "571ead2107c07459fed81fb446b1e86c1014e09c9211ce6d2fc34e9e2fe097e9",
+      "timestamps_sha256": "19d33f6a361a82426e711c5955da1ff53963427fe671ef6a448155c7c2dedf07",
+      "complete_frames": 196
+    },
+    {
+      "motion_id": "002590",
+      "variant": "clean",
+      "head_IMU_sha256": "9470dcd297e829128c63cd703e82338639217cd282b2ce0a12e284967b815a8f",
+      "IMU_valid_sha256": "89ae85497a48890d94a4eaf3a2c008e95cbe6162d602de2e962cbafb1445daa7",
+      "timestamps_sha256": "4331e464bb60a077d57d71b4f63eca28b4d228aba0c7347bdad2259e971b4b55",
+      "complete_frames": 140
+    },
+    {
+      "motion_id": "002590",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "a28f6b21fdd5fda8b6a92817357c8b610efcf7260acf7dba557b202e12b04cb9",
+      "IMU_valid_sha256": "89ae85497a48890d94a4eaf3a2c008e95cbe6162d602de2e962cbafb1445daa7",
+      "timestamps_sha256": "4331e464bb60a077d57d71b4f63eca28b4d228aba0c7347bdad2259e971b4b55",
+      "complete_frames": 140
+    },
+    {
+      "motion_id": "002590",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "972c977f7e295f422051e06d53ee0ea7e66ba31cb21e7cebf6e6ab847b3ec8ea",
+      "IMU_valid_sha256": "89ae85497a48890d94a4eaf3a2c008e95cbe6162d602de2e962cbafb1445daa7",
+      "timestamps_sha256": "4331e464bb60a077d57d71b4f63eca28b4d228aba0c7347bdad2259e971b4b55",
+      "complete_frames": 140
+    },
+    {
+      "motion_id": "002590",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "9470dcd297e829128c63cd703e82338639217cd282b2ce0a12e284967b815a8f",
+      "IMU_valid_sha256": "a6b2e341e6162996dd617c9351cfeea8d423c221bb625cb909b24d061552ff1c",
+      "timestamps_sha256": "4331e464bb60a077d57d71b4f63eca28b4d228aba0c7347bdad2259e971b4b55",
+      "complete_frames": 140
+    },
+    {
+      "motion_id": "002646",
+      "variant": "clean",
+      "head_IMU_sha256": "177a5392f5ea256fec571e1e42dae0c1240c624c0abbc777fa641fa7f611f59e",
+      "IMU_valid_sha256": "224d1bccda14b9e5ceb9c22428f9a19fb616aa0001fe3ee5d3160076ecc95c97",
+      "timestamps_sha256": "9ef7cf2f5a02a0955b94a5aaae297debeef9b133ae554099eca45abc03b5b3a1",
+      "complete_frames": 83
+    },
+    {
+      "motion_id": "002646",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "5c07878b1fb3049e69051cde15ed398a6b13abff14791dd91c0ef70546fd2753",
+      "IMU_valid_sha256": "224d1bccda14b9e5ceb9c22428f9a19fb616aa0001fe3ee5d3160076ecc95c97",
+      "timestamps_sha256": "9ef7cf2f5a02a0955b94a5aaae297debeef9b133ae554099eca45abc03b5b3a1",
+      "complete_frames": 83
+    },
+    {
+      "motion_id": "002646",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "03d525461ad91e1f35680dc6ab48ed76450f4285f701899637404853eb4d86cf",
+      "IMU_valid_sha256": "224d1bccda14b9e5ceb9c22428f9a19fb616aa0001fe3ee5d3160076ecc95c97",
+      "timestamps_sha256": "9ef7cf2f5a02a0955b94a5aaae297debeef9b133ae554099eca45abc03b5b3a1",
+      "complete_frames": 83
+    },
+    {
+      "motion_id": "002646",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "177a5392f5ea256fec571e1e42dae0c1240c624c0abbc777fa641fa7f611f59e",
+      "IMU_valid_sha256": "86675d24f5c8c9828a9b938be727b81356b8666647e6112099625788d60b7516",
+      "timestamps_sha256": "9ef7cf2f5a02a0955b94a5aaae297debeef9b133ae554099eca45abc03b5b3a1",
+      "complete_frames": 83
+    },
+    {
+      "motion_id": "003066",
+      "variant": "clean",
+      "head_IMU_sha256": "9acd3a66d42438802e7ab84420f70da4e0e7de867ec44854284ed906a66ff683",
+      "IMU_valid_sha256": "a795c048f28bc4307f8599dc5140fe6e971bce6a34a0349b6c18d6cbb197f75f",
+      "timestamps_sha256": "fc868ba0550254c1888fe70fded69d03f57e73fe9621878864ca50e921e25593",
+      "complete_frames": 150
+    },
+    {
+      "motion_id": "003066",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "326ea85dff79d063025dd8cc597f7ca4b2f01575deb8f3766f635f7ae9b7ac3d",
+      "IMU_valid_sha256": "a795c048f28bc4307f8599dc5140fe6e971bce6a34a0349b6c18d6cbb197f75f",
+      "timestamps_sha256": "fc868ba0550254c1888fe70fded69d03f57e73fe9621878864ca50e921e25593",
+      "complete_frames": 150
+    },
+    {
+      "motion_id": "003066",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "78b714bb9d108d3c3441f7e4a71c99f01ef3276244916be4280b34e4cfa406d2",
+      "IMU_valid_sha256": "a795c048f28bc4307f8599dc5140fe6e971bce6a34a0349b6c18d6cbb197f75f",
+      "timestamps_sha256": "fc868ba0550254c1888fe70fded69d03f57e73fe9621878864ca50e921e25593",
+      "complete_frames": 150
+    },
+    {
+      "motion_id": "003066",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "9acd3a66d42438802e7ab84420f70da4e0e7de867ec44854284ed906a66ff683",
+      "IMU_valid_sha256": "6fe6b3472e596e82c27680c4646a7a57b42cc44d7609c0c9ceb23256c4fd824c",
+      "timestamps_sha256": "fc868ba0550254c1888fe70fded69d03f57e73fe9621878864ca50e921e25593",
+      "complete_frames": 150
+    },
+    {
+      "motion_id": "003360",
+      "variant": "clean",
+      "head_IMU_sha256": "5323933582b7cbbb7ea3c18984c5b984bf0b49404e0c6d8aa21526cb86097090",
+      "IMU_valid_sha256": "03411d2fcd4550fbd2b01a33a236472f53da2f31f4d0a4ddf8f871eb0aaddf68",
+      "timestamps_sha256": "c82b184936a046bacc84d911319ab9aab849897da87c859753fbd2e0ba734344",
+      "complete_frames": 167
+    },
+    {
+      "motion_id": "003360",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "166e8c8308d7473d08b085d97ca4619363c31aefa75f2701b41df8e7c6e4c533",
+      "IMU_valid_sha256": "03411d2fcd4550fbd2b01a33a236472f53da2f31f4d0a4ddf8f871eb0aaddf68",
+      "timestamps_sha256": "c82b184936a046bacc84d911319ab9aab849897da87c859753fbd2e0ba734344",
+      "complete_frames": 167
+    },
+    {
+      "motion_id": "003360",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "9a486401804811369728fe1b8f52455c589fbfe8b69b8b04c41ef1bff3ab0daf",
+      "IMU_valid_sha256": "03411d2fcd4550fbd2b01a33a236472f53da2f31f4d0a4ddf8f871eb0aaddf68",
+      "timestamps_sha256": "c82b184936a046bacc84d911319ab9aab849897da87c859753fbd2e0ba734344",
+      "complete_frames": 167
+    },
+    {
+      "motion_id": "003360",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "5323933582b7cbbb7ea3c18984c5b984bf0b49404e0c6d8aa21526cb86097090",
+      "IMU_valid_sha256": "9c1bbca6209af940e7c0175c4978f3b83cfd4908d62924d47718bbc81d7d22fa",
+      "timestamps_sha256": "c82b184936a046bacc84d911319ab9aab849897da87c859753fbd2e0ba734344",
+      "complete_frames": 167
+    },
+    {
+      "motion_id": "003839",
+      "variant": "clean",
+      "head_IMU_sha256": "627bfcd25216fb8545c2aee5057cacace83abb973ccaddd5b48f68d9df6c0b34",
+      "IMU_valid_sha256": "ed66a52060042158939e719a3fa4593d162467d5c311df11cb17f92bca69ca4d",
+      "timestamps_sha256": "aeecd68500bd4319bf22c1f7d677737a0c7b68b2120d24bf501ec12649a9566f",
+      "complete_frames": 66
+    },
+    {
+      "motion_id": "003839",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "caddfab15bf33b6254f371aaa05f61718c91fb3bf1dc84816dd1d4cb608110f5",
+      "IMU_valid_sha256": "ed66a52060042158939e719a3fa4593d162467d5c311df11cb17f92bca69ca4d",
+      "timestamps_sha256": "aeecd68500bd4319bf22c1f7d677737a0c7b68b2120d24bf501ec12649a9566f",
+      "complete_frames": 66
+    },
+    {
+      "motion_id": "003839",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "1f0d736bbe2cf75216133248876f5430175d536a4d7d259936d81d8b1ce66b00",
+      "IMU_valid_sha256": "ed66a52060042158939e719a3fa4593d162467d5c311df11cb17f92bca69ca4d",
+      "timestamps_sha256": "aeecd68500bd4319bf22c1f7d677737a0c7b68b2120d24bf501ec12649a9566f",
+      "complete_frames": 66
+    },
+    {
+      "motion_id": "003839",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "627bfcd25216fb8545c2aee5057cacace83abb973ccaddd5b48f68d9df6c0b34",
+      "IMU_valid_sha256": "9ddf8fe5eaaee922e02b99824aaa7dd7e90100e52e28b8e490f46958f74ad464",
+      "timestamps_sha256": "aeecd68500bd4319bf22c1f7d677737a0c7b68b2120d24bf501ec12649a9566f",
+      "complete_frames": 66
+    },
+    {
+      "motion_id": "004731",
+      "variant": "clean",
+      "head_IMU_sha256": "f2f85310e3fed0bc7c6dce110cd61c3578578492d8ab8fdbb93eed6556eda1a4",
+      "IMU_valid_sha256": "8714e41752f7cfc482508b7090da3e09e9c40bd63b14aca3aa43be2a9756696b",
+      "timestamps_sha256": "dd26de748f07f24208559621333e6591e33bad9c112faab56dfc4fdb01be26d9",
+      "complete_frames": 120
+    },
+    {
+      "motion_id": "004731",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "6ab023602f5d0af33112993647a965ff5e6f99aa33af25da196d862df8ee056b",
+      "IMU_valid_sha256": "8714e41752f7cfc482508b7090da3e09e9c40bd63b14aca3aa43be2a9756696b",
+      "timestamps_sha256": "dd26de748f07f24208559621333e6591e33bad9c112faab56dfc4fdb01be26d9",
+      "complete_frames": 120
+    },
+    {
+      "motion_id": "004731",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "2b2b3c2fc0ab6ea2f3d04f850a7b26d42108c853a1081c48393de122ce205524",
+      "IMU_valid_sha256": "8714e41752f7cfc482508b7090da3e09e9c40bd63b14aca3aa43be2a9756696b",
+      "timestamps_sha256": "dd26de748f07f24208559621333e6591e33bad9c112faab56dfc4fdb01be26d9",
+      "complete_frames": 120
+    },
+    {
+      "motion_id": "004731",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "f2f85310e3fed0bc7c6dce110cd61c3578578492d8ab8fdbb93eed6556eda1a4",
+      "IMU_valid_sha256": "df484fdda3c31a71de5181819052dcf768938ac2b7a23c5c01100dd763e73531",
+      "timestamps_sha256": "dd26de748f07f24208559621333e6591e33bad9c112faab56dfc4fdb01be26d9",
+      "complete_frames": 120
+    },
+    {
+      "motion_id": "005212",
+      "variant": "clean",
+      "head_IMU_sha256": "d51b2efa0d442c54f8f3701bb9b11bde15177c8647ede3c4e81e94b53b57ee92",
+      "IMU_valid_sha256": "60c285d83690be0345cc75ae7c286b6ed670deb3b87b965f09cae717837b84d3",
+      "timestamps_sha256": "18fa7e3970c8e5a82e766faa9580797807703697e6b510184ee854c7649341f1",
+      "complete_frames": 81
+    },
+    {
+      "motion_id": "005212",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "6dad57444d9d68b714f3a3e51aade349237349e04e42e3cebc56dc706d1fbdb6",
+      "IMU_valid_sha256": "60c285d83690be0345cc75ae7c286b6ed670deb3b87b965f09cae717837b84d3",
+      "timestamps_sha256": "18fa7e3970c8e5a82e766faa9580797807703697e6b510184ee854c7649341f1",
+      "complete_frames": 81
+    },
+    {
+      "motion_id": "005212",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "9aeafdf9191bb4a389d74fda25a9a7d38b0c75366e41e897d7ef59637dd05ef5",
+      "IMU_valid_sha256": "60c285d83690be0345cc75ae7c286b6ed670deb3b87b965f09cae717837b84d3",
+      "timestamps_sha256": "18fa7e3970c8e5a82e766faa9580797807703697e6b510184ee854c7649341f1",
+      "complete_frames": 81
+    },
+    {
+      "motion_id": "005212",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "d51b2efa0d442c54f8f3701bb9b11bde15177c8647ede3c4e81e94b53b57ee92",
+      "IMU_valid_sha256": "0b5660f061561f515dfeadca62732d3bbfa3fca060386fa0f2a63bdbc1eb67d8",
+      "timestamps_sha256": "18fa7e3970c8e5a82e766faa9580797807703697e6b510184ee854c7649341f1",
+      "complete_frames": 81
+    },
+    {
+      "motion_id": "005454",
+      "variant": "clean",
+      "head_IMU_sha256": "7c9568acd1ddfdb12f2e6b99097bd0cdb1e8c433d909311c37f642a766ca6a3c",
+      "IMU_valid_sha256": "8714e41752f7cfc482508b7090da3e09e9c40bd63b14aca3aa43be2a9756696b",
+      "timestamps_sha256": "dd26de748f07f24208559621333e6591e33bad9c112faab56dfc4fdb01be26d9",
+      "complete_frames": 120
+    },
+    {
+      "motion_id": "005454",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "6ca0987fb4dda1bf2617b523dd9adbbb0b73f9b424c01bc7282e785a7e5332e4",
+      "IMU_valid_sha256": "8714e41752f7cfc482508b7090da3e09e9c40bd63b14aca3aa43be2a9756696b",
+      "timestamps_sha256": "dd26de748f07f24208559621333e6591e33bad9c112faab56dfc4fdb01be26d9",
+      "complete_frames": 120
+    },
+    {
+      "motion_id": "005454",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "29353ab7a5eaf15807e2f7aa729dde962b45e19182e3c8b4fa83af485d4927f2",
+      "IMU_valid_sha256": "8714e41752f7cfc482508b7090da3e09e9c40bd63b14aca3aa43be2a9756696b",
+      "timestamps_sha256": "dd26de748f07f24208559621333e6591e33bad9c112faab56dfc4fdb01be26d9",
+      "complete_frames": 120
+    },
+    {
+      "motion_id": "005454",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "7c9568acd1ddfdb12f2e6b99097bd0cdb1e8c433d909311c37f642a766ca6a3c",
+      "IMU_valid_sha256": "df484fdda3c31a71de5181819052dcf768938ac2b7a23c5c01100dd763e73531",
+      "timestamps_sha256": "dd26de748f07f24208559621333e6591e33bad9c112faab56dfc4fdb01be26d9",
+      "complete_frames": 120
+    },
+    {
+      "motion_id": "005873",
+      "variant": "clean",
+      "head_IMU_sha256": "f27e2bc73da2bc45e3b083b930e15b4d12ab5beb53d1bf0d44cba3f40aeeb7da",
+      "IMU_valid_sha256": "173aa5eb8051905e1fb3b019c6f4dcc334af0f03d006f84ec6f3fe4d63630911",
+      "timestamps_sha256": "685403fa94c878f992a03ebe190714ccc98d1f3aacbf2b5a7f9287f1d7b7cbdd",
+      "complete_frames": 103
+    },
+    {
+      "motion_id": "005873",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "98b7212cff4a0ef4d4c353c7bde04616d85e0d79c245f39bae81727649cff9bf",
+      "IMU_valid_sha256": "173aa5eb8051905e1fb3b019c6f4dcc334af0f03d006f84ec6f3fe4d63630911",
+      "timestamps_sha256": "685403fa94c878f992a03ebe190714ccc98d1f3aacbf2b5a7f9287f1d7b7cbdd",
+      "complete_frames": 103
+    },
+    {
+      "motion_id": "005873",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "289379c6bbe3d2e54d5c40d91335aed029a2ad8a5121ccba37a3425a9dfa4903",
+      "IMU_valid_sha256": "173aa5eb8051905e1fb3b019c6f4dcc334af0f03d006f84ec6f3fe4d63630911",
+      "timestamps_sha256": "685403fa94c878f992a03ebe190714ccc98d1f3aacbf2b5a7f9287f1d7b7cbdd",
+      "complete_frames": 103
+    },
+    {
+      "motion_id": "005873",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "f27e2bc73da2bc45e3b083b930e15b4d12ab5beb53d1bf0d44cba3f40aeeb7da",
+      "IMU_valid_sha256": "1ca98e8d156355479151fa787bc22ad328638a3529ce0101fd301242fbb4634d",
+      "timestamps_sha256": "685403fa94c878f992a03ebe190714ccc98d1f3aacbf2b5a7f9287f1d7b7cbdd",
+      "complete_frames": 103
+    },
+    {
+      "motion_id": "006221",
+      "variant": "clean",
+      "head_IMU_sha256": "3985bc82e1e7bee8ccdd97e3387d0fe1ade228a744ee7cf10b6ced3409405e4d",
+      "IMU_valid_sha256": "3f2e8f940e8f74b4d421d0341a66a4e04906a901b2e9ce165bf298afc4c39a8c",
+      "timestamps_sha256": "539ae5ce5db743d467644f30108a1b913312ea865c64a354b3fc329bda9f7582",
+      "complete_frames": 70
+    },
+    {
+      "motion_id": "006221",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "07d105b1702af4e68180e45fdcd1600a53abb3de021f5525c3524e3b1ca5541f",
+      "IMU_valid_sha256": "3f2e8f940e8f74b4d421d0341a66a4e04906a901b2e9ce165bf298afc4c39a8c",
+      "timestamps_sha256": "539ae5ce5db743d467644f30108a1b913312ea865c64a354b3fc329bda9f7582",
+      "complete_frames": 70
+    },
+    {
+      "motion_id": "006221",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "732df1d26a69eaf38da7f5e42611df37883b791bed88b8aa250bd59b6d0269ce",
+      "IMU_valid_sha256": "3f2e8f940e8f74b4d421d0341a66a4e04906a901b2e9ce165bf298afc4c39a8c",
+      "timestamps_sha256": "539ae5ce5db743d467644f30108a1b913312ea865c64a354b3fc329bda9f7582",
+      "complete_frames": 70
+    },
+    {
+      "motion_id": "006221",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "3985bc82e1e7bee8ccdd97e3387d0fe1ade228a744ee7cf10b6ced3409405e4d",
+      "IMU_valid_sha256": "3011e7a2cfb2e0dfb5c82703931c764aea2112e95d5c6d91005d6ba3f98b2422",
+      "timestamps_sha256": "539ae5ce5db743d467644f30108a1b913312ea865c64a354b3fc329bda9f7582",
+      "complete_frames": 70
+    },
+    {
+      "motion_id": "006574",
+      "variant": "clean",
+      "head_IMU_sha256": "ee5489057b766a057e2e72d4fe440f1e8ea46196024cf23cb49f17dff018b7cc",
+      "IMU_valid_sha256": "5404bfb990ef720fdab11be62187f0755915ce9e8de74649578513d75de9e776",
+      "timestamps_sha256": "563d81d57cdba6c2af7186314e0152af04e49823f40193e4e75b9931b804fe1d",
+      "complete_frames": 157
+    },
+    {
+      "motion_id": "006574",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "880616b8383429e366aedb798aa40d7eb13322e58bb48e037c0191b04db0768f",
+      "IMU_valid_sha256": "5404bfb990ef720fdab11be62187f0755915ce9e8de74649578513d75de9e776",
+      "timestamps_sha256": "563d81d57cdba6c2af7186314e0152af04e49823f40193e4e75b9931b804fe1d",
+      "complete_frames": 157
+    },
+    {
+      "motion_id": "006574",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "d16289281d60ba4459626fa38163a7dedad3f2774c1a09e5fd7f310c0935bd99",
+      "IMU_valid_sha256": "5404bfb990ef720fdab11be62187f0755915ce9e8de74649578513d75de9e776",
+      "timestamps_sha256": "563d81d57cdba6c2af7186314e0152af04e49823f40193e4e75b9931b804fe1d",
+      "complete_frames": 157
+    },
+    {
+      "motion_id": "006574",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "ee5489057b766a057e2e72d4fe440f1e8ea46196024cf23cb49f17dff018b7cc",
+      "IMU_valid_sha256": "90ae7992760b55a62bc67370295aff19d20e51d7daff8e904cac616595915fdf",
+      "timestamps_sha256": "563d81d57cdba6c2af7186314e0152af04e49823f40193e4e75b9931b804fe1d",
+      "complete_frames": 157
+    },
+    {
+      "motion_id": "007492",
+      "variant": "clean",
+      "head_IMU_sha256": "39ef8e245dc39d14e019d49e2442a9403063cc1a839f280b0b989eb65acc76b6",
+      "IMU_valid_sha256": "5bf90435cd45d0475cbb0ace7e7e3a672ed2a3a4984ad3e8624d8878725a9c2e",
+      "timestamps_sha256": "18e067c24979d0929d7e1453fa5070c7134b355d6770162fc5d9aa43ffd352f6",
+      "complete_frames": 48
+    },
+    {
+      "motion_id": "007492",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "d5164f2535d3f91f852c9dde77f468bb46f39cfcab5a735d7bb3f3fddc5c2f77",
+      "IMU_valid_sha256": "5bf90435cd45d0475cbb0ace7e7e3a672ed2a3a4984ad3e8624d8878725a9c2e",
+      "timestamps_sha256": "18e067c24979d0929d7e1453fa5070c7134b355d6770162fc5d9aa43ffd352f6",
+      "complete_frames": 48
+    },
+    {
+      "motion_id": "007492",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "fa6760267b0603fbc9db291f471e4ab5fdf42b0598d7d13ae7015b183bf6d867",
+      "IMU_valid_sha256": "5bf90435cd45d0475cbb0ace7e7e3a672ed2a3a4984ad3e8624d8878725a9c2e",
+      "timestamps_sha256": "18e067c24979d0929d7e1453fa5070c7134b355d6770162fc5d9aa43ffd352f6",
+      "complete_frames": 48
+    },
+    {
+      "motion_id": "007492",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "39ef8e245dc39d14e019d49e2442a9403063cc1a839f280b0b989eb65acc76b6",
+      "IMU_valid_sha256": "13de47614700f6120cb0090c23fa664ef6efb0ed3907f6f8045d33d80b551e76",
+      "timestamps_sha256": "18e067c24979d0929d7e1453fa5070c7134b355d6770162fc5d9aa43ffd352f6",
+      "complete_frames": 48
+    },
+    {
+      "motion_id": "007558",
+      "variant": "clean",
+      "head_IMU_sha256": "4967f638d00499f56e0c4523de6634670b1a695a6defe750d41a226306da756b",
+      "IMU_valid_sha256": "256f0ac55a31ce795dab20a48bbf4305d59c823a317faa0edf02134586998364",
+      "timestamps_sha256": "e7ade08a568b50c70bf758c5afb85fd23ded12473fbf09c514cdf57433401ceb",
+      "complete_frames": 61
+    },
+    {
+      "motion_id": "007558",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "afda8d5affb08fa2391fc5b6975139583e246cd86801cabe9ca086a9657d7669",
+      "IMU_valid_sha256": "256f0ac55a31ce795dab20a48bbf4305d59c823a317faa0edf02134586998364",
+      "timestamps_sha256": "e7ade08a568b50c70bf758c5afb85fd23ded12473fbf09c514cdf57433401ceb",
+      "complete_frames": 61
+    },
+    {
+      "motion_id": "007558",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "e19a9b5c393c64933206d3415dd69b5228cfb00d910fecd2ad29285b6b171b3a",
+      "IMU_valid_sha256": "256f0ac55a31ce795dab20a48bbf4305d59c823a317faa0edf02134586998364",
+      "timestamps_sha256": "e7ade08a568b50c70bf758c5afb85fd23ded12473fbf09c514cdf57433401ceb",
+      "complete_frames": 61
+    },
+    {
+      "motion_id": "007558",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "4967f638d00499f56e0c4523de6634670b1a695a6defe750d41a226306da756b",
+      "IMU_valid_sha256": "4de84b9006def22000698136f557ab57a9b1cb8bd3c21d034d0e829a6cffd28f",
+      "timestamps_sha256": "e7ade08a568b50c70bf758c5afb85fd23ded12473fbf09c514cdf57433401ceb",
+      "complete_frames": 61
+    },
+    {
+      "motion_id": "007635",
+      "variant": "clean",
+      "head_IMU_sha256": "b5cc315466a798aebf73db92537bbf4bf3f364f7a5c8df882f3c8a784d8de2f3",
+      "IMU_valid_sha256": "8714e41752f7cfc482508b7090da3e09e9c40bd63b14aca3aa43be2a9756696b",
+      "timestamps_sha256": "dd26de748f07f24208559621333e6591e33bad9c112faab56dfc4fdb01be26d9",
+      "complete_frames": 120
+    },
+    {
+      "motion_id": "007635",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "d550ff34f8d1f5e656b47ad417e8f72da7801f5dd273ea5b7897b8b5645766cb",
+      "IMU_valid_sha256": "8714e41752f7cfc482508b7090da3e09e9c40bd63b14aca3aa43be2a9756696b",
+      "timestamps_sha256": "dd26de748f07f24208559621333e6591e33bad9c112faab56dfc4fdb01be26d9",
+      "complete_frames": 120
+    },
+    {
+      "motion_id": "007635",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "2691711679b695daeb95ac9363e2902170ae591745715c0d8a203c2ec4af471e",
+      "IMU_valid_sha256": "8714e41752f7cfc482508b7090da3e09e9c40bd63b14aca3aa43be2a9756696b",
+      "timestamps_sha256": "dd26de748f07f24208559621333e6591e33bad9c112faab56dfc4fdb01be26d9",
+      "complete_frames": 120
+    },
+    {
+      "motion_id": "007635",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "b5cc315466a798aebf73db92537bbf4bf3f364f7a5c8df882f3c8a784d8de2f3",
+      "IMU_valid_sha256": "df484fdda3c31a71de5181819052dcf768938ac2b7a23c5c01100dd763e73531",
+      "timestamps_sha256": "dd26de748f07f24208559621333e6591e33bad9c112faab56dfc4fdb01be26d9",
+      "complete_frames": 120
+    },
+    {
+      "motion_id": "007645",
+      "variant": "clean",
+      "head_IMU_sha256": "b485bf7163ed3e16e504fa8ebd0b1627c2b0a9a0b765cee4249c28569a31e326",
+      "IMU_valid_sha256": "9a0668f449838b7abbbd3956a2b106833f3977b34f7222c57fb5445caef616bb",
+      "timestamps_sha256": "132faf673691946965ca3bd62406cd2f06fc08036f5e306c5bc193f6944f7236",
+      "complete_frames": 59
+    },
+    {
+      "motion_id": "007645",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "24c74e02dce109c08778c4e84caca856775b477773e73bd239a27d8b00c3b901",
+      "IMU_valid_sha256": "9a0668f449838b7abbbd3956a2b106833f3977b34f7222c57fb5445caef616bb",
+      "timestamps_sha256": "132faf673691946965ca3bd62406cd2f06fc08036f5e306c5bc193f6944f7236",
+      "complete_frames": 59
+    },
+    {
+      "motion_id": "007645",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "3a5cbf44fe1eb7b808790016e48d44ed29a9b5c78f2620e805fe2a51e5ac8c72",
+      "IMU_valid_sha256": "9a0668f449838b7abbbd3956a2b106833f3977b34f7222c57fb5445caef616bb",
+      "timestamps_sha256": "132faf673691946965ca3bd62406cd2f06fc08036f5e306c5bc193f6944f7236",
+      "complete_frames": 59
+    },
+    {
+      "motion_id": "007645",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "b485bf7163ed3e16e504fa8ebd0b1627c2b0a9a0b765cee4249c28569a31e326",
+      "IMU_valid_sha256": "4ed5465c97b4c8d73c6ee1e1d8b178fb9883931946c641995dc3362162f437d2",
+      "timestamps_sha256": "132faf673691946965ca3bd62406cd2f06fc08036f5e306c5bc193f6944f7236",
+      "complete_frames": 59
+    },
+    {
+      "motion_id": "007770",
+      "variant": "clean",
+      "head_IMU_sha256": "ad8b0781e263913ecf95d3ce6dc77e667ea6b96f6d8e38553582445425a2ec10",
+      "IMU_valid_sha256": "aca2e1bde068f0f7f1dd22492d3d3eec56818dea7cdb99a56e80bb6da3757142",
+      "timestamps_sha256": "afcd9eed429dd4f1dbbdaad50a1ba4b343e09fcfbb9fd6ef327c5af49a197569",
+      "complete_frames": 58
+    },
+    {
+      "motion_id": "007770",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "c0aca9f5b1600e4b18265b5a82acd13af307e1b46c4eddbff54b0e93baaf332a",
+      "IMU_valid_sha256": "aca2e1bde068f0f7f1dd22492d3d3eec56818dea7cdb99a56e80bb6da3757142",
+      "timestamps_sha256": "afcd9eed429dd4f1dbbdaad50a1ba4b343e09fcfbb9fd6ef327c5af49a197569",
+      "complete_frames": 58
+    },
+    {
+      "motion_id": "007770",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "21adef53cce4646d2e9888fee638630f434e4b70cc25d76198597bfe62ad8810",
+      "IMU_valid_sha256": "aca2e1bde068f0f7f1dd22492d3d3eec56818dea7cdb99a56e80bb6da3757142",
+      "timestamps_sha256": "afcd9eed429dd4f1dbbdaad50a1ba4b343e09fcfbb9fd6ef327c5af49a197569",
+      "complete_frames": 58
+    },
+    {
+      "motion_id": "007770",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "ad8b0781e263913ecf95d3ce6dc77e667ea6b96f6d8e38553582445425a2ec10",
+      "IMU_valid_sha256": "3f18af3572d8263ded537b5928e42164f82468219264fd0778f8be0fb8dd7905",
+      "timestamps_sha256": "afcd9eed429dd4f1dbbdaad50a1ba4b343e09fcfbb9fd6ef327c5af49a197569",
+      "complete_frames": 58
+    },
+    {
+      "motion_id": "008511",
+      "variant": "clean",
+      "head_IMU_sha256": "73e2177f30ce89fd6fa0ee513d7fa3d6a90ea48c94dfd5892d1df3f0e2e4ff86",
+      "IMU_valid_sha256": "51e14a913680f24c85fe3b0e2e5b57f7202f117bb214f8ffdd4ea0f4e921fd52",
+      "timestamps_sha256": "a498a5ecd0268c5645a3b7d29f3b7db4d2f95961f7bedfefa98cfa99c2cce82e",
+      "complete_frames": 56
+    },
+    {
+      "motion_id": "008511",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "1e6c0cceff081d35ea3e1e6486c36045f5b15e57ed1490fd95d3207eb919302f",
+      "IMU_valid_sha256": "51e14a913680f24c85fe3b0e2e5b57f7202f117bb214f8ffdd4ea0f4e921fd52",
+      "timestamps_sha256": "a498a5ecd0268c5645a3b7d29f3b7db4d2f95961f7bedfefa98cfa99c2cce82e",
+      "complete_frames": 56
+    },
+    {
+      "motion_id": "008511",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "671a8dadd5b9e10f574ebd3ee52659554076d019d37e69e43f799fa00fcc5c26",
+      "IMU_valid_sha256": "51e14a913680f24c85fe3b0e2e5b57f7202f117bb214f8ffdd4ea0f4e921fd52",
+      "timestamps_sha256": "a498a5ecd0268c5645a3b7d29f3b7db4d2f95961f7bedfefa98cfa99c2cce82e",
+      "complete_frames": 56
+    },
+    {
+      "motion_id": "008511",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "73e2177f30ce89fd6fa0ee513d7fa3d6a90ea48c94dfd5892d1df3f0e2e4ff86",
+      "IMU_valid_sha256": "7c91af71414150bd1addf37f8a27f295d94b3aaea46927e02e017b402400821a",
+      "timestamps_sha256": "a498a5ecd0268c5645a3b7d29f3b7db4d2f95961f7bedfefa98cfa99c2cce82e",
+      "complete_frames": 56
+    },
+    {
+      "motion_id": "008657",
+      "variant": "clean",
+      "head_IMU_sha256": "789999284666584964a0f845da011a2dc0c7881f4936d0eca837cc680b1db947",
+      "IMU_valid_sha256": "c424d5e5d3d0419ac97b22d65792b5c62907e38b2c5a8a807e54d88950fa752b",
+      "timestamps_sha256": "1df7551cc2a6556a583d0b911630dae668d29688446bf27987c2340b2fc87d94",
+      "complete_frames": 107
+    },
+    {
+      "motion_id": "008657",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "ca4538532faa6459e35f18d77fe7ce44aca7b0eaedffa78d2d6ab3235df7acef",
+      "IMU_valid_sha256": "c424d5e5d3d0419ac97b22d65792b5c62907e38b2c5a8a807e54d88950fa752b",
+      "timestamps_sha256": "1df7551cc2a6556a583d0b911630dae668d29688446bf27987c2340b2fc87d94",
+      "complete_frames": 107
+    },
+    {
+      "motion_id": "008657",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "d98b1684dc4695bbbeb715b0ad9a7fdd20ec815b36d5f8adfe48a0e3c34064fa",
+      "IMU_valid_sha256": "c424d5e5d3d0419ac97b22d65792b5c62907e38b2c5a8a807e54d88950fa752b",
+      "timestamps_sha256": "1df7551cc2a6556a583d0b911630dae668d29688446bf27987c2340b2fc87d94",
+      "complete_frames": 107
+    },
+    {
+      "motion_id": "008657",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "789999284666584964a0f845da011a2dc0c7881f4936d0eca837cc680b1db947",
+      "IMU_valid_sha256": "04e1d8ddde1ba1d137f3ab10b3d5ee47accddc25ffd00d352ca208b03d334f58",
+      "timestamps_sha256": "1df7551cc2a6556a583d0b911630dae668d29688446bf27987c2340b2fc87d94",
+      "complete_frames": 107
+    },
+    {
+      "motion_id": "009425",
+      "variant": "clean",
+      "head_IMU_sha256": "121b9533c4deeef67d25781f8306e9e32286295a9fa6040db321f622e4d28247",
+      "IMU_valid_sha256": "5e4084eff2f37d637e6502bf9472b0029755bbd130ebb52c8c33bb8148c31fd2",
+      "timestamps_sha256": "c2606030e93b2e8cbf3fa93361b592ac863db1f1edfded39c8cc177009422778",
+      "complete_frames": 60
+    },
+    {
+      "motion_id": "009425",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "17df0e0bd45c119aedd598582f9cfcd484f641c9c33ee0c763126354269968eb",
+      "IMU_valid_sha256": "5e4084eff2f37d637e6502bf9472b0029755bbd130ebb52c8c33bb8148c31fd2",
+      "timestamps_sha256": "c2606030e93b2e8cbf3fa93361b592ac863db1f1edfded39c8cc177009422778",
+      "complete_frames": 60
+    },
+    {
+      "motion_id": "009425",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "40d6e2f2cbef56020bfc7cfaeef044587edccac7b79e312f3a90b5954cb9a345",
+      "IMU_valid_sha256": "5e4084eff2f37d637e6502bf9472b0029755bbd130ebb52c8c33bb8148c31fd2",
+      "timestamps_sha256": "c2606030e93b2e8cbf3fa93361b592ac863db1f1edfded39c8cc177009422778",
+      "complete_frames": 60
+    },
+    {
+      "motion_id": "009425",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "121b9533c4deeef67d25781f8306e9e32286295a9fa6040db321f622e4d28247",
+      "IMU_valid_sha256": "7172cedd69e33221368989bf06c3ef5fb887e241d3d0ed11a08f771c6d7b399f",
+      "timestamps_sha256": "c2606030e93b2e8cbf3fa93361b592ac863db1f1edfded39c8cc177009422778",
+      "complete_frames": 60
+    },
+    {
+      "motion_id": "009726",
+      "variant": "clean",
+      "head_IMU_sha256": "5e6f8c898eb17dcc80a59b75e87ffc7970c127c7f4aeee61929c17e8c7a078f2",
+      "IMU_valid_sha256": "bb204e6d8aa7b46276d619cd6dcb7e1f0bacbaaa4f453d006950cb560f38b245",
+      "timestamps_sha256": "fe846a3211e1aa274458986c911e3cdbf4cb7fdc820570c5c28b038d416420ea",
+      "complete_frames": 88
+    },
+    {
+      "motion_id": "009726",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "40046c41f3a5436413f91f14ae9c0e0daa9e6cf2290bf4227b45e370593e1c06",
+      "IMU_valid_sha256": "bb204e6d8aa7b46276d619cd6dcb7e1f0bacbaaa4f453d006950cb560f38b245",
+      "timestamps_sha256": "fe846a3211e1aa274458986c911e3cdbf4cb7fdc820570c5c28b038d416420ea",
+      "complete_frames": 88
+    },
+    {
+      "motion_id": "009726",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "e1750bcfdd5a0725cc7589b2ea4ee435309c8d584aed8f6cfa204ec1220e2528",
+      "IMU_valid_sha256": "bb204e6d8aa7b46276d619cd6dcb7e1f0bacbaaa4f453d006950cb560f38b245",
+      "timestamps_sha256": "fe846a3211e1aa274458986c911e3cdbf4cb7fdc820570c5c28b038d416420ea",
+      "complete_frames": 88
+    },
+    {
+      "motion_id": "009726",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "5e6f8c898eb17dcc80a59b75e87ffc7970c127c7f4aeee61929c17e8c7a078f2",
+      "IMU_valid_sha256": "2e50cb69c79806de7bec3d3d9c49e280b8bf7fe51bcab4b2c6a0483b000b3821",
+      "timestamps_sha256": "fe846a3211e1aa274458986c911e3cdbf4cb7fdc820570c5c28b038d416420ea",
+      "complete_frames": 88
+    },
+    {
+      "motion_id": "010165",
+      "variant": "clean",
+      "head_IMU_sha256": "be41e7cbd5567fa4b848df3153b3d24bc4e21b9e12463c74e8e4703aeb00941d",
+      "IMU_valid_sha256": "8681f4a931cc91f7bd66ac8ae2ae8b228782c22a0740bf45890e681f8bb0cef2",
+      "timestamps_sha256": "93ee7356bfe3b63c5c5bf6c3fa9432ea0507eb5122f67a2f0ce60cf6deb9c448",
+      "complete_frames": 92
+    },
+    {
+      "motion_id": "010165",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "63499ff24f7ab48493170a67ef3db7da5e3ed5cc6e8cabef1220e4be721717e1",
+      "IMU_valid_sha256": "8681f4a931cc91f7bd66ac8ae2ae8b228782c22a0740bf45890e681f8bb0cef2",
+      "timestamps_sha256": "93ee7356bfe3b63c5c5bf6c3fa9432ea0507eb5122f67a2f0ce60cf6deb9c448",
+      "complete_frames": 92
+    },
+    {
+      "motion_id": "010165",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "5a6c8b18df108c2a8f7d81ee2c154ba6fb52580c2900293c7c7e3b7411cd8295",
+      "IMU_valid_sha256": "8681f4a931cc91f7bd66ac8ae2ae8b228782c22a0740bf45890e681f8bb0cef2",
+      "timestamps_sha256": "93ee7356bfe3b63c5c5bf6c3fa9432ea0507eb5122f67a2f0ce60cf6deb9c448",
+      "complete_frames": 92
+    },
+    {
+      "motion_id": "010165",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "be41e7cbd5567fa4b848df3153b3d24bc4e21b9e12463c74e8e4703aeb00941d",
+      "IMU_valid_sha256": "9e1d944edf9832059ba02b920e6ff9347bde3d97119dcea95264b26e1651c9b1",
+      "timestamps_sha256": "93ee7356bfe3b63c5c5bf6c3fa9432ea0507eb5122f67a2f0ce60cf6deb9c448",
+      "complete_frames": 92
+    },
+    {
+      "motion_id": "011032",
+      "variant": "clean",
+      "head_IMU_sha256": "5be6c7601dec8993e45a454d413ee2e45fc06fe81a5313a06a737030f5db1fbf",
+      "IMU_valid_sha256": "34db545211b85858a6c703c8a7f075b18e716a97651be6e714668feb3919f72f",
+      "timestamps_sha256": "bfbaea7917c3c8c6a76b3f9ff2262bfcd36380b7e6b5a70c5091f696d24fae5f",
+      "complete_frames": 108
+    },
+    {
+      "motion_id": "011032",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "c6e4034ec306d867263179a3277a3a2875d270c7fc9dd3457743ccd911d0b21f",
+      "IMU_valid_sha256": "34db545211b85858a6c703c8a7f075b18e716a97651be6e714668feb3919f72f",
+      "timestamps_sha256": "bfbaea7917c3c8c6a76b3f9ff2262bfcd36380b7e6b5a70c5091f696d24fae5f",
+      "complete_frames": 108
+    },
+    {
+      "motion_id": "011032",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "6b2f1df4a4c90886da5267527e7adfd9242325caa8c8da4cf2a752ff8afb712a",
+      "IMU_valid_sha256": "34db545211b85858a6c703c8a7f075b18e716a97651be6e714668feb3919f72f",
+      "timestamps_sha256": "bfbaea7917c3c8c6a76b3f9ff2262bfcd36380b7e6b5a70c5091f696d24fae5f",
+      "complete_frames": 108
+    },
+    {
+      "motion_id": "011032",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "5be6c7601dec8993e45a454d413ee2e45fc06fe81a5313a06a737030f5db1fbf",
+      "IMU_valid_sha256": "ef191686b66737f56e1d472028c07b2ae17a2bdc4c9f844b3115d0047116ae0a",
+      "timestamps_sha256": "bfbaea7917c3c8c6a76b3f9ff2262bfcd36380b7e6b5a70c5091f696d24fae5f",
+      "complete_frames": 108
+    },
+    {
+      "motion_id": "011611",
+      "variant": "clean",
+      "head_IMU_sha256": "3f0d8807395216be673da802f6da86d2f98f8b2e53a5098c9669cad4ec6aa519",
+      "IMU_valid_sha256": "3cd15194ad28eab01fec46faee93c2fcf20e386a5811927a4a2c3671543195a6",
+      "timestamps_sha256": "71b9c4211734206146265c272625e9f6aa5b0153bff864f754e5f0c428f92f33",
+      "complete_frames": 71
+    },
+    {
+      "motion_id": "011611",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "2ef5573e6fbde058e5f5327f016e9b7922c06a664f9b96a212476d3562bff738",
+      "IMU_valid_sha256": "3cd15194ad28eab01fec46faee93c2fcf20e386a5811927a4a2c3671543195a6",
+      "timestamps_sha256": "71b9c4211734206146265c272625e9f6aa5b0153bff864f754e5f0c428f92f33",
+      "complete_frames": 71
+    },
+    {
+      "motion_id": "011611",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "465b4da2e8ac40033ea090b06f48ec1bc0a957a13bd016311753ee94fff1fe43",
+      "IMU_valid_sha256": "3cd15194ad28eab01fec46faee93c2fcf20e386a5811927a4a2c3671543195a6",
+      "timestamps_sha256": "71b9c4211734206146265c272625e9f6aa5b0153bff864f754e5f0c428f92f33",
+      "complete_frames": 71
+    },
+    {
+      "motion_id": "011611",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "3f0d8807395216be673da802f6da86d2f98f8b2e53a5098c9669cad4ec6aa519",
+      "IMU_valid_sha256": "ec223433b7c9f7038a0713d2fe6add09c959eb3c32880d1eb36f51fef56b12bf",
+      "timestamps_sha256": "71b9c4211734206146265c272625e9f6aa5b0153bff864f754e5f0c428f92f33",
+      "complete_frames": 71
+    },
+    {
+      "motion_id": "011782",
+      "variant": "clean",
+      "head_IMU_sha256": "703a991cfe164fa2068c83d2f8c2f650a1f8a2dd63779a2ef8a2c86cae39f743",
+      "IMU_valid_sha256": "0692c63c7217f704f37fe5c0fb3637f1c9e0fdfc927fdacfd808e797e564609c",
+      "timestamps_sha256": "96c1e45211b3f3f3e7e797edb81beba0901ab489459cf62a6843489c297b49c4",
+      "complete_frames": 45
+    },
+    {
+      "motion_id": "011782",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "d3b0d4f0794dc8dcc84750ed3ab12f640e65ff20614d6c0c0cf44c38f195aa85",
+      "IMU_valid_sha256": "0692c63c7217f704f37fe5c0fb3637f1c9e0fdfc927fdacfd808e797e564609c",
+      "timestamps_sha256": "96c1e45211b3f3f3e7e797edb81beba0901ab489459cf62a6843489c297b49c4",
+      "complete_frames": 45
+    },
+    {
+      "motion_id": "011782",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "3e827fc496ce260126175ca5591fe0b7acb027e0d46a309184c9e8327c9de870",
+      "IMU_valid_sha256": "0692c63c7217f704f37fe5c0fb3637f1c9e0fdfc927fdacfd808e797e564609c",
+      "timestamps_sha256": "96c1e45211b3f3f3e7e797edb81beba0901ab489459cf62a6843489c297b49c4",
+      "complete_frames": 45
+    },
+    {
+      "motion_id": "011782",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "703a991cfe164fa2068c83d2f8c2f650a1f8a2dd63779a2ef8a2c86cae39f743",
+      "IMU_valid_sha256": "f42237fdbf8283ba656114323af46c834439a6a2d9c5993041362b836742c544",
+      "timestamps_sha256": "96c1e45211b3f3f3e7e797edb81beba0901ab489459cf62a6843489c297b49c4",
+      "complete_frames": 45
+    },
+    {
+      "motion_id": "012696",
+      "variant": "clean",
+      "head_IMU_sha256": "953e0105251b311688e95298d2395c4cb1f9f74bcad4d08bdc5b54800ce73948",
+      "IMU_valid_sha256": "eae9b275768e0ca89b8c112ef68713117dea38774d2087b8ee1ce58fc3f882cc",
+      "timestamps_sha256": "7753e88a0665fe45999429ed828f60239596b76ed25dab8d38cf5a175875fd5e",
+      "complete_frames": 105
+    },
+    {
+      "motion_id": "012696",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "964d5f13eb5ae59ecf4c9fd183fc4bb1af7a661e10d0785f1063cd66cb788089",
+      "IMU_valid_sha256": "eae9b275768e0ca89b8c112ef68713117dea38774d2087b8ee1ce58fc3f882cc",
+      "timestamps_sha256": "7753e88a0665fe45999429ed828f60239596b76ed25dab8d38cf5a175875fd5e",
+      "complete_frames": 105
+    },
+    {
+      "motion_id": "012696",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "ff7e056b1f254ed4aa3ff8a029634cc6165eca1aa14a700c6033cfb448eef6f8",
+      "IMU_valid_sha256": "eae9b275768e0ca89b8c112ef68713117dea38774d2087b8ee1ce58fc3f882cc",
+      "timestamps_sha256": "7753e88a0665fe45999429ed828f60239596b76ed25dab8d38cf5a175875fd5e",
+      "complete_frames": 105
+    },
+    {
+      "motion_id": "012696",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "953e0105251b311688e95298d2395c4cb1f9f74bcad4d08bdc5b54800ce73948",
+      "IMU_valid_sha256": "44349d009e4b52c7457ea95681da8b21ad7454a5a832772dc2f9ead215d26af0",
+      "timestamps_sha256": "7753e88a0665fe45999429ed828f60239596b76ed25dab8d38cf5a175875fd5e",
+      "complete_frames": 105
+    },
+    {
+      "motion_id": "013262",
+      "variant": "clean",
+      "head_IMU_sha256": "c101247f274402224612c3ae88e1810b8b5b78c691da4e7a8498dc28b56c6d08",
+      "IMU_valid_sha256": "44c440d21268ca5b6b8292a25d82ee78ae41360e82ff8182d22492a72ed7ceb5",
+      "timestamps_sha256": "092be50e8bdb30371aea67244449576a1b5e9fc6f4a0616d1e83a233e4fcc476",
+      "complete_frames": 119
+    },
+    {
+      "motion_id": "013262",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "90aaa561800f10a55721c5108526ee3cdc5ae865dab0ec954337d1d2d20936fe",
+      "IMU_valid_sha256": "44c440d21268ca5b6b8292a25d82ee78ae41360e82ff8182d22492a72ed7ceb5",
+      "timestamps_sha256": "092be50e8bdb30371aea67244449576a1b5e9fc6f4a0616d1e83a233e4fcc476",
+      "complete_frames": 119
+    },
+    {
+      "motion_id": "013262",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "b478e867e163367026432bfe60a99aa7ee5c450476248bdef782195d20c0944c",
+      "IMU_valid_sha256": "44c440d21268ca5b6b8292a25d82ee78ae41360e82ff8182d22492a72ed7ceb5",
+      "timestamps_sha256": "092be50e8bdb30371aea67244449576a1b5e9fc6f4a0616d1e83a233e4fcc476",
+      "complete_frames": 119
+    },
+    {
+      "motion_id": "013262",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "c101247f274402224612c3ae88e1810b8b5b78c691da4e7a8498dc28b56c6d08",
+      "IMU_valid_sha256": "9b00b68f3a19ad8ac86b750c990a2390caffc23ba4e881391cc5932d6f99c936",
+      "timestamps_sha256": "092be50e8bdb30371aea67244449576a1b5e9fc6f4a0616d1e83a233e4fcc476",
+      "complete_frames": 119
+    },
+    {
+      "motion_id": "013287",
+      "variant": "clean",
+      "head_IMU_sha256": "3352bf8e72612ca11311b89c705c29f3b60645aa06f94117d1d6684f802fa862",
+      "IMU_valid_sha256": "dfceb0fe3f638aed87d77cecf3b7e29af1a6f1465342595325b347934483b24c",
+      "timestamps_sha256": "573a21e74b3a9dfd063803803b185f618cbd7e2583cf96a58c929700d068651b",
+      "complete_frames": 86
+    },
+    {
+      "motion_id": "013287",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "6337ac086da6f3fa73b886b3f1cd4efbb88aa97c549de77a8bd72886d5857fbf",
+      "IMU_valid_sha256": "dfceb0fe3f638aed87d77cecf3b7e29af1a6f1465342595325b347934483b24c",
+      "timestamps_sha256": "573a21e74b3a9dfd063803803b185f618cbd7e2583cf96a58c929700d068651b",
+      "complete_frames": 86
+    },
+    {
+      "motion_id": "013287",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "b48050594c3073b94e2ca22d89e8bf455e14499740ccdd4b3571ebbce7549ef3",
+      "IMU_valid_sha256": "dfceb0fe3f638aed87d77cecf3b7e29af1a6f1465342595325b347934483b24c",
+      "timestamps_sha256": "573a21e74b3a9dfd063803803b185f618cbd7e2583cf96a58c929700d068651b",
+      "complete_frames": 86
+    },
+    {
+      "motion_id": "013287",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "3352bf8e72612ca11311b89c705c29f3b60645aa06f94117d1d6684f802fa862",
+      "IMU_valid_sha256": "9809fbc54a91375b06c214e2e6353cb1b72faae0d430f09bf917f945f0bb38b8",
+      "timestamps_sha256": "573a21e74b3a9dfd063803803b185f618cbd7e2583cf96a58c929700d068651b",
+      "complete_frames": 86
+    },
+    {
+      "motion_id": "013431",
+      "variant": "clean",
+      "head_IMU_sha256": "9c4867643d549f3b0c85d55fa484ae0cebde2027806f9dbd65201ea37587d747",
+      "IMU_valid_sha256": "48a63e8663ed4deaa4cfcb9fb5650652882ae6eceb57a4095c0fadb176f820fe",
+      "timestamps_sha256": "8b1cf9245766d1a8efd82b1356c289076b3a264671fbc47740287ebab1c1d11d",
+      "complete_frames": 184
+    },
+    {
+      "motion_id": "013431",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "67dc6e5191f587a256440ece51e34d99521c6c6cd3a996e91a983a3d3eb710b1",
+      "IMU_valid_sha256": "48a63e8663ed4deaa4cfcb9fb5650652882ae6eceb57a4095c0fadb176f820fe",
+      "timestamps_sha256": "8b1cf9245766d1a8efd82b1356c289076b3a264671fbc47740287ebab1c1d11d",
+      "complete_frames": 184
+    },
+    {
+      "motion_id": "013431",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "0811cff3ee1d0e67fc55815f8d7f5704acc84816c87f24c744885738c9c7829c",
+      "IMU_valid_sha256": "48a63e8663ed4deaa4cfcb9fb5650652882ae6eceb57a4095c0fadb176f820fe",
+      "timestamps_sha256": "8b1cf9245766d1a8efd82b1356c289076b3a264671fbc47740287ebab1c1d11d",
+      "complete_frames": 184
+    },
+    {
+      "motion_id": "013431",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "9c4867643d549f3b0c85d55fa484ae0cebde2027806f9dbd65201ea37587d747",
+      "IMU_valid_sha256": "d9b15f1aefee33b72f1677685242a833ddd5a39accc0f2fc9f87973c10295a8e",
+      "timestamps_sha256": "8b1cf9245766d1a8efd82b1356c289076b3a264671fbc47740287ebab1c1d11d",
+      "complete_frames": 184
+    },
+    {
+      "motion_id": "014280",
+      "variant": "clean",
+      "head_IMU_sha256": "4bc5d784442a0e6597d644b85255900b4dce86d22510852ca9ff4fc469395fc5",
+      "IMU_valid_sha256": "3f2e8f940e8f74b4d421d0341a66a4e04906a901b2e9ce165bf298afc4c39a8c",
+      "timestamps_sha256": "539ae5ce5db743d467644f30108a1b913312ea865c64a354b3fc329bda9f7582",
+      "complete_frames": 70
+    },
+    {
+      "motion_id": "014280",
+      "variant": "acc_noise",
+      "head_IMU_sha256": "e55f76071517593688751265cea25ef0fc3e0e7fcb96c36af95c1f8bba2a8bb5",
+      "IMU_valid_sha256": "3f2e8f940e8f74b4d421d0341a66a4e04906a901b2e9ce165bf298afc4c39a8c",
+      "timestamps_sha256": "539ae5ce5db743d467644f30108a1b913312ea865c64a354b3fc329bda9f7582",
+      "complete_frames": 70
+    },
+    {
+      "motion_id": "014280",
+      "variant": "mount_rotation",
+      "head_IMU_sha256": "ddd448279d8642f66094b8e61ba83a28c786ceba2617dea60cd06f6da492caa2",
+      "IMU_valid_sha256": "3f2e8f940e8f74b4d421d0341a66a4e04906a901b2e9ce165bf298afc4c39a8c",
+      "timestamps_sha256": "539ae5ce5db743d467644f30108a1b913312ea865c64a354b3fc329bda9f7582",
+      "complete_frames": 70
+    },
+    {
+      "motion_id": "014280",
+      "variant": "middle_gap",
+      "head_IMU_sha256": "4bc5d784442a0e6597d644b85255900b4dce86d22510852ca9ff4fc469395fc5",
+      "IMU_valid_sha256": "3011e7a2cfb2e0dfb5c82703931c764aea2112e95d5c6d91005d6ba3f98b2422",
+      "timestamps_sha256": "539ae5ce5db743d467644f30108a1b913312ea865c64a354b3fc329bda9f7582",
+      "complete_frames": 70
+    }
+  ],
+  "normalization": {
+    "acceleration_mean": [
+      [
+        -0.00019528192933648825,
+        -0.0025941606145352125,
+        -0.015712585300207138
+      ],
+      [
+        0.002892682095989585,
+        -0.005789485294371843,
+        -0.015260799787938595
+      ],
+      [
+        -0.0004090621951036155,
+        -0.0017618417041376233,
+        -0.012874837964773178
+      ],
+      [
+        -0.0019288059556856751,
+        -0.002261939225718379,
+        -0.013094324618577957
+      ],
+      [
+        -0.0007981020607985556,
+        0.002824131166562438,
+        -0.018988607451319695
+      ],
+      [
+        -0.0008854141924530268,
+        -0.0014382910449057817,
+        -0.011236129328608513
+      ]
+    ],
+    "acceleration_std": [
+      [
+        3.496384382247925,
+        4.997073650360107,
+        3.9679067134857178
+      ],
+      [
+        3.5840611457824707,
+        5.123805522918701,
+        4.032464027404785
+      ],
+      [
+        1.228768229484558,
+        2.6540307998657227,
+        1.380867600440979
+      ],
+      [
+        1.203213095664978,
+        2.6714353561401367,
+        1.3847697973251343
+      ],
+      [
+        1.2689156532287598,
+        3.006305694580078,
+        1.3615041971206665
+      ],
+      [
+        1.1027902364730835,
+        2.8443984985351562,
+        1.150085210800171
+      ]
+    ],
+    "unique_train_frames": 143472,
+    "source": "1280 unique train clips at actual20Hz times; no val frames or duplicate sensor configurations"
+  },
+  "source": "Frozen train-only statistics, no fit or cache rebuild"
+}

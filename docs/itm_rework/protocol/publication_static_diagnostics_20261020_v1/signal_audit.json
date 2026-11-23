@@ -1,0 +1,306 @@
+{
+  "status": "passed",
+  "sources": [
+    {
+      "motion_id": "000382",
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/000382.npz",
+        "sha256": "c56505984b50db7a776d6c763b082f923692b26388e03e365cafebee16cddffe"
+      },
+      "zero_acceleration_uses_train_normalized_reference": true,
+      "velocity_ambiguity": {
+        "velocity_m_s": [
+          0.5,
+          0.0,
+          0.0
+        ],
+        "finite_difference_acceleration_max_error_m_s2": 1.7763568394002505e-13,
+        "final_translation_m": [
+          2.325,
+          0.0,
+          0.0
+        ],
+        "orientation_unchanged": true,
+        "supplied_IMU_unchanged": true,
+        "additional_model_calls": 0,
+        "interpretation": "Analytic Galilean ambiguity; transformed original motion is a compatible reference, not a second generated output or sensor-mount recovery."
+      }
+    },
+    {
+      "motion_id": "000897",
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/000897.npz",
+        "sha256": "0cc7e334a2e0ff4445addea2a788ef700d3673799543d826d75f668276f0bfb4"
+      },
+      "zero_acceleration_uses_train_normalized_reference": true,
+      "velocity_ambiguity": {
+        "velocity_m_s": [
+          0.5,
+          0.0,
+          0.0
+        ],
+        "finite_difference_acceleration_max_error_m_s2": 3.552713678800501e-13,
+        "final_translation_m": [
+          4.3,
+          0.0,
+          0.0
+        ],
+        "orientation_unchanged": true,
+        "supplied_IMU_unchanged": true,
+        "additional_model_calls": 0,
+        "interpretation": "Analytic Galilean ambiguity; transformed original motion is a compatible reference, not a second generated output or sensor-mount recovery."
+      }
+    },
+    {
+      "motion_id": "003839",
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/003839.npz",
+        "sha256": "6a0625ef9a17addc760241f19064a72159b6f4df8cbd05f79259e2eaf24613fa"
+      },
+      "zero_acceleration_uses_train_normalized_reference": true,
+      "velocity_ambiguity": {
+        "velocity_m_s": [
+          0.5,
+          0.0,
+          0.0
+        ],
+        "finite_difference_acceleration_max_error_m_s2": 8.881784197001252e-14,
+        "final_translation_m": [
+          1.625,
+          0.0,
+          0.0
+        ],
+        "orientation_unchanged": true,
+        "supplied_IMU_unchanged": true,
+        "additional_model_calls": 0,
+        "interpretation": "Analytic Galilean ambiguity; transformed original motion is a compatible reference, not a second generated output or sensor-mount recovery."
+      }
+    },
+    {
+      "motion_id": "005212",
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/005212.npz",
+        "sha256": "61f551d2de23ab14a3a4c25347b47905be6de22376d4a39acdc542429623b1f0"
+      },
+      "zero_acceleration_uses_train_normalized_reference": true,
+      "velocity_ambiguity": {
+        "velocity_m_s": [
+          0.5,
+          0.0,
+          0.0
+        ],
+        "finite_difference_acceleration_max_error_m_s2": 1.7763568394002505e-13,
+        "final_translation_m": [
+          2.0,
+          0.0,
+          0.0
+        ],
+        "orientation_unchanged": true,
+        "supplied_IMU_unchanged": true,
+        "additional_model_calls": 0,
+        "interpretation": "Analytic Galilean ambiguity; transformed original motion is a compatible reference, not a second generated output or sensor-mount recovery."
+      }
+    },
+    {
+      "motion_id": "006142",
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/006142.npz",
+        "sha256": "1349d63591b634871889ff25333a8791b0b00f00e3ea4d4b98c2ae64ef1926ff"
+      },
+      "zero_acceleration_uses_train_normalized_reference": true,
+      "velocity_ambiguity": {
+        "velocity_m_s": [
+          0.5,
+          0.0,
+          0.0
+        ],
+        "finite_difference_acceleration_max_error_m_s2": 3.552713678800501e-13,
+        "final_translation_m": [
+          4.625,
+          0.0,
+          0.0
+        ],
+        "orientation_unchanged": true,
+        "supplied_IMU_unchanged": true,
+        "additional_model_calls": 0,
+        "interpretation": "Analytic Galilean ambiguity; transformed original motion is a compatible reference, not a second generated output or sensor-mount recovery."
+      }
+    },
+    {
+      "motion_id": "007645",
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/007645.npz",
+        "sha256": "c3324c52f72684cfd6b8240d476e30dfeb2bfca918099d51163faeadbb477cf0"
+      },
+      "zero_acceleration_uses_train_normalized_reference": true,
+      "velocity_ambiguity": {
+        "velocity_m_s": [
+          0.5,
+          0.0,
+          0.0
+        ],
+        "finite_difference_acceleration_max_error_m_s2": 1.7763568394002505e-13,
+        "final_translation_m": [
+          1.45,
+          0.0,
+          0.0
+        ],
+        "orientation_unchanged": true,
+        "supplied_IMU_unchanged": true,
+        "additional_model_calls": 0,
+        "interpretation": "Analytic Galilean ambiguity; transformed original motion is a compatible reference, not a second generated output or sensor-mount recovery."
+      }
+    },
+    {
+      "motion_id": "007770",
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/007770.npz",
+        "sha256": "da22d379d7cbdd8ba37775ee93a9d971e9b90a5218f4f875e02bd968f434ed6c"
+      },
+      "zero_acceleration_uses_train_normalized_reference": true,
+      "velocity_ambiguity": {
+        "velocity_m_s": [
+          0.5,
+          0.0,
+          0.0
+        ],
+        "finite_difference_acceleration_max_error_m_s2": 8.881784197001252e-14,
+        "final_translation_m": [
+          1.425,
+          0.0,
+          0.0
+        ],
+        "orientation_unchanged": true,
+        "supplied_IMU_unchanged": true,
+        "additional_model_calls": 0,
+        "interpretation": "Analytic Galilean ambiguity; transformed original motion is a compatible reference, not a second generated output or sensor-mount recovery."
+      }
+    },
+    {
+      "motion_id": "008496",
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/008496.npz",
+        "sha256": "710292e118c17ce926069fee9dceaa5781afe8c32f2b273e84feda16bfde6c2d"
+      },
+      "zero_acceleration_uses_train_normalized_reference": true,
+      "velocity_ambiguity": {
+        "velocity_m_s": [
+          0.5,
+          0.0,
+          0.0
+        ],
+        "finite_difference_acceleration_max_error_m_s2": 1.7763568394002505e-13,
+        "final_translation_m": [
+          1.925,
+          0.0,
+          0.0
+        ],
+        "orientation_unchanged": true,
+        "supplied_IMU_unchanged": true,
+        "additional_model_calls": 0,
+        "interpretation": "Analytic Galilean ambiguity; transformed original motion is a compatible reference, not a second generated output or sensor-mount recovery."
+      }
+    },
+    {
+      "motion_id": "008859",
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/008859.npz",
+        "sha256": "e5cf1c3588d5b0c3549f7a6370670a31603bba4cca9e7083ca386a65a4df2ed3"
+      },
+      "zero_acceleration_uses_train_normalized_reference": true,
+      "velocity_ambiguity": {
+        "velocity_m_s": [
+          0.5,
+          0.0,
+          0.0
+        ],
+        "finite_difference_acceleration_max_error_m_s2": 3.552713678800501e-13,
+        "final_translation_m": [
+          4.575,
+          0.0,
+          0.0
+        ],
+        "orientation_unchanged": true,
+        "supplied_IMU_unchanged": true,
+        "additional_model_calls": 0,
+        "interpretation": "Analytic Galilean ambiguity; transformed original motion is a compatible reference, not a second generated output or sensor-mount recovery."
+      }
+    },
+    {
+      "motion_id": "010165",
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/010165.npz",
+        "sha256": "1be06def0913dc42e07b91149dd2f6f6c1e6f1ad7aee6305c1c3d0ddda0ef0d4"
+      },
+      "zero_acceleration_uses_train_normalized_reference": true,
+      "velocity_ambiguity": {
+        "velocity_m_s": [
+          0.5,
+          0.0,
+          0.0
+        ],
+        "finite_difference_acceleration_max_error_m_s2": 1.7763568394002505e-13,
+        "final_translation_m": [
+          2.275,
+          0.0,
+          0.0
+        ],
+        "orientation_unchanged": true,
+        "supplied_IMU_unchanged": true,
+        "additional_model_calls": 0,
+        "interpretation": "Analytic Galilean ambiguity; transformed original motion is a compatible reference, not a second generated output or sensor-mount recovery."
+      }
+    },
+    {
+      "motion_id": "011698",
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/011698.npz",
+        "sha256": "e6ff0c31509adf9559b896ff0412dcc5b928b44de062424bf545722e42648e77"
+      },
+      "zero_acceleration_uses_train_normalized_reference": true,
+      "velocity_ambiguity": {
+        "velocity_m_s": [
+          0.5,
+          0.0,
+          0.0
+        ],
+        "finite_difference_acceleration_max_error_m_s2": 8.881784197001252e-14,
+        "final_translation_m": [
+          1.3,
+          0.0,
+          0.0
+        ],
+        "orientation_unchanged": true,
+        "supplied_IMU_unchanged": true,
+        "additional_model_calls": 0,
+        "interpretation": "Analytic Galilean ambiguity; transformed original motion is a compatible reference, not a second generated output or sensor-mount recovery."
+      }
+    },
+    {
+      "motion_id": "012420",
+      "input": {
+        "path": "/home/a200/0proj/ITM/outputs/itm_rework/data/publication_inputs_20261014_v1/val/012420.npz",
+        "sha256": "77dc09dcea3df5a6695e1efedff54e639d8bb4a262438225b90b71dbd723b607"
+      },
+      "zero_acceleration_uses_train_normalized_reference": true,
+      "velocity_ambiguity": {
+        "velocity_m_s": [
+          0.5,
+          0.0,
+          0.0
+        ],
+        "finite_difference_acceleration_max_error_m_s2": 1.7763568394002505e-13,
+        "final_translation_m": [
+          3.65,
+          0.0,
+          0.0
+        ],
+        "orientation_unchanged": true,
+        "supplied_IMU_unchanged": true,
+        "additional_model_calls": 0,
+        "interpretation": "Analytic Galilean ambiguity; transformed original motion is a compatible reference, not a second generated output or sensor-mount recovery."
+      }
+    }
+  ],
+  "new_dataset_cache": false
+}
