@@ -1,8 +1,11 @@
 'use strict';
-const root='/analysis-assets/patent-forearms-20261124-v1';
+const requested=new URLSearchParams(location.search).get('experiment');
+const experiment=['side','channel'].includes(requested)?requested:null;
+const root=experiment?'/analysis-assets/patent-forearm-'+experiment+'-20261124-v1':'/analysis-assets/patent-forearms-20261124-v1';
 const get=id=>document.getElementById(id);
-const sources=['paired','swapped','off'], names={gt:'原始动作 GT',paired:'正确示范',swapped:'左右槽互换',off:'关闭 IMU'};
-const colors=['#28343b','#276aa4','#d27a30','#348558'];
+const sources=experiment==='side'?['paired','left','right','off']:experiment==='channel'?['paired','acc_swap','ori_swap','swapped']:['paired','swapped','off'];
+const names={gt:'原始动作 GT',paired:'正确示范',swapped:'左右槽互换',off:'关闭 IMU',left:'仅左前臂',right:'仅右前臂',acc_swap:'仅加速度互换',ori_swap:'仅朝向互换'};
+const colors=['#28343b','#276aa4','#d27a30','#348558','#8545a1'];
 const edges=[[0,1],[1,4],[4,7],[7,10],[0,2],[2,5],[5,8],[8,11],[0,3],[3,6],[6,9],[9,12],[12,15],[9,13],[13,16],[16,18],[18,20],[9,14],[14,17],[17,19],[19,21]];
 let sample,playing=false,request=0;
 async function read(path,optional=false){
@@ -60,15 +63,15 @@ async function refresh(){
  const p=await read('progress.json');
  const states={prepared:'已就绪',waiting:'等待 GPU',running:'运行中',loading:'加载中',failed:'失败',completed:'已完成'};
  get('state').textContent=[states[p.status]||p.status,p.error||p.message||p.job||'',p.status==='running'?'预计剩余 '+endTime(p.eta_seconds,p.updated):'',p.status==='waiting'&&Number.isFinite(p.predecessor_eta_seconds)?'上批预计剩余 '+Math.ceil(p.predecessor_eta_seconds/60)+' 分钟':'','更新 '+p.updated].filter(Boolean).join(' · ');
- get('progress').value=p.finished;get('counts').textContent='已核验 '+p.finished+'/'+p.total+' 个输出；新增采样 '+p.generated+'/'+p.planned_new;
+ get('progress').max=p.total;get('progress').value=p.finished;get('counts').textContent='已核验 '+p.finished+'/'+p.total+' 个输出；新增采样 '+p.generated+'/'+p.planned_new;
  if(p.finished<3)return;
  const list=await read('review_index.json',true);
  if(list&&list.ids.length!==get('source').options.length){
   const old=get('source').value;get('source').replaceChildren(...list.ids.map(id=>new Option(id,id)));
   get('review').hidden=false;if(old)get('source').value=old;else await select();
  }
- for(const [id,path,title] of [['first','first32.json','首权重、首采样种子 · 32 来源'],['full','summary.json','三权重 × 三次采样 · 157 来源']]){
-  if(get(id)||(id==='first'?p.finished<96:p.status!=='completed'))continue;
+ for(const [id,path,title] of [['first','first32.json','首权重、首采样种子 · 32 来源'],['full','summary.json',experiment?'三权重 × 固定采样种子 · 157 来源':'三权重 × 三次采样 · 157 来源']]){
+  if(get(id)||(id==='first'?p.finished<32*sources.length:p.status!=='completed'))continue;
   const r=await read(path,true);if(!r)continue;
   const div=document.createElement('div');div.id=id;const h=document.createElement('h3');h.textContent=title;
   const a=document.createElement('a');a.href=root+'/'+path;a.textContent='逐指标配对差值与区间';div.append(h,table((r.all157||r).means),a);get('reports').append(div);
@@ -78,4 +81,12 @@ get('source').onchange=()=>select().catch(e=>get('state').textContent=e.message)
 get('frame').oninput=draw;get('side').onchange=draw;
 get('play').onclick=()=>{playing=!playing;get('play').textContent=playing?'暂停':'播放';};
 setInterval(()=>{if(playing&&sample){get('frame').value=(Number(get('frame').value)+1)%sample.gt.length;draw();}},50);
+if(experiment){
+ const title=experiment==='side'?'GPU 0 · 单侧佩戴对照':'GPU 1 · 加速度与朝向对照';
+ document.title=title;document.querySelector('header strong').textContent=title;
+ document.querySelector('main h2').textContent='实验进度';
+ document.querySelector('a[href$="run.log"]').href=root+'/run.log';
+ const caption=document.querySelector('#signals').previousElementSibling;
+ caption.textContent=['黑线为原始输入',...sources.map((a,i)=>['蓝','橙','绿','紫'][i]+'线为'+names[a])].join('，')+'。曲线均对原始示范评分，排除首尾各三帧。';
+}
 function update(){refresh().catch(e=>get('state').textContent=e.message);} update();setInterval(update,12000);
