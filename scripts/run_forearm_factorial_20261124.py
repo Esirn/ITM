@@ -66,7 +66,8 @@ def summarize(mode, group, ids):
     contrasts={}
     for k,key in enumerate(KEYS):
         baseline,first,second,last=values[:,:,k].T
-        contrasts[key]={arms[1]+'_minus_paired':effect(first-baseline),
+        contrasts[key]={arms[2]+'_minus_'+arms[1]:effect(second-first),
+                        arms[1]+'_minus_paired':effect(first-baseline),
                         arms[2]+'_minus_paired':effect(second-baseline),
                         arms[1]+'_minus_'+arms[3]:effect(first-last),
                         arms[2]+'_minus_'+arms[3]:effect(second-last),
@@ -74,15 +75,22 @@ def summarize(mode, group, ids):
     return dict(n=len(ids),means={a:dict(zip(KEYS,values[:,j].mean(axis=0).tolist())) for j,a in enumerate(arms)},effects=contrasts)
 
 
-def run(mode,out):
+def run(mode,out,repeat=False):
     old=read(PRIOR/'plan.json')
     ids=old['ids']; high=old['asymmetric40']
-    jobs=[j for j in old['jobs'] if j['sampling_seed']==DRAW]
-    assert len(set(ids))==157 and [j['training_seed'] for j in jobs]==list(SEEDS)
+    draws=[20261113,20261114] if repeat else [DRAW]
+    jobs=[j for j in old['jobs'] if j['sampling_seed'] in draws]
+    assert len(set(ids))==157
+    assert [(j['sampling_seed'],j['training_seed']) for j in jobs]==[(d,s) for d in draws for s in SEEDS]
+    original=PRIOR.parent/f'patent-forearm-{mode}-20261124-v1'
     arms=ARMS[mode];total=len(jobs)*len(ids)*4
     identity=dict(mode=mode,arms=list(arms),gpu=UUID[mode],source=artifact(Path(__file__)),
                   parent=artifact(PRIOR/'plan.json'),sources=ids,first32=ids[:32],asymmetric40=high,jobs=jobs,
                   draw=DRAW,new=total//2,total=total,positive_control_replays=len(jobs))
+    if repeat:
+        identity.pop('draw')
+        identity.update(draws=draws, original=artifact(original/'plan.json'),
+                        original_summary=artifact(original/'summary.json'))
     if (out/'plan.json').exists():
         if identity!=read(out/'plan.json'):raise ValueError('Frozen plan mismatch')
     else:compact(out/'plan.json',identity)
@@ -131,8 +139,15 @@ def run(mode,out):
                             np.testing.assert_allclose(replay,expected,atol=3e-4,rtol=1e-5)
                         record[arm]=r
                         if pos==0:
-                            # The night queue published the first job with the same exact identity.
-                            clips[arm]=read(PRIOR/'review'/(mid+'.json'))['clips'][arm]
+                            if not repeat:
+                                clips[arm]=read(PRIOR/'review'/(mid+'.json'))['clips'][arm]
+                            else:
+                                with np.load(path) as z:
+                                    cached_motion=(z['motion'][0] if 'motion' in z else
+                                        recover_from_ric_torch(torch.from_numpy(z['normalized']*std+mean)).numpy())
+                                metrics,curves=measurement(cached_motion,item,cal)
+                                np.testing.assert_allclose(metrics['left_rmse'],r['metrics']['left_rmse'],atol=3e-5,rtol=1e-5)
+                                clips[arm]=dict(motion=cached_motion.round(4).tolist(),metrics=r['metrics'],curves=curves)
                         continue
                     f,motion=sample(guided,diff,encoder,backbone,item,task,norm,texts[mid],arm,job,pub['common']['backbone']['sha256'],noise)
                     np.testing.assert_allclose(recover_from_ric_torch(torch.from_numpy(f*std+mean)).numpy(),motion,atol=2e-5,rtol=0)
@@ -158,20 +173,38 @@ def run(mode,out):
         compact(directory/'summary.json',dict(all157=summarize(mode,group,ids),asymmetric40=summarize(mode,group,high)))
         groups.append(group);del guided,diff,encoder,backbone
         torch.cuda.empty_cache()
+    if repeat:
+        for j in old['jobs']:
+            if j['sampling_seed']!=DRAW:
+                continue
+            existing={}
+            refs=read(verify(j['references']))
+            for mid in ids:
+                record=read(original/j['id']/'records'/(mid+'.json'))
+                for a in arms:
+                    r=record[a]
+                    assert r['noise']==refs[mid]['noise'] and r['checkpoint']==j['checkpoint']
+                    existing[mid,a]=r['metrics']
+            groups.append(existing)
+        assert len(groups)==9
     pooled={(i,a):{k:float(np.mean([g[i,a][k] for g in groups])) for k in KEYS} for i in ids for a in arms}
-    compact(out/'summary.json',dict(all157=summarize(mode,pooled,ids),asymmetric40=summarize(mode,pooled,high),draw=DRAW,seeds=SEEDS))
+    compact(out/'summary.json',dict(all157=summarize(mode,pooled,ids),asymmetric40=summarize(mode,pooled,high),draws=([DRAW]+draws if repeat else draws),seeds=SEEDS))
     publish(status='completed',finished=count,generated=count//2,eta_seconds=0)
 
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('mode',choices=tuple(UUID));mode=p.parse_args().mode
+    p=argparse.ArgumentParser();p.add_argument('mode',choices=tuple(UUID));p.add_argument('--repeat',action='store_true');args=p.parse_args();mode=args.mode
     assert os.environ['CUDA_VISIBLE_DEVICES']==UUID[mode]
     out=PRIOR.parent/f'patent-forearm-{mode}-20261124-v1'
+    if args.repeat:
+        out=PRIOR.parent/f'patent-forearm-{mode}-replication-20261124-v1'
     out.mkdir(exist_ok=True,parents=True)
     torch.set_num_threads(2)
     with open('/tmp/itm-b0-'+UUID[mode]+'.lock','a') as lock:
         fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
-        try:run(mode,out)
+        if (out/'summary.json').exists() and read(out/'progress.json')['status']=='completed':
+            raise SystemExit(0)
+        try:run(mode,out,args.repeat)
         except Exception as exc:
             path=out/'progress.json';record=read(path) if path.exists() else {}
             compact(path,dict(record,status='failed',error=repr(exc),updated=now().isoformat(timespec='seconds')))

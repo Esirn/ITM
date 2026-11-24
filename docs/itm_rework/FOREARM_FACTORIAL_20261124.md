@@ -16,3 +16,23 @@
 - [GPU 0 实时回看](http://10.21.22.119:8001/static/patent-forearms-20261124.html?experiment=side) · [冻结计划](../../outputs/itm_rework/analysis/patent-forearm-side-20261124-v1/plan.json)
 - [GPU 1 实时回看](http://10.21.22.119:8001/static/patent-forearms-20261124.html?experiment=channel) · [冻结计划](../../outputs/itm_rework/analysis/patent-forearm-channel-20261124-v1/plan.json)
 - [实验入口](../../scripts/run_forearm_factorial_20261124.py) · [昨晚双前臂对照结果](../../outputs/itm_rework/analysis/patent-forearms-20261124-v1/summary.json)
+
+## 首个采样种子的结果与独立噪声复核
+
+20261112 已完成。GPU 0 与 GPU 1 两项各核验 1,884 个输出。在全体 157 个开发来源上先按来源平均三个训练权重，得到下列安装点误差，单位 m/s²。
+
+| 输入条件 | 左前臂 RMSE | 右前臂 RMSE |
+| --- | ---: | ---: |
+| 两侧均正确 | 2.957 | 3.108 |
+| 仅左侧 | 4.662 | 5.037 |
+| 仅右侧 | 5.027 | 4.855 |
+| 关闭 IMU | 6.738 | 6.875 |
+| 仅互换加速度 | 4.749 | 5.009 |
+| 仅互换朝向 | 6.503 | 6.277 |
+| 两者同时互换 | 6.683 | 6.698 |
+
+[单侧实验完整结果](../../outputs/itm_rework/analysis/patent-forearm-side-20261124-v1/summary.json) · [信号分量实验完整结果](../../outputs/itm_rework/analysis/patent-forearm-channel-20261124-v1/summary.json)
+
+后续在两个新的采样种子 20261113、20261114 下原样复核。每组新增 1,884 份动作、复用 1,884 份同种子对照，并独立进行 6 次正确示范回放。页面的新增计数不含回放。对每一组实验，最终汇总将本次六个训练／采样组合与上次三个组合合并；同一来源内先平均九次，再以 157 个来源为单位求配对区间。新增直接比较「仅朝向互换减仅加速度互换」和「仅右侧减仅左侧」。首组首 32 条是开发进度读数。动画用新种子对应的原始特征解码，并展示截至当前已完成的样本。
+
+[GPU 0 实时复核](http://10.21.22.119:8001/static/patent-forearms-20261124.html?experiment=side&repeat=1) · [GPU 1 实时复核](http://10.21.22.119:8001/static/patent-forearms-20261124.html?experiment=channel&repeat=1)

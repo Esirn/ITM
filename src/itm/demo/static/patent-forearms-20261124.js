@@ -1,7 +1,8 @@
 'use strict';
 const requested=new URLSearchParams(location.search).get('experiment');
 const experiment=['side','channel'].includes(requested)?requested:null;
-const root=experiment?'/analysis-assets/patent-forearm-'+experiment+'-20261124-v1':'/analysis-assets/patent-forearms-20261124-v1';
+const repeat=Boolean(experiment) && new URLSearchParams(location.search).get('repeat')==='1';
+const root=experiment?'/analysis-assets/patent-forearm-'+experiment+(repeat?'-replication':'')+'-20261124-v1':'/analysis-assets/patent-forearms-20261124-v1';
 const get=id=>document.getElementById(id);
 const sources=experiment==='side'?['paired','left','right','off']:experiment==='channel'?['paired','acc_swap','ori_swap','swapped']:['paired','swapped','off'];
 const names={gt:'原始动作 GT',paired:'正确示范',swapped:'左右槽互换',off:'关闭 IMU',left:'仅左前臂',right:'仅右前臂',acc_swap:'仅加速度互换',ori_swap:'仅朝向互换'};
@@ -70,7 +71,7 @@ async function refresh(){
   const old=get('source').value;get('source').replaceChildren(...list.ids.map(id=>new Option(id,id)));
   get('review').hidden=false;if(old)get('source').value=old;else await select();
  }
- for(const [id,path,title] of [['first','first32.json','首权重、首采样种子 · 32 来源'],['full','summary.json',experiment?'三权重 × 固定采样种子 · 157 来源':'三权重 × 三次采样 · 157 来源']]){
+ for(const [id,path,title] of [['first','first32.json','首权重、首采样种子 · 32 来源'],['full','summary.json',experiment&&!repeat?'三权重 × 固定采样种子 · 157 来源':'三权重 × 三次采样 · 157 来源']]){
   if(get(id)||(id==='first'?p.finished<32*sources.length:p.status!=='completed'))continue;
   const r=await read(path,true);if(!r)continue;
   const div=document.createElement('div');div.id=id;const h=document.createElement('h3');h.textContent=title;
@@ -83,7 +84,8 @@ get('play').onclick=()=>{playing=!playing;get('play').textContent=playing?'暂�
 setInterval(()=>{if(playing&&sample){get('frame').value=(Number(get('frame').value)+1)%sample.gt.length;draw();}},50);
 if(experiment){
  const title=experiment==='side'?'GPU 0 · 单侧佩戴对照':'GPU 1 · 加速度与朝向对照';
- document.title=title;document.querySelector('header strong').textContent=title;
+ document.title=title+(repeat?' · 采样重复':'');document.querySelector('header strong').textContent=document.title;
+ if(repeat)document.querySelector('#review h2').textContent='首个新增采样种子 20261113 · 配对回看';
  document.querySelector('main h2').textContent='实验进度';
  document.querySelector('a[href$="run.log"]').href=root+'/run.log';
  const caption=document.querySelector('#signals').previousElementSibling;
