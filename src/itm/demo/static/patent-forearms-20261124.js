@@ -3,6 +3,9 @@ const requested=new URLSearchParams(location.search).get('experiment');
 const repeatDraw=new URLSearchParams(location.search).get('draw');
 const worker=new URLSearchParams(location.search).get('gpu');
 const test=requested==='test' && ['0','1'].includes(worker);
+const grid=test && new URLSearchParams(location.search).get('grid')==='1';
+const gridRoot='/analysis-assets/patent-forearm-test-grid-20261127-v1';
+let gridJob='', gridPlan=null;
 const testRoot='/analysis-assets/patent-forearm-test-20261126-v1';
 const combined=test||requested==='combined' && ['0','1'].includes(worker);
 const combinedRoot='/analysis-assets/patent-forearm-combined-20261126-v1';
@@ -13,7 +16,7 @@ const stress=['delay','mount'].includes(requested);
 const experiment=feedback||stress||['side','channel'].includes(requested)?requested:null;
 const repeat=Boolean(experiment) && !feedback && !stress && new URLSearchParams(location.search).get('repeat')==='1';
 const feedbackRoot='/analysis-assets/patent-forearm-feedback-20261126-v1';
-const root=test?testRoot+'/'+worker:combined?combinedRoot+'/'+worker:replication?repeatRoot+'/'+repeatDraw:feedback?feedbackRoot+'/'+experiment:stress?'/analysis-assets/patent-forearm-'+experiment+'-20261126-v1':experiment?'/analysis-assets/patent-forearm-'+experiment+(repeat?'-replication':'')+'-20261124-v1':'/analysis-assets/patent-forearms-20261124-v1';
+const root=grid?gridRoot+'/'+worker:test?testRoot+'/'+worker:combined?combinedRoot+'/'+worker:replication?repeatRoot+'/'+repeatDraw:feedback?feedbackRoot+'/'+experiment:stress?'/analysis-assets/patent-forearm-'+experiment+'-20261126-v1':experiment?'/analysis-assets/patent-forearm-'+experiment+(repeat?'-replication':'')+'-20261124-v1':'/analysis-assets/patent-forearms-20261124-v1';
 const get=id=>document.getElementById(id);
 const sources=combined?['paired','shared','local','combined']:replication?['paired','shared','local']:feedback?['paired',experiment]:stress?['paired','mild','large','muted']:experiment==='side'?['paired','left','right','off']:experiment==='channel'?['paired','acc_swap','ori_swap','swapped']:['paired','swapped','off'];
 const names={gt:'原始动作 GT',paired:'正确示范',swapped:'左右槽互换',off:'关闭 IMU',left:'仅左前臂',right:'仅右前臂',acc_swap:'仅加速度互换',ori_swap:'仅朝向互换'};
@@ -24,7 +27,8 @@ const edges=[[0,1],[1,4],[4,7],[7,10],[0,2],[2,5],[5,8],[8,11],[0,3],[3,6],[6,9]
 let sample,playing=false,request=0;
 const visibleArms=()=>combined?sources:feedback?['paired','shared','local'].filter(a=>sample?.clips[a]):sources;
 async function read(path,optional=false){
- const response=await fetch(root+'/'+path,{cache:'no-store'});
+ const base=grid && path!=='progress.json'?root+'/'+gridJob:root;
+ const response=await fetch(base+'/'+path,{cache:'no-store'});
  if(optional&&response.status===404)return null;
  if(!response.ok)throw Error('无法读取 '+path+' ('+response.status+')');
  return response.json();
@@ -105,6 +109,24 @@ async function refresh(){
  get('state').textContent=[states[p.status]||p.status,p.error||p.message||p.job||'',p.status==='running'?'预计剩余 '+endTime(p.eta_seconds,p.updated):'',p.status==='waiting'&&Number.isFinite(p.predecessor_eta_seconds)?'上批预计剩余 '+Math.ceil(p.predecessor_eta_seconds/60)+' 分钟':'','更新 '+p.updated].filter(Boolean).join(' · ');
  get('progress').max=p.total;get('progress').value=p.finished;get('counts').textContent='已核验 '+p.finished+'/'+p.total+' 个输出；新增采样 '+p.generated+'/'+p.planned_new;
  if(p.finished<sources.length)return;
+ if(grid){
+  if(!gridPlan)gridPlan=await (await fetch(gridRoot+'/plan.json')).json();
+  const jobs=gridPlan.jobs.filter((j,i)=>i%2===Number(worker));
+  let choice=get('grid-job');
+  if(!choice){
+   const label=document.createElement('label');label.textContent='回看权重与采样种子 ';
+   choice=document.createElement('select');choice.id='grid-job';choice.add(new Option('跟随当前实验',''));
+   jobs.forEach(j=>choice.add(new Option(j.training_seed+' / '+j.sampling_seed,j.id)));
+   choice.onchange=update;label.append(choice);get('review').prepend(label);
+  }
+  jobs.forEach((j,i)=>choice.options[i+1].disabled=i>p.cell_index);
+  const selected=choice.value||p.job;
+  if(gridJob!==selected){
+   gridJob=selected;sample=null;playing=false;request++;get('source').replaceChildren();get('reports').replaceChildren();
+   get('review').querySelector('h2').textContent=selected+' · 固定首 32 个来源';
+  }
+  get('counts').textContent='本卡 '+p.generated+'/'+p.planned_new+' 个动作 · 当前组合 '+p.cell_sources+'/512 个来源 · 本组合预计剩余 '+endTime(p.cell_eta_seconds,p.updated);
+ }
  const list=await read('review_index.json',true);
  if(list&&list.ids.length!==get('source').options.length){
   const old=get('source').value;get('source').replaceChildren(...list.ids.map(id=>new Option(id,id)));
@@ -125,11 +147,18 @@ async function refresh(){
    section.append(title,table(report.all157.means,['paired','shared','local']),link);get('reports').append(section);}
  }
  if(test){
-  for(const [id,file,title] of [['test-pilot','first32.json','预定首组 · 32 个 test 来源'],['test-full','summary.json','全部 512 个 test 来源']]){
-   if(get(id)||(file==='first32.json'?p.generated<64:p.status!=='completed'))continue;
-   const response=await fetch(testRoot+'/'+file,{cache:'no-store'});if(!response.ok)continue;
+  const reportRoot=grid?root+'/'+gridJob:testRoot;
+  const reports=[['test-pilot',reportRoot+'/first32.json','预定首组 · 32 个 test 来源'],['test-full',reportRoot+'/summary.json','全部 512 个 test 来源']];
+  if(grid)reports.push(['test-grid',gridRoot+'/summary.json','三份权重 × 三次采样 · 512 个来源']);
+  for(const [id,url,title] of reports){
+   if(get(id))continue;
+   if(grid){
+    if(id==='test-grid' && p.status!=='completed')continue;
+    if(gridJob===p.job && (id==='test-pilot'?p.cell_sources<32:id==='test-full' && p.cell_sources<512))continue;
+   }else if(id==='test-pilot'?p.generated<64:p.status!=='completed')continue;
+   const response=await fetch(url,{cache:'no-store'});if(!response.ok)continue;
    const report=await response.json(),section=document.createElement('section'),h=document.createElement('h3'),link=document.createElement('a');
-   section.id=id;h.textContent=title;link.href=testRoot+'/'+file;link.textContent='配对差值、区间与质量指标分母';
+   section.id=id;h.textContent=title;link.href=url;link.textContent='配对差值、区间与质量指标分母';
    section.append(h,table(report.means),quality(report),link);
    if(report.generation){
     const t=document.createElement('table'),keys=['Matching','R@1','R@2','R@3','FID','Diversity_300'];
@@ -174,7 +203,7 @@ get('frame').oninput=draw;get('side').onchange=draw;
 get('play').onclick=()=>{playing=!playing;get('play').textContent=playing?'暂停':'播放';};
 setInterval(()=>{if(playing&&sample){get('frame').value=(Number(get('frame').value)+1)%sample.gt.length;draw();}},50);
 if(experiment){
- const title=test?('GPU '+worker+' · 双前臂反馈 · 来源隔离 test'):combined?('GPU '+worker+' · 双前臂共同与差异修正'):replication?('GPU '+(repeatDraw==='20261113'?'0':'1')+' · 双前臂三路复核 · 采样 '+repeatDraw):feedback?(experiment==='shared'?'GPU 0 · 双前臂共同平移反馈':'GPU 1 · 左右臂分别绕肩修正'):stress?(experiment==='delay'?'GPU 0 · 单侧前臂延迟':'GPU 1 · 单侧安装偏角'):experiment==='side'?'GPU 0 · 单侧佩戴对照':'GPU 1 · 加速度与朝向对照';
+ const title=grid?('GPU '+worker+' · 双前臂 test 跨种子复核'):test?('GPU '+worker+' · 双前臂反馈 · 来源隔离 test'):combined?('GPU '+worker+' · 双前臂共同与差异修正'):replication?('GPU '+(repeatDraw==='20261113'?'0':'1')+' · 双前臂三路复核 · 采样 '+repeatDraw):feedback?(experiment==='shared'?'GPU 0 · 双前臂共同平移反馈':'GPU 1 · 左右臂分别绕肩修正'):stress?(experiment==='delay'?'GPU 0 · 单侧前臂延迟':'GPU 1 · 单侧安装偏角'):experiment==='side'?'GPU 0 · 单侧佩戴对照':'GPU 1 · 加速度与朝向对照';
  document.title=title+(repeat?' · 采样重复':'');document.querySelector('header strong').textContent=document.title;
  if(replication)document.querySelector('#review h2').textContent='首个权重 20261012 · 采样 '+(combined?(worker==='0'?'20261113':'20261114'):repeatDraw)+' · 配对回看';
  if(test)document.querySelector('#review h2').textContent='test 动作对照 · 权重 20261012 · 采样 20261112';
