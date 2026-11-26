@@ -52,3 +52,5 @@ tail -n 3 -f outputs/itm_rework/analysis/patent-feedback-20261123-v1/run.log
 
 - [采样 20261113 进度与回看](http://10.21.22.119:8001/static/paired-challenges-20261120.html?run=patent-feedback&draw=20261113) · [冻结计划](../../outputs/itm_rework/analysis/patent-head-draw-20261113-20261126-v1/plan.json)
 - [采样 20261114 进度与回看](http://10.21.22.119:8001/static/paired-challenges-20261120.html?run=patent-feedback&draw=20261114) · [冻结计划](../../outputs/itm_rework/analysis/patent-head-draw-20261114-20261126-v1/plan.json)
+
+两次新增采样已完成。按 157 个验证来源配对，在每个来源内平均三份权重和三次采样，相对弱反馈，平滑反馈使全身 jerk 降低 2.884 m/s³（95% 区间 −3.796 至 −1.997），头部条件加速度 RMSE 增加 0.031 m/s²（+0.020 至 +0.044），文本 Matching 差值为 −0.0009（−0.0052 至 +0.0033）。前两项支持在精度与平滑程度之间取舍，第三项未显示稳定方向。[九组合并结果](../../outputs/itm_rework/analysis/patent-head-all-draws-20261126-v1/summary.json)
