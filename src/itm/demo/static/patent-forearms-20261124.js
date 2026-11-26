@@ -2,7 +2,9 @@
 const requested=new URLSearchParams(location.search).get('experiment');
 const repeatDraw=new URLSearchParams(location.search).get('draw');
 const worker=new URLSearchParams(location.search).get('gpu');
-const combined=requested==='combined' && ['0','1'].includes(worker);
+const test=requested==='test' && ['0','1'].includes(worker);
+const testRoot='/analysis-assets/patent-forearm-test-20261126-v1';
+const combined=test||requested==='combined' && ['0','1'].includes(worker);
 const combinedRoot='/analysis-assets/patent-forearm-combined-20261126-v1';
 const replication=combined||requested==='replicate' && ['20261113','20261114'].includes(repeatDraw);
 const feedback=replication||['shared','local'].includes(requested);
@@ -11,7 +13,7 @@ const stress=['delay','mount'].includes(requested);
 const experiment=feedback||stress||['side','channel'].includes(requested)?requested:null;
 const repeat=Boolean(experiment) && !feedback && !stress && new URLSearchParams(location.search).get('repeat')==='1';
 const feedbackRoot='/analysis-assets/patent-forearm-feedback-20261126-v1';
-const root=combined?combinedRoot+'/'+worker:replication?repeatRoot+'/'+repeatDraw:feedback?feedbackRoot+'/'+experiment:stress?'/analysis-assets/patent-forearm-'+experiment+'-20261126-v1':experiment?'/analysis-assets/patent-forearm-'+experiment+(repeat?'-replication':'')+'-20261124-v1':'/analysis-assets/patent-forearms-20261124-v1';
+const root=test?testRoot+'/'+worker:combined?combinedRoot+'/'+worker:replication?repeatRoot+'/'+repeatDraw:feedback?feedbackRoot+'/'+experiment:stress?'/analysis-assets/patent-forearm-'+experiment+'-20261126-v1':experiment?'/analysis-assets/patent-forearm-'+experiment+(repeat?'-replication':'')+'-20261124-v1':'/analysis-assets/patent-forearms-20261124-v1';
 const get=id=>document.getElementById(id);
 const sources=combined?['paired','shared','local','combined']:replication?['paired','shared','local']:feedback?['paired',experiment]:stress?['paired','mild','large','muted']:experiment==='side'?['paired','left','right','off']:experiment==='channel'?['paired','acc_swap','ori_swap','swapped']:['paired','swapped','off'];
 const names={gt:'原始动作 GT',paired:'正确示范',swapped:'左右槽互换',off:'关闭 IMU',left:'仅左前臂',right:'仅右前臂',acc_swap:'仅加速度互换',ori_swap:'仅朝向互换'};
@@ -122,6 +124,24 @@ async function refresh(){
    const link=document.createElement('a');link.href=feedbackRoot+'/summary.json';link.textContent='三种方法的配对差值及 95% 区间';
    section.append(title,table(report.all157.means,['paired','shared','local']),link);get('reports').append(section);}
  }
+ if(test){
+  for(const [id,file,title] of [['test-pilot','first32.json','预定首组 · 32 个 test 来源'],['test-full','summary.json','全部 512 个 test 来源']]){
+   if(get(id)||(file==='first32.json'?p.generated<64:p.status!=='completed'))continue;
+   const response=await fetch(testRoot+'/'+file,{cache:'no-store'});if(!response.ok)continue;
+   const report=await response.json(),section=document.createElement('section'),h=document.createElement('h3'),link=document.createElement('a');
+   section.id=id;h.textContent=title;link.href=testRoot+'/'+file;link.textContent='配对差值、区间与质量指标分母';
+   section.append(h,table(report.means),quality(report),link);
+   if(report.generation){
+    const t=document.createElement('table'),keys=['Matching','R@1','R@2','R@3','FID','Diversity_300'];
+    for(const cells of [['条件',...keys],...sources.map(a=>[names[a],...keys.map(k=>report.generation[a][k].toFixed(3))])]){
+     const row=t.insertRow();for(const v of cells)row.insertCell().textContent=v;
+    }
+    section.append(t);
+   }
+   get('reports').append(section);
+  }
+  return;
+ }
  if(combined && p.generated>=32 && !get('combined-pilot')){
   const response=await fetch(combinedRoot+'/first32.json',{cache:'no-store'});
   if(response.ok){
@@ -154,9 +174,10 @@ get('frame').oninput=draw;get('side').onchange=draw;
 get('play').onclick=()=>{playing=!playing;get('play').textContent=playing?'暂停':'播放';};
 setInterval(()=>{if(playing&&sample){get('frame').value=(Number(get('frame').value)+1)%sample.gt.length;draw();}},50);
 if(experiment){
- const title=combined?('GPU '+worker+' · 双前臂共同与差异修正'):replication?('GPU '+(repeatDraw==='20261113'?'0':'1')+' · 双前臂三路复核 · 采样 '+repeatDraw):feedback?(experiment==='shared'?'GPU 0 · 双前臂共同平移反馈':'GPU 1 · 左右臂分别绕肩修正'):stress?(experiment==='delay'?'GPU 0 · 单侧前臂延迟':'GPU 1 · 单侧安装偏角'):experiment==='side'?'GPU 0 · 单侧佩戴对照':'GPU 1 · 加速度与朝向对照';
+ const title=test?('GPU '+worker+' · 双前臂反馈 · 来源隔离 test'):combined?('GPU '+worker+' · 双前臂共同与差异修正'):replication?('GPU '+(repeatDraw==='20261113'?'0':'1')+' · 双前臂三路复核 · 采样 '+repeatDraw):feedback?(experiment==='shared'?'GPU 0 · 双前臂共同平移反馈':'GPU 1 · 左右臂分别绕肩修正'):stress?(experiment==='delay'?'GPU 0 · 单侧前臂延迟':'GPU 1 · 单侧安装偏角'):experiment==='side'?'GPU 0 · 单侧佩戴对照':'GPU 1 · 加速度与朝向对照';
  document.title=title+(repeat?' · 采样重复':'');document.querySelector('header strong').textContent=document.title;
  if(replication)document.querySelector('#review h2').textContent='首个权重 20261012 · 采样 '+(combined?(worker==='0'?'20261113':'20261114'):repeatDraw)+' · 配对回看';
+ if(test)document.querySelector('#review h2').textContent='test 动作对照 · 权重 20261012 · 采样 20261112';
  if(repeat)document.querySelector('#review h2').textContent='首个新增采样种子 20261113 · 配对回看';
  document.querySelector('main h2').textContent='实验进度';
  document.querySelector('a[href$="run.log"]').href=root+'/run.log';
