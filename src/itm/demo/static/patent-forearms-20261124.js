@@ -1,23 +1,26 @@
 'use strict';
 const requested=new URLSearchParams(location.search).get('experiment');
 const repeatDraw=new URLSearchParams(location.search).get('draw');
-const replication=requested==='replicate' && ['20261113','20261114'].includes(repeatDraw);
+const worker=new URLSearchParams(location.search).get('gpu');
+const combined=requested==='combined' && ['0','1'].includes(worker);
+const combinedRoot='/analysis-assets/patent-forearm-combined-20261126-v1';
+const replication=combined||requested==='replicate' && ['20261113','20261114'].includes(repeatDraw);
 const feedback=replication||['shared','local'].includes(requested);
 const repeatRoot='/analysis-assets/patent-forearm-feedback-repeat-20261126-v1';
 const stress=['delay','mount'].includes(requested);
 const experiment=feedback||stress||['side','channel'].includes(requested)?requested:null;
 const repeat=Boolean(experiment) && !feedback && !stress && new URLSearchParams(location.search).get('repeat')==='1';
 const feedbackRoot='/analysis-assets/patent-forearm-feedback-20261126-v1';
-const root=replication?repeatRoot+'/'+repeatDraw:feedback?feedbackRoot+'/'+experiment:stress?'/analysis-assets/patent-forearm-'+experiment+'-20261126-v1':experiment?'/analysis-assets/patent-forearm-'+experiment+(repeat?'-replication':'')+'-20261124-v1':'/analysis-assets/patent-forearms-20261124-v1';
+const root=combined?combinedRoot+'/'+worker:replication?repeatRoot+'/'+repeatDraw:feedback?feedbackRoot+'/'+experiment:stress?'/analysis-assets/patent-forearm-'+experiment+'-20261126-v1':experiment?'/analysis-assets/patent-forearm-'+experiment+(repeat?'-replication':'')+'-20261124-v1':'/analysis-assets/patent-forearms-20261124-v1';
 const get=id=>document.getElementById(id);
-const sources=replication?['paired','shared','local']:feedback?['paired',experiment]:stress?['paired','mild','large','muted']:experiment==='side'?['paired','left','right','off']:experiment==='channel'?['paired','acc_swap','ori_swap','swapped']:['paired','swapped','off'];
+const sources=combined?['paired','shared','local','combined']:replication?['paired','shared','local']:feedback?['paired',experiment]:stress?['paired','mild','large','muted']:experiment==='side'?['paired','left','right','off']:experiment==='channel'?['paired','acc_swap','ori_swap','swapped']:['paired','swapped','off'];
 const names={gt:'原始动作 GT',paired:'正确示范',swapped:'左右槽互换',off:'关闭 IMU',left:'仅左前臂',right:'仅右前臂',acc_swap:'仅加速度互换',ori_swap:'仅朝向互换'};
-if(feedback)Object.assign(names,{paired:'相同 IMU 条件 · 无采样反馈',shared:'全身共同平移反馈',local:'左右臂分别绕肩修正'});
+if(feedback)Object.assign(names,{combined:'共同平移＋双臂差异修正',paired:'相同 IMU 条件 · 无采样反馈',shared:'全身共同平移反馈',local:'左右臂分别绕肩修正'});
 if(stress)Object.assign(names,{mild:experiment==='delay'?'单侧延迟 100 ms':'单侧偏转 15°',large:experiment==='delay'?'单侧延迟 150 ms':'单侧偏转 30°',muted:'关闭受干预侧'});
 const colors=['#28343b','#276aa4','#d27a30','#348558','#8545a1'];
 const edges=[[0,1],[1,4],[4,7],[7,10],[0,2],[2,5],[5,8],[8,11],[0,3],[3,6],[6,9],[9,12],[12,15],[9,13],[13,16],[16,18],[18,20],[9,14],[14,17],[17,19],[19,21]];
 let sample,playing=false,request=0;
-const visibleArms=()=>feedback?['paired','shared','local'].filter(a=>sample?.clips[a]):sources;
+const visibleArms=()=>combined?sources:feedback?['paired','shared','local'].filter(a=>sample?.clips[a]):sources;
 async function read(path,optional=false){
  const response=await fetch(root+'/'+path,{cache:'no-store'});
  if(optional&&response.status===404)return null;
@@ -60,7 +63,7 @@ function draw(){
  }
  const ctx=get('signals').getContext('2d'), side=get('side').value;
  const curves=visibleArms().map(a=>sample.clips[a].curves[side]);
- if(feedback)get('signals').previousElementSibling.textContent=['黑线为输入',...visibleArms().map((a,i)=>['蓝','橙','绿'][i]+'线为'+names[a])].join('，');
+ if(feedback)get('signals').previousElementSibling.textContent=['黑线为输入',...visibleArms().map((a,i)=>['蓝','橙','绿','紫'][i]+'线为'+names[a])].join('，');
  const all=[curves[0].input,...curves.map(c=>c.prediction)], n=all[0].length;
  const ymax=Math.max(1,...all.flat());ctx.clearRect(0,0,900,160);
  all.forEach((v,i)=>{ctx.strokeStyle=colors[i];ctx.lineWidth=2;ctx.beginPath();v.forEach((s,k)=>{
@@ -119,16 +122,26 @@ async function refresh(){
    const link=document.createElement('a');link.href=feedbackRoot+'/summary.json';link.textContent='三种方法的配对差值及 95% 区间';
    section.append(title,table(report.all157.means,['paired','shared','local']),link);get('reports').append(section);}
  }
+ if(combined && p.generated>=32 && !get('combined-pilot')){
+  const response=await fetch(combinedRoot+'/first32.json',{cache:'no-store'});
+  if(response.ok){
+   const r=await response.json(),section=document.createElement('section'),h=document.createElement('h3'),link=document.createElement('a');
+   section.id='combined-pilot';h.textContent='32 个共同来源 · 同一权重、两次采样';
+   link.href=combinedRoot+'/first32.json';link.textContent='逐来源配对差值与 95% 区间';
+   section.append(h,table(r.means),quality(r),link);get('reports').append(section);
+  }
+ }
  if(replication && p.status==='completed' && !get('nine-cells')){
-  const response=await fetch(repeatRoot+'/summary.json',{cache:'no-store'});
+  const reportRoot=combined?combinedRoot:repeatRoot;
+  const response=await fetch(reportRoot+'/summary.json',{cache:'no-store'});
   if(response.ok){
    const report=await response.json(),section=document.createElement('section'),title=document.createElement('h3'),link=document.createElement('a');
    section.id='nine-cells';title.textContent='三权重 × 三次采样 · 全部 157 来源';
-   link.href=repeatRoot+'/summary.json';link.textContent='全体及左右差异较大 40 条的配对区间';
+   link.href=reportRoot+'/summary.json';link.textContent='全体及左右差异较大 40 条的配对区间';
    section.append(title,table(report.all157.means),quality(report.all157),link);get('reports').append(section);
   }
  }
- for(const [id,path,title] of [['first','first32.json','首权重、首采样种子 · 32 来源'],['full','summary.json',feedback||experiment&&!repeat&&!stress?'三权重 × 固定采样种子 · 157 来源':'三权重 × 三次采样 · 157 来源']]){
+ for(const [id,path,title] of [['first','first32.json','首权重、首采样种子 · 32 来源'],['full','summary.json',combined?'本卡全部权重与噪声组合 · 157 来源':feedback||experiment&&!repeat&&!stress?'三权重 × 固定采样种子 · 157 来源':'三权重 × 三次采样 · 157 来源']]){
   if(get(id)||(id==='first'?p.finished<32*sources.length:p.status!=='completed'))continue;
   const jointPilot=feedback&&!replication&&id==='first';
   const r=await read(jointPilot?'../first32.json':path,true);if(!r)continue;
@@ -141,9 +154,9 @@ get('frame').oninput=draw;get('side').onchange=draw;
 get('play').onclick=()=>{playing=!playing;get('play').textContent=playing?'暂停':'播放';};
 setInterval(()=>{if(playing&&sample){get('frame').value=(Number(get('frame').value)+1)%sample.gt.length;draw();}},50);
 if(experiment){
- const title=replication?('GPU '+(repeatDraw==='20261113'?'0':'1')+' · 双前臂三路复核 · 采样 '+repeatDraw):feedback?(experiment==='shared'?'GPU 0 · 双前臂共同平移反馈':'GPU 1 · 左右臂分别绕肩修正'):stress?(experiment==='delay'?'GPU 0 · 单侧前臂延迟':'GPU 1 · 单侧安装偏角'):experiment==='side'?'GPU 0 · 单侧佩戴对照':'GPU 1 · 加速度与朝向对照';
+ const title=combined?('GPU '+worker+' · 双前臂共同与差异修正'):replication?('GPU '+(repeatDraw==='20261113'?'0':'1')+' · 双前臂三路复核 · 采样 '+repeatDraw):feedback?(experiment==='shared'?'GPU 0 · 双前臂共同平移反馈':'GPU 1 · 左右臂分别绕肩修正'):stress?(experiment==='delay'?'GPU 0 · 单侧前臂延迟':'GPU 1 · 单侧安装偏角'):experiment==='side'?'GPU 0 · 单侧佩戴对照':'GPU 1 · 加速度与朝向对照';
  document.title=title+(repeat?' · 采样重复':'');document.querySelector('header strong').textContent=document.title;
- if(replication)document.querySelector('#review h2').textContent='首个权重 20261012 · 采样 '+repeatDraw+' · 配对回看';
+ if(replication)document.querySelector('#review h2').textContent='首个权重 20261012 · 采样 '+(combined?(worker==='0'?'20261113':'20261114'):repeatDraw)+' · 配对回看';
  if(repeat)document.querySelector('#review h2').textContent='首个新增采样种子 20261113 · 配对回看';
  document.querySelector('main h2').textContent='实验进度';
  document.querySelector('a[href$="run.log"]').href=root+'/run.log';
