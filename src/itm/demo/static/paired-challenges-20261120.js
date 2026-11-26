@@ -1,7 +1,9 @@
 'use strict';
 const query=new URLSearchParams(location.search);
 const replication=query.get('run')==='patent-feedback';
-const replicationRoot='/analysis-assets/patent-feedback-20261123-v1';
+const drawSeeds=['20261112','20261113','20261114'];
+const selectedDraw=drawSeeds.includes(query.get('draw'))?query.get('draw'):drawSeeds[0];
+const replicationRoot=selectedDraw===drawSeeds[0]?'/analysis-assets/patent-feedback-20261123-v1':'/analysis-assets/patent-head-draw-'+selectedDraw+'-20261126-v1';
 const seeds=['20261012','20261013','20261014'];
 const selectedSeed=seeds.includes(query.get('seed'))?query.get('seed'):seeds[0];
 const root=replication?replicationRoot+'/'+selectedSeed:'/analysis-assets/paired-challenges-20261120-v1';
@@ -86,6 +88,10 @@ function initReplication(){
  select.replaceChildren(...seeds.map(seed=>new Option(seed,seed)));select.value=selectedSeed;
  select.onchange=()=>{query.set('seed',select.value);location.search=query.toString();};
  label.append(select);$('group').closest('fieldset').prepend(label);
+ const drawLabel=document.createElement('label'),drawSelect=document.createElement('select');
+ drawLabel.textContent='采样种子 ';drawSelect.replaceChildren(...drawSeeds.map(d=>new Option(d,d)));drawSelect.value=selectedDraw;
+ drawSelect.onchange=()=>{query.set('draw',drawSelect.value);location.search=query.toString();};
+ drawLabel.append(drawSelect);label.after(drawLabel);
  delete cols.wrist_speed;delete cols.wrist_above_elbow;
  const report=document.createElement('section');report.id='replication-results';$('summary').after(report);
 }
@@ -104,7 +110,7 @@ async function refreshReplication(){
   '全队列预计剩余 '+duration(progress.eta_seconds),eta?'预计 '+eta+'（UTC+8）结束':'',progress.eta_stage32_seconds!=null?'32 来源预计剩余 '+duration(progress.eta_stage32_seconds):'',
   '更新于 '+progress.updated,progress.error||''].filter(Boolean).join(' · ');
  const results=$('replication-results');
- if(!document.getElementById('correction-result')){
+ if(selectedDraw===drawSeeds[0] && !document.getElementById('correction-result')){
   const r=await fetch(replicationRoot+'/matched_single_step_157.json',{cache:'no-store'});
   if(r.ok){
    const data=await r.json(), div=document.createElement('div');div.id='correction-result';
@@ -134,6 +140,11 @@ async function refreshReplication(){
  }
  if(progress.status==='completed' && !document.getElementById('full-result')){
   const a=document.createElement('a');a.id='full-result';a.href=replicationRoot+'/summary.json';a.textContent='157 来源三权重汇总';results.append(a);
+ }
+ if(progress.status==='completed' && !document.getElementById('nine-cell-result')){
+  const url='/analysis-assets/patent-head-all-draws-20261126-v1/summary.json';
+  const r=await fetch(url,{method:'HEAD',cache:'no-store'});
+  if(r.ok){const a=document.createElement('a');a.id='nine-cell-result';a.href=url;a.textContent='三权重 × 三次采样联合结果';results.append(' · ',a);}
  }
  if(Number(selectedSeed)>progress.seed){$('caption').textContent='该权重正在队列中等待';return;}
  const res=await fetch(root+'/live.json',{cache:'no-store'});

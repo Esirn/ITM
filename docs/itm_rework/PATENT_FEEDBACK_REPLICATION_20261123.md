@@ -43,3 +43,12 @@ tail -n 3 -f outputs/itm_rework/analysis/patent-feedback-20261123-v1/run.log
 在新增 24 条上，完整动作的平均 jerk 降低，同时头部加速度误差小幅上升。文本 Matching 的差值区间覆盖零。这个权重和采样种子支持将平滑系数表述为控制精度与动作平滑性的取舍。[各组四路均值及配对区间](../../outputs/itm_rework/analysis/patent-feedback-20261123-v1/stage32.json)
 
 首批 128 个输出落盘后，初版汇总因无足接触帧时脚速为空而停止。修订后按四种方法均有有效值的共同来源汇总每项指标并登记分母。接触期脚速有 30 个共同来源，接触覆盖率及三项主指标各有 32 个。按样本身份和特征散列复用已有输出后进入扩展采样。[故障记录](../../outputs/itm_rework/analysis/patent-feedback-20261123-v1/stage32-reducer-failure.json) · [汇总修订身份](../../outputs/itm_rework/analysis/patent-feedback-20261123-v1/aggregation-v2.json)
+
+## 11 月 26 日补齐两次采样
+
+首个采样种子 20261112 的 157 来源、三权重结果显示，相对较弱原反馈，平滑反馈使平均全身 jerk 降低 2.720 m/s³，头部加速度 RMSE 增加 0.034 m/s²。此次固定数据、权重、文本、反馈时刻及反馈强度，分别用物理 GPU 0 和 1 检验采样种子 20261113 和 20261114。
+
+两卡各比较 1,884 份输出。GPU 0 复用 942 份同噪声历史对照，新增 942 份；GPU 1 有 700 份可逐项核验的对照，新增 1,184 份。缺失的无反馈或原反馈对照亦使用该来源的既定噪声重新生成。每个采样种子完成时保存其三权重结果；两张卡完成后，程序在每个来源内先平均九个权重与噪声组合，再按 157 个来源计算配对区间。无接触帧的脚速保留缺失，按共同有效来源汇总。
+
+- [采样 20261113 进度与回看](http://10.21.22.119:8001/static/paired-challenges-20261120.html?run=patent-feedback&draw=20261113) · [冻结计划](../../outputs/itm_rework/analysis/patent-head-draw-20261113-20261126-v1/plan.json)
+- [采样 20261114 进度与回看](http://10.21.22.119:8001/static/paired-challenges-20261120.html?run=patent-feedback&draw=20261114) · [冻结计划](../../outputs/itm_rework/analysis/patent-head-draw-20261114-20261126-v1/plan.json)
