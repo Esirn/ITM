@@ -1,0 +1,12 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同一双前臂示范的多次生成</title><link rel="stylesheet" href="/static/experiment-review.css">
+<style>main{max-width:1150px;margin:auto}section,fieldset{margin:1.3rem 0}fieldset{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}label{display:inline-flex;gap:.3rem;align-items:center}canvas{background:#f5f8fa;max-width:100%}#poses{display:flex;flex-wrap:wrap;gap:1rem}figure{margin:0}table{border-collapse:collapse}td,th{border-bottom:1px solid #ddd;padding:.4rem;text-align:right;font-variant-numeric:tabular-nums}section{overflow:auto}progress{width:12rem}</style>
+<header><a href="/">ITM</a><strong>同一双前臂示范的多次生成</strong></header><main>
+<section><h2>采样进度</h2><div id="queues"></div></section>
+<fieldset><legend>固定条件回放</legend><label>权重 <select id="weight"></select></label><label>来源 <select id="source"></select></label>
+<label>方法 <select id="method"></select></label><label>采样 A <select id="a"></select></label><label>采样 B <select id="b"></select></label></fieldset>
+<p id="caption"></p><div id="poses"></div><button id="play">播放</button> <label>帧 <input type="range" id="frame" value="0" min="0" max="0"> <output id="time"></output></label>
+<section><h3>当前两次生成</h3><div id="single"></div></section>
+<section><h3>当前来源 · 十次采样</h3><div id="condition"></div></section>
+<section><h3>固定 32 个来源</h3><div id="population"></div></section><p role="status" id="error"></p>
+</main><script src="/static/forearm-conditional-mm.js"></script></html>
