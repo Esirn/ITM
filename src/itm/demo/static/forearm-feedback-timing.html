@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>双前臂反馈时机对照</title><link rel="stylesheet" href="/static/experiment-review.css">
+<style>
+main{max-width:1200px;margin:auto;padding:1rem}#panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:.4rem}figure{margin:0}canvas{width:100%;background:#f1f5f5}section{overflow:auto;margin:1.4rem 0}td,th{padding:.45rem;text-align:right;font-variant-numeric:tabular-nums}td:first-child,th:first-child{text-align:left}label,button{margin-right:.6rem}
+</style>
+<header><a href="/">ITM</a><strong>双前臂反馈时机对照</strong></header>
+<main><p id="status" role="status"></p><a href="/analysis-assets/patent-forearm-feedback-timing-20261129-v1/run.log">运行日志</a>
+<section><h2>157 个开发来源 · 三份权重 × 三次采样</h2><p>四路共用文本、双前臂 IMU、权重和采样噪声。生成后连续修正使用与采样中反馈相同的算子，每次最多移动 5 cm。</p><div id="summary"></div></section>
+<section><h2>同一来源的动作回放</h2><label>来源 <select id="source"></select></label><label>视角 <select id="camera"><option value="-0.65">斜视</option><option value="0">正视</option><option value="1.571">侧视</option></select></label>
+<p id="caption"></p><div id="panels"></div><button id="play">播放</button><label>时间 <input type="range" id="frame" value="0" min="0" max="0"></label><output id="time"></output>
+<p>各栏使用相同的世界坐标和比例。彩色线段标出前臂。回放为预定前 32 个来源，训练种子 20261012、采样种子 20261112。</p><div id="metrics"></div></section></main>
+<script src="/static/review-geometry.js"></script><script src="/static/forearm-feedback-timing.js"></script></html>
