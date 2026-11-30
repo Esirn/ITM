@@ -6,15 +6,17 @@ main{max-width:1250px;margin:auto;padding:1rem}#panels{display:grid;grid-templat
 </style>
 <header><a href="/">ITM</a><strong>双前臂 IMU</strong></header>
 <main>
-<nav aria-label="选择实验"><a href="?view=test">512 来源测试</a><a id="straight" href="?view=straight">直腿编辑</a><a id="squat" href="?view=squat">下蹲编辑</a></nav>
+<nav aria-label="选择实验"><a href="?view=test">512 来源测试</a><a id="straight" href="?view=straight">直腿编辑</a><a id="squat" href="?view=squat">下蹲编辑</a><a href="?view=feedback">首批 32 来源</a><a href="?view=feedback&amp;cohort=rest">另外 125 来源</a></nav>
+<nav id="stages" hidden aria-label="选择修正阶段"><a id="raw" href="?view=raw">末端修正前</a><a id="feedback" href="?view=feedback">末端修正后</a></nav>
 <h1 id="title"></h1><p id="design"></p><p id="status" role="status"></p>
 <section><h2>同步动作回放</h2><label>来源 <select id="source"></select></label><label>视角 <select id="camera"><option value="-0.65">斜视</option><option value="0">正视</option><option value="1.571">侧视</option></select></label>
 <p id="caption"></p><div id="panels"></div><button id="play">播放</button><label>时间 <input type="range" id="frame" value="0" min="0" max="0"></label><output id="time"></output>
-<p>橙色和青色分别标出左、右前臂。五栏共用视角、时间和比例。回放使用采样种子 20261112，含注入的两栏使用训练种子 20261012。</p><div id="metrics"></div></section>
+<p>橙色和青色分别标出左、右前臂。各栏共用视角、时间和比例。回放使用采样种子 20261112，注入模型使用训练种子 20261012。</p><div id="metrics"></div></section>
 <section><h2>全部来源的结果</h2><div id="summary"></div><div id="generation"></div><p id="denominator"></p></section>
 <footer><a href="/analysis-assets/forearm-injection-factorial-20261130-v1/gpu0.log">GPU 0 日志</a> · <a href="/analysis-assets/forearm-injection-factorial-20261130-v1/gpu1.log">GPU 1 日志</a></footer></main>
 <script src="/static/review-geometry.js"></script><script>
-const view=new URLSearchParams(location.search).get('view');
+const query=new URLSearchParams(location.search);
+const view=query.get('view');
 const edit=view==='straight' || view==='squat';
 const base='/analysis-assets/forearm-injection-factorial-20261130-v1/';
 window.forearmSchedule={
@@ -25,12 +27,29 @@ window.forearmSchedule={
 };
 document.getElementById('title').textContent=edit?(view==='squat'?'固定前臂示范，改为下蹲':'固定前臂示范，改为直腿站立'):'生成时注入 IMU 和生成后修正各起什么作用？';
 document.getElementById('design').textContent=edit?'相同 32 个开发来源均有直腿和下蹲两种指令。切换两种编辑可比较同一来源的屈膝幅度。':'四种方法使用相同测试片段、文本和采样噪声。两种末端修正使用同一双前臂观测和同一算法。下方可查看预定的前 32 个来源。';
-if (edit) {
-    for (const name of ['straight','squat']) {
-        document.getElementById(name).addEventListener('click',event=>{
+const dose=view==='raw' || view==='feedback';
+const rest=dose && query.get('cohort')==='rest';
+if (dose) {
+    document.getElementById('stages').hidden=false;
+    const doseRoot='/analysis-assets/forearm-guidance-dose-'+(rest?'rest125-':'')+'20261130-v1/';
+    const methods={off:'0% · 关闭引导',quarter:'25% 引导',half:'50% 引导',full:'100% 引导'};
+    if(rest) delete methods.quarter;
+    window.forearmSchedule={
+        methods,root:doseRoot+view+'/', plan:doseRoot+'plan.json',populationLabel:rest?'125 个开发来源':'32 来源 · 探索性',
+        drawLabel:'一份权重、一次采样，各强度使用相同逐步噪声',
+    };
+    document.getElementById('title').textContent='双前臂 IMU 引导强度 · '+(view==='raw'?'末端修正前':'末端修正后');
+    document.getElementById('design').textContent=(rest?'在其余 125 个开发来源上复核半强度与全强度，回放为预定的前 32 条。':'在首批 32 个开发来源上比较四档强度。')+'文本引导固定为 2.5。切换修正前后可比较同一来源。FID 只在本批内部比较，R@1 每组使用 32 个候选动作。';
+    document.querySelectorAll('footer a').forEach((a,i)=>{a.href=doseRoot+'gpu'+i+'.log';});
+}
+if (edit || dose) {
+    for (const name of edit?['straight','squat']:['raw','feedback']) {
+        const link=document.getElementById(name);
+        if(rest) link.href='?view='+name+'&cohort=rest';
+        link.addEventListener('click',event=>{
             const mid=document.getElementById('source').value;
-            if(mid) event.currentTarget.href='?view='+name+'&mid='+encodeURIComponent(mid);
+            if(mid) event.currentTarget.href='?view='+name+(rest?'&cohort=rest':'')+'&mid='+encodeURIComponent(mid);
         });
     }
 }
-</script><script src="/static/forearm-feedback-timing.js?v=20261130-factorial"></script></html>
+</script><script src="/static/forearm-feedback-timing.js?v=20261130-dose"></script></html>

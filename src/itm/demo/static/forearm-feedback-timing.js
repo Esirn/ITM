@@ -121,7 +121,7 @@ async function refreshStudy() {
                 }
                 byId('generation').replaceChildren(t);
             }
-            byId('denominator').textContent='近地脚速取四种方法在全部权重和噪声下均有近地帧的 '+report.geometry.contact_speed_m_s.n+' 个来源。';
+            byId('denominator').textContent='近地脚速取各方法在全部权重和噪声下均有近地帧的 '+report.geometry.contact_speed_m_s.n+' 个来源。';
             byId('status').textContent='已完成 · '+report.n+' 个来源 · '+(schedule.drawLabel || report.weight_draw_cells+' 组权重与噪声');
             return true;
         }
