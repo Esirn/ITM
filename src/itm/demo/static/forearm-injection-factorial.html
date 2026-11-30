@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>生成时注入与末端修正</title><link rel="stylesheet" href="/static/experiment-review.css">
+<style>
+main{max-width:1250px;margin:auto;padding:1rem}#panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.4rem}figure{margin:0}canvas{width:100%;background:#f1f5f5}section{overflow:auto;margin:1.4rem 0}td,th{padding:.45rem;text-align:right;font-variant-numeric:tabular-nums}td:first-child,th:first-child{text-align:left}label,button{margin-right:.6rem}nav a{margin-right:1em}
+</style>
+<header><a href="/">ITM</a><strong>双前臂 IMU</strong></header>
+<main>
+<nav aria-label="选择实验"><a href="?view=test">512 来源测试</a><a id="straight" href="?view=straight">直腿编辑</a><a id="squat" href="?view=squat">下蹲编辑</a></nav>
+<h1 id="title"></h1><p id="design"></p><p id="status" role="status"></p>
+<section><h2>同步动作回放</h2><label>来源 <select id="source"></select></label><label>视角 <select id="camera"><option value="-0.65">斜视</option><option value="0">正视</option><option value="1.571">侧视</option></select></label>
+<p id="caption"></p><div id="panels"></div><button id="play">播放</button><label>时间 <input type="range" id="frame" value="0" min="0" max="0"></label><output id="time"></output>
+<p>橙色和青色分别标出左、右前臂。五栏共用视角、时间和比例。回放使用采样种子 20261112，含注入的两栏使用训练种子 20261012。</p><div id="metrics"></div></section>
+<section><h2>全部来源的结果</h2><div id="summary"></div><div id="generation"></div><p id="denominator"></p></section>
+<footer><a href="/analysis-assets/forearm-injection-factorial-20261130-v1/gpu0.log">GPU 0 日志</a> · <a href="/analysis-assets/forearm-injection-factorial-20261130-v1/gpu1.log">GPU 1 日志</a></footer></main>
+<script src="/static/review-geometry.js"></script><script>
+const view=new URLSearchParams(location.search).get('view');
+const edit=view==='straight' || view==='squat';
+const base='/analysis-assets/forearm-injection-factorial-20261130-v1/';
+window.forearmSchedule={
+    knee:edit,root:base+(edit?'edit/'+view+'/':'test/'),
+    plan:edit?'/analysis-assets/patent-forearm-leg-edits-20261128-v1/plan.json':base+'plan.json',
+    populationLabel:'每组 512 来源',drawLabel:'纯文本基座 3 次采样，注入模型 3 份权重 × 3 次采样',
+    methods:{text:'仅文本',text_feedback:'仅文本＋末端修正',injected:'生成时注入',injected_feedback:'生成时注入＋末端修正'}
+};
+document.getElementById('title').textContent=edit?(view==='squat'?'固定前臂示范，改为下蹲':'固定前臂示范，改为直腿站立'):'生成时注入 IMU 和生成后修正各起什么作用？';
+document.getElementById('design').textContent=edit?'相同 32 个开发来源均有直腿和下蹲两种指令。切换两种编辑可比较同一来源的屈膝幅度。':'四种方法使用相同测试片段、文本和采样噪声。两种末端修正使用同一双前臂观测和同一算法。下方可查看预定的前 32 个来源。';
+if (edit) {
+    for (const name of ['straight','squat']) {
+        document.getElementById(name).addEventListener('click',event=>{
+            const mid=document.getElementById('source').value;
+            if(mid) event.currentTarget.href='?view='+name+'&mid='+encodeURIComponent(mid);
+        });
+    }
+}
+</script><script src="/static/forearm-feedback-timing.js?v=20261130-factorial"></script></html>
