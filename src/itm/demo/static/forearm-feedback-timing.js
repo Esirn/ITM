@@ -1,25 +1,28 @@
 'use strict';
-const root = '/analysis-assets/patent-forearm-feedback-timing-20261129-v1/';
+const schedule = window.forearmSchedule;
+const root = schedule ? schedule.root : '/analysis-assets/patent-forearm-feedback-timing-20261129-v1/';
 const byId = id => document.getElementById(id);
-const methods = {paired:'无反馈',post1:'生成后修正 1 次',post7:'生成后修正 7 次',during7:'采样中修正 7 次'};
+const methods = schedule ? schedule.methods : {paired:'无反馈',post1:'生成后修正 1 次',post7:'生成后修正 7 次',during7:'采样中修正 7 次'};
 const fields = ['left_rmse','right_rmse','relative_accel_rmse','jerk','matching'];
+if (schedule) fields.push('contact_coverage','contact_speed_m_s');
 const chains = [[0,1,4,7,10],[0,2,5,8,11],[0,3,6,9,12,15],[9,13,16,18,20],[9,14,17,19,21]];
 let sample, panels = [], playing = false, layout, version = 0;
-async function load(path) {
+async function load(path, optional=false) {
     const response = await fetch(root + path, {cache:'no-store'});
+    if (optional && response.status===404) return null;
     if (!response.ok) throw new Error(path + ' HTTP ' + response.status);
     return response.json();
 }
 function table(values) {
     const table = document.createElement('table');
     const header = table.createTHead().insertRow();
-    for (const text of ['方法','左侧 RMSE (m/s²)','右侧 RMSE (m/s²)','左右差 RMSE (m/s²)','全身 jerk (m/s³)','Matching']) {
+    for (const text of ['方法','左侧 RMSE (m/s²)','右侧 RMSE (m/s²)','左右差 RMSE (m/s²)','全身 jerk (m/s³)','Matching',...(schedule?['近地覆盖率','近地脚速 (m/s)']:[])]) {
         const th = document.createElement('th'); th.textContent = text; header.append(th);
     }
     const body = table.createTBody();
     for (const [key,title] of Object.entries(methods)) {
         const row = body.insertRow();
-        for (const value of [title,...fields.map(f=>values[key][f].toFixed(3))]) row.insertCell().textContent = value;
+        for (const value of [title,...fields.map(f=>values[key][f]==null?'无近地帧':values[key][f].toFixed(3))]) row.insertCell().textContent = value;
     }
     return table;
 }
@@ -48,9 +51,14 @@ function draw() {
 async function select() {
     const token = ++version, mid = byId('source').value;
     playing=false;byId('play').textContent='播放';
-    const data=await load('review/'+mid+'.json');
+    const data=await load('review/'+mid+'.json',Boolean(schedule));
     if (token!==version) return;
-    sample=data;byId('caption').textContent=mid+' · '+sample.caption;
+    sample=data;
+    if (!sample) {
+        panels=[];byId('caption').textContent=mid+' · 等待该来源的对照生成';
+        byId('panels').replaceChildren();byId('metrics').replaceChildren();return;
+    }
+    byId('caption').textContent=mid+' · '+sample.caption;
     byId('metrics').replaceChildren(table(sample.metrics));
     const figures=[];
     panels=Object.entries({gt:'原始示范',...methods}).map(([key,label])=>{
@@ -76,4 +84,60 @@ byId('source').onchange=()=>select().catch(fail);
 byId('camera').onchange=fit;byId('frame').oninput=draw;
 byId('play').onclick=()=>{if(sample){playing=!playing;byId('play').textContent=playing?'暂停':'播放';}};
 setInterval(()=>{if(playing){byId('frame').value=(Number(byId('frame').value)+1)%sample.gt.length;draw();}},50);
-start().catch(fail);
+async function refreshStudy() {
+    const response=await Promise.all([0,1].map(async gpu=>{
+        const r=await fetch(root+gpu+'/progress.json',{cache:'no-store'});
+        if (r.status===404) return null;
+        if (!r.ok) throw new Error('无法读取 GPU '+gpu+' 的进度');
+        return r.json();
+    }));
+    byId('status').textContent=response.map((s,i)=>s?
+        'GPU '+i+' · '+s.done+'/'+s.total+' · 本阶段剩余约 '+Math.ceil(s.eta_seconds/60)+' 分钟':
+        'GPU '+i+' · 等待启动').join('　');
+    if (response.every(s=>s && s.done===s.total)) {
+        const r=await fetch(root+'summary.json',{cache:'no-store'});
+        if (r.ok) {
+            const report=await r.json();
+            for (const method of Object.keys(methods)) {
+                for (const k of ['contact_coverage','contact_speed_m_s']) {
+                    report.means[method][k]=report.geometry[k].means?.[method];
+                }
+            }
+            byId('summary').replaceChildren(table(report.means));
+            if (report.generation) {
+                const t=document.createElement('table');
+                const header=t.createTHead().insertRow();
+                for (const label of ['512 来源 · 九组均值','FID','Matching','R@1']) {
+                    const th=document.createElement('th');th.textContent=label;header.append(th);
+                }
+                const body=t.createTBody();
+                for (const [key,label] of Object.entries(methods)) {
+                    const row=body.insertRow(),g=report.generation[key];
+                    for (const v of [label,g.FID.toFixed(4),g.Matching.toFixed(4),g.R1.toFixed(4)]) row.insertCell().textContent=v;
+                }
+                byId('generation').replaceChildren(t);
+            }
+            byId('denominator').textContent='近地脚速取四种方法在全部权重和噪声下均有近地帧的 '+report.geometry.contact_speed_m_s.n+' 个来源。';
+            byId('status').textContent='已完成 · '+report.n+' 个来源 × '+report.weight_draw_cells+' 组权重与噪声';
+            return true;
+        }
+    }
+    return false;
+}
+async function startStudy() {
+    const r=await fetch(schedule.plan,{cache:'no-store'});
+    if (!r.ok) throw new Error('无法读取实验计划');
+    const plan=await r.json();
+    plan.review_ids.forEach(id=>byId('source').add(new Option(id,id)));
+    const mid=new URLSearchParams(location.search).get('mid');
+    if (plan.review_ids.includes(mid)) byId('source').value=mid;
+    async function tick() {
+        try {
+            const complete=await refreshStudy();
+            if (!sample) await select();
+            if (!complete) setTimeout(tick,8000);
+        } catch(error) { fail(error); }
+    }
+    await tick();
+}
+(schedule ? startStudy() : start()).catch(fail);
