@@ -8,6 +8,7 @@ const fields = clockStudy ? ['affected_rmse','other_rmse','received_time_rmse','
 const sensorLabels = clockStudy ? ['延迟侧 · 原时钟','另一侧 · 原时钟','延迟侧 · 收到的时钟'] : ['左侧 RMSE (m/s²)','右侧 RMSE (m/s²)'];
 if (schedule) fields.push('contact_coverage','contact_speed_m_s');
 if (schedule?.knee) fields.push('knee_p90_deg');
+const tableFields=schedule?.metricColumns ? Object.keys(schedule.metricColumns) : fields;
 const chains = [[0,1,4,7,10],[0,2,5,8,11],[0,3,6,9,12,15],[9,13,16,18,20],[9,14,17,19,21]];
 let sample, panels = [], playing = false, layout, version = 0;
 async function load(path, optional=false) {
@@ -19,13 +20,14 @@ async function load(path, optional=false) {
 function table(values) {
     const table = document.createElement('table');
     const header = table.createTHead().insertRow();
-    for (const text of ['方法',...sensorLabels,'左右差 RMSE (m/s²)','全身 jerk (m/s³)','Matching',...(schedule?['近地覆盖率','近地脚速 (m/s)']:[]),...(schedule?.knee?['膝屈角 P90 (°)']:[])]) {
+    const labels=schedule?.metricColumns ? Object.values(schedule.metricColumns) : [...sensorLabels,'左右差 RMSE (m/s²)','全身 jerk (m/s³)','Matching',...(schedule?['近地覆盖率','近地脚速 (m/s)']:[]),...(schedule?.knee?['膝屈角 P90 (°)']:[])];
+    for (const text of ['方法',...labels]) {
         const th = document.createElement('th'); th.textContent = text; header.append(th);
     }
     const body = table.createTBody();
     for (const [key,title] of Object.entries(methods)) {
         const row = body.insertRow();
-        for (const value of [title,...fields.map(f=>values[key][f]==null?'无近地帧':values[key][f].toFixed(3))]) row.insertCell().textContent = value;
+        for (const value of [title,...tableFields.map(f=>values[key][f]==null?'无近地帧':values[key][f].toFixed(3))]) row.insertCell().textContent = value;
     }
     return table;
 }
@@ -45,7 +47,7 @@ function draw() {
         for (const chain of chains) {
             for (let k=1;k<chain.length;k++) {
                 const j=chain[k];
-                ctx.strokeStyle = j===20?'#bc5c27':j===21?'#137984':'#475866';ctx.lineWidth=2;
+                ctx.strokeStyle = schedule?.head ? (j===15?'#bc5c27':'#475866') : (j===20?'#bc5c27':j===21?'#137984':'#475866');ctx.lineWidth=2;
                 ctx.beginPath();ctx.moveTo(...pose[chain[k-1]]);ctx.lineTo(...pose[j]);ctx.stroke();
             }
         }
@@ -54,6 +56,9 @@ function draw() {
 async function select() {
     const token = ++version, mid = byId('source').value;
     playing=false;byId('play').textContent='播放';
+    if (schedule?.reviewReady && !schedule.reviewReady(mid)) {
+        byId('caption').textContent=mid+' · 等待该来源的对照生成';sample=null;panels=[];byId('panels').replaceChildren();byId('metrics').replaceChildren();return;
+    }
     const data=await load('review/'+mid+'.json',Boolean(schedule));
     if (token!==version) return;
     sample=data;
@@ -132,13 +137,13 @@ async function startStudy() {
     const r=await fetch(schedule.plan,{cache:'no-store'});
     if (!r.ok) throw new Error('无法读取实验计划');
     const plan=await r.json();
-    const ids=plan.review_ids ?? plan.ids;
+    const ids=schedule.idsKey ? plan[schedule.idsKey] : plan.review_ids ?? plan.ids;
     ids.forEach(id=>byId('source').add(new Option(id,id)));
     const mid=new URLSearchParams(location.search).get('mid');
     if (ids.includes(mid)) byId('source').value=mid;
     async function tick() {
         try {
-            const complete=await refreshStudy();
+            const complete=await (schedule.refresh ? schedule.refresh() : refreshStudy());
             if (!sample) await select();
             if (!complete) setTimeout(tick,8000);
         } catch(error) { fail(error); }

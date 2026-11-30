@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>半强度双前臂 IMU 复核</title><link rel="stylesheet" href="/static/experiment-review.css">
+<style>
+main{max-width:1250px;margin:auto;padding:1rem}#panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.4rem}figure{margin:0}canvas{width:100%;background:#f1f5f5}section{overflow:auto;margin:1.2rem 0}td,th{padding:.45rem;text-align:right;font-variant-numeric:tabular-nums}td:first-child,th:first-child{text-align:left}nav a,label,button{margin-right:.7rem}
+</style>
+<header><a href="/">ITM</a><strong>IMU 引导强度复核</strong></header><main>
+<nav><a href="?view=test">512 来源测试</a><a href="?view=mm">固定条件多次采样</a><a href="?view=straight">直腿</a><a href="?view=squat">下蹲</a><a href="?view=conflict">下蹲且双臂静止</a><a href="?view=head-absolute">单头 · 逐层适配器</a><a href="?view=head-controlnet">单头 · ControlNet</a></nav>
+<h1 id="title"></h1><p id="design"></p><p id="status" role="status"></p>
+<section><h2 id="coverage">配对指标</h2><div id="summary"></div><div id="generation"></div><p id="denominator"></p></section>
+<section><h2>同步动作回放</h2><label>来源 <select id="source"></select></label><label>视角 <select id="camera"><option value="-0.65">斜视</option><option value="0">正视</option><option value="1.571">侧视</option></select></label>
+<p id="caption"></p><div id="panels"></div><button id="play">播放</button><label>时间 <input type="range" id="frame" value="0" min="0" max="0"></label><output id="time"></output><p id="seed"></p><div id="metrics"></div></section>
+<footer><a href="/analysis-assets/forearm-half-grid-20261201-v1/gpu0.log">GPU 0 日志</a> · <a href="/analysis-assets/forearm-half-grid-20261201-v1/gpu1.log">GPU 1 日志</a> · <a href="/analysis-assets/forearm-half-grid-20261201-v1/dashboard.json">实时进度</a></footer></main>
+<script src="/static/review-geometry.js"></script><script src="/static/forearm-half-grid.js"></script><script src="/static/forearm-feedback-timing.js?v=20261201-queue"></script></html>
