@@ -5,7 +5,7 @@
 main{max-width:1200px;margin:auto;padding:1rem}#panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:.4rem}figure{margin:0}canvas{width:100%;background:#f1f5f5}section{overflow:auto;margin:1.4rem 0}td,th{padding:.45rem;text-align:right;font-variant-numeric:tabular-nums}td:first-child,th:first-child{text-align:left}label,button{margin-right:.6rem}
 </style>
 <header><a href="/">ITM</a><strong>双前臂反馈消融</strong></header>
-<main><nav><a href="?study=early">去噪过程与最后一步</a> · <a href="?study=terminal">重复修正与脚滑</a> · <a href="?study=test">512 来源测试复核</a></nav>
+<main><nav><a href="?study=early">去噪过程与最后一步</a> · <a href="?study=terminal">重复修正与脚滑</a> · <a href="?study=test">512 来源测试复核</a> · <a href="?study=100">100 ms 延迟</a> · <a href="?study=150">150 ms 延迟</a></nav>
 <h1 id="title"></h1><p id="design"></p><p id="status" role="status"></p>
 <a id="log0" href="/analysis-assets/patent-forearm-schedule-ablation-20261129-v1/gpu0.log">GPU 0 日志</a> · <a id="log1" href="/analysis-assets/patent-forearm-schedule-ablation-20261129-v1/gpu1.log">GPU 1 日志</a>
 <section><h2>全部配对来源</h2><div id="summary"></div><div id="generation"></div><p id="denominator"></p></section>
@@ -14,15 +14,17 @@ main{max-width:1200px;margin:auto;padding:1rem}#panels{display:grid;grid-templat
 <p>各栏使用相同的世界坐标和比例。彩色线段标出前臂。回放为预定前 32 个来源，训练种子 20261012、采样种子 20261112。</p><div id="metrics"></div></section></main>
 <script src="/static/review-geometry.js"></script><script>
 const section=new URLSearchParams(location.search).get('study');
-const test=section==='test', early=!test && section!=='terminal';
-const base=test?'/analysis-assets/patent-forearm-terminal-test-20261129-v1/':'/analysis-assets/patent-forearm-schedule-ablation-20261129-v1/';
+const test=section==='test', clock=section==='100' || section==='150';
+const early=!test && !clock && section!=='terminal';
+const base=clock?'/analysis-assets/patent-forearm-feedback-clock-20261130-v1/':test?'/analysis-assets/patent-forearm-terminal-test-20261129-v1/':'/analysis-assets/patent-forearm-schedule-ablation-20261129-v1/';
 for (const id of [0,1]) document.getElementById('log'+id).href=base+'gpu'+id+'.log';
 window.forearmSchedule={
-    root:test?base:base+(early?'early/':'terminal/'),plan:base+'plan.json',
-    methods:early?{paired:'无反馈',post1:'仅最后一次',early6:'仅前六次',during7:'前六次及最后一次'}:
+    clock, gpu:section==='100'?0:1,
+    root:clock?base+section+'/':test?base:base+(early?'early/':'terminal/'),plan:base+'plan.json',
+    methods:clock?{unmodified:'延迟输入 · 常规生成',received:'按收到的时钟反馈',aligned:'仅校正反馈时钟',clean:'全程同步参照'}:early?{paired:'无反馈',post1:'仅最后一次',early6:'仅前六次',during7:'前六次及最后一次'}:
         {post1:'完整修正 1 次',post3:'完整修正 3 次',post7:'完整修正 7 次',limited7:'完整 1 次，再只动手臂 6 次'}
 };
-document.getElementById('title').textContent=early?'去噪过程与最后一步各贡献多少？':test?'重复修正的 512 来源测试复核':'反复修正前臂时，能否减少脚滑？';
-document.getElementById('design').textContent=early?'固定 32 个开发来源、三份权重和一个采样种子，分别开关前六次与最后一次反馈。':
+document.getElementById('title').textContent=clock?'单侧延迟 '+section+' ms 后的前臂反馈':early?'去噪过程与最后一步各贡献多少？':test?'重复修正的 512 来源测试复核':'反复修正前臂时，能否减少脚滑？';
+document.getElementById('design').textContent=clock?'157 个开发来源，三份权重 × 三次采样。前三路具有相同的延迟输入生成动作；全程同步参照使用原始示范生成。表中安装点误差单位均为 m/s²，分别按原始同步示范和实际收到的延迟示范评分。':early?'固定 32 个开发来源、三份权重和一个采样种子，分别开关前六次与最后一次反馈。':
     (test?'使用 512 个来源隔离测试片段、三份权重和三个采样种子。':'使用 157 个开发来源、三份权重和三个采样种子。')+'四路都从同一无反馈输出开始，使用相同的双前臂观测。';
-</script><script src="/static/forearm-feedback-timing.js?v=20261129-schedule"></script></html>
+</script><script src="/static/forearm-feedback-timing.js?v=20261130-clock"></script></html>

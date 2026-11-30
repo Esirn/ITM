@@ -3,7 +3,9 @@ const schedule = window.forearmSchedule;
 const root = schedule ? schedule.root : '/analysis-assets/patent-forearm-feedback-timing-20261129-v1/';
 const byId = id => document.getElementById(id);
 const methods = schedule ? schedule.methods : {paired:'无反馈',post1:'生成后修正 1 次',post7:'生成后修正 7 次',during7:'采样中修正 7 次'};
-const fields = ['left_rmse','right_rmse','relative_accel_rmse','jerk','matching'];
+const clockStudy = schedule?.clock === true;
+const fields = clockStudy ? ['affected_rmse','other_rmse','received_time_rmse','relative_accel_rmse','jerk','matching'] : ['left_rmse','right_rmse','relative_accel_rmse','jerk','matching'];
+const sensorLabels = clockStudy ? ['延迟侧 · 原时钟','另一侧 · 原时钟','延迟侧 · 收到的时钟'] : ['左侧 RMSE (m/s²)','右侧 RMSE (m/s²)'];
 if (schedule) fields.push('contact_coverage','contact_speed_m_s');
 const chains = [[0,1,4,7,10],[0,2,5,8,11],[0,3,6,9,12,15],[9,13,16,18,20],[9,14,17,19,21]];
 let sample, panels = [], playing = false, layout, version = 0;
@@ -16,7 +18,7 @@ async function load(path, optional=false) {
 function table(values) {
     const table = document.createElement('table');
     const header = table.createTHead().insertRow();
-    for (const text of ['方法','左侧 RMSE (m/s²)','右侧 RMSE (m/s²)','左右差 RMSE (m/s²)','全身 jerk (m/s³)','Matching',...(schedule?['近地覆盖率','近地脚速 (m/s)']:[])]) {
+    for (const text of ['方法',...sensorLabels,'左右差 RMSE (m/s²)','全身 jerk (m/s³)','Matching',...(schedule?['近地覆盖率','近地脚速 (m/s)']:[])]) {
         const th = document.createElement('th'); th.textContent = text; header.append(th);
     }
     const body = table.createTBody();
@@ -85,15 +87,16 @@ byId('camera').onchange=fit;byId('frame').oninput=draw;
 byId('play').onclick=()=>{if(sample){playing=!playing;byId('play').textContent=playing?'暂停':'播放';}};
 setInterval(()=>{if(playing){byId('frame').value=(Number(byId('frame').value)+1)%sample.gt.length;draw();}},50);
 async function refreshStudy() {
-    const response=await Promise.all([0,1].map(async gpu=>{
-        const r=await fetch(root+gpu+'/progress.json',{cache:'no-store'});
+    const gpus=clockStudy?[schedule.gpu]:[0,1];
+    const response=await Promise.all(gpus.map(async gpu=>{
+        const r=await fetch(root+(clockStudy?'':gpu+'/')+'progress.json',{cache:'no-store'});
         if (r.status===404) return null;
         if (!r.ok) throw new Error('无法读取 GPU '+gpu+' 的进度');
         return r.json();
     }));
     byId('status').textContent=response.map((s,i)=>s?
-        'GPU '+i+' · '+s.done+'/'+s.total+' · 本阶段剩余约 '+Math.ceil(s.eta_seconds/60)+' 分钟':
-        'GPU '+i+' · 等待启动').join('　');
+        'GPU '+gpus[i]+' · '+s.done+'/'+s.total+' · 本阶段剩余约 '+Math.ceil(s.eta_seconds/60)+' 分钟':
+        'GPU '+gpus[i]+' · 等待启动').join('　');
     if (response.every(s=>s && s.done===s.total)) {
         const r=await fetch(root+'summary.json',{cache:'no-store'});
         if (r.ok) {

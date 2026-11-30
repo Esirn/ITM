@@ -143,13 +143,15 @@ $$
 
 ## 六、对照实验及可观察的技术效果
 
-以下结果截至 2026 年 11 月 29 日。安装点误差均在物理单位下，先对有效帧上三维加速度误差向量的欧氏范数取均方根（RMSE）。同一实验中各方法按来源、权重和采样噪声配对。跨种子复核先在每个来源内平均，再以来源为单位统计均值和配对区间。
+以下结果截至 2026 年 11 月 30 日。安装点误差均在物理单位下，先对有效帧上三维加速度误差向量的欧氏范数取均方根（RMSE）。同一实验中各方法按来源、权重和采样噪声配对。跨种子复核先在每个来源内平均，再以来源为单位统计均值和配对区间。
 
 **1. 佩戴选择与条件响应。** 既有生成对照覆盖单头、仅双前臂（早期资料记为“双腕”）、头加双前臂。采用新版小腿安装点后，还记录了头加双小腿、头加骨盆、头加双前臂及双小腿、六部位全开等配置。各记录随配置和权重分别评价。六槽接口可表达任意非空子集。另在 157 个开发来源上，对同一组双前臂权重分别屏蔽左侧、右侧或双侧输入，按三个训练种子、三次采样汇总。仅保留左侧时，左安装点 RMSE 为 4.597 m/s²；仅保留右侧时，右安装点 RMSE 为 4.823 m/s²。双侧均关闭时相应误差为 6.802、6.894 m/s²，两侧均启用时为 2.967、3.105 m/s²。该实验检验推理时缺少一侧读数的响应，各佩戴组合的效果仍须按配置评价。
 
 为检验生成动作是否随局部示范改变，在 103 个开发来源上固定文本、模型和配对噪声，仅替换头部惯性示范。使用 3 个训练种子、每个种子 3 次采样；原输出和替换后输出均对**同一个替换示范**评分。头部安装点加速度 RMSE 由 4.263 降至 2.250 m/s²，主峰时刻误差由 1.307 降至 1.061 s。同期文本匹配距离由 3.155 升至 4.854（越低越好）。这说明局部示范改变了输出动态和时机，也量化了固定文本下可能付出的匹配代价。
 
 在相同开发来源、权重和噪声上的单侧延迟对照中，以原始示范评分。受干预侧的安装点 RMSE 在两侧同步时为 3.045 m/s²，屏蔽该侧时为 4.922 m/s²，保留该侧但将其朝向与加速度一同延迟 150 ms 时升至 5.873 m/s²。该合成扰动说明同步误差足以抵消保留观测的收益，实际设备的容许时延仍需实测。
+
+以已产生的延迟输入动作作为固定起点，进一步比较末端反馈使用的时间基准。单侧延迟 150 ms 时，按收到的读数实施“第一次完整修正、后六次只动手臂”，该侧相对收到的示范误差从 3.662 降至 3.166 m/s²，但相对原始同步示范仅从 5.873 降至 5.854 m/s²。用已知延迟重新对齐反馈读数、保持生成器输出起点相同，则后一个误差降至 4.523 m/s²（相对未校时反馈的 95% 配对降幅为 1.096–1.614 m/s²）。该对照说明控制效果应在示范的物理时刻评价，并给出已知时差时离线校正的实施效果。
 
 **2. 单头反馈的准确度与平滑性。** 在 157 个开发来源、三个训练种子、每份权重三次采样上比较四种设置。所有设置均输入同一文本和头部示范。全身 jerk 衡量关节位置对时间的三阶变化，Matching 为全身动作与文本的嵌入距离。
 
@@ -201,7 +203,7 @@ $$
 | 安装点计算、坐标和物理量 | [观测恢复与容差校准协议](../../docs/itm_rework/IMU_OBSERVATION_EVALUATION_PROTOCOL_20261103.md)、[安装点测量算子](../../src/itm/models/inertial_observation_control.py)、[设备接入记录](../../docs/itm_rework/REAL_DEVICE_PLAN_AIRPODS_WT901_20261105.md) |
 | 采样更新及部分冲突实施例 | [动作通道更新与扩散采样](../../src/itm/models/inertial_sampling_feedback_20261105.py)、[平滑修正及分支参照](../../src/itm/models/paired_challenge_feedback.py)、[逐帧超额计算](../../src/itm/models/observable_text_feedback_20261106.py)、[右臂迁移](../../scripts/test_arm_transfer_20261120.py) |
 | 早期配置、示范替换和部分冲突诊断 | [多部位配置记录](../../docs/itm_rework/TRANSPOSE_SENSOR_CONFIGURATIONS_20261104.md)、[替换示范逐来源数据](../../experiments/results/rq2_rows.csv)、[反馈比较与消融](../../docs/itm_rework/PAIRED_CHALLENGES_20261120.md)、[原始运行计划和结果](../../outputs/itm_rework/analysis/paired-challenges-20261120-v1/) |
-| 单头平滑反馈及佩戴误差实验 | [157 来源单头跨种子汇总](../../outputs/itm_rework/analysis/patent-head-all-draws-20261126-v1/summary.json)、[推理时单侧缺失的九组结果](../../outputs/itm_rework/analysis/patent-forearm-side-replication-20261124-v1/summary.json)、[单侧时延与安装偏角对照](../../docs/itm_rework/FOREARM_DEVICE_STRESS_20261126.md) |
+| 单头平滑反馈及佩戴误差实验 | [157 来源单头跨种子汇总](../../outputs/itm_rework/analysis/patent-head-all-draws-20261126-v1/summary.json)、[推理时单侧缺失的九组结果](../../outputs/itm_rework/analysis/patent-forearm-side-replication-20261124-v1/summary.json)、[单侧时延与安装偏角对照](../../docs/itm_rework/FOREARM_DEVICE_STRESS_20261126.md)、[末端反馈的时钟对照](../../docs/itm_rework/FOREARM_FEEDBACK_CLOCK_20261130.md) |
 | 双前臂修正实施与四路测试 | [逐侧求解和绕肩旋转](../../src/itm/models/dual_forearm_feedback.py)、[分量分解和动作写回](../../src/itm/models/common_differential_forearm_feedback.py)、[验证集对照](../../docs/itm_rework/COMMON_DIFFERENTIAL_FOREARMS_20261126.md)、[512 来源测试结果及可视化入口](../../docs/itm_rework/TEST_FOREARM_SEED_GRID_20261127.md) |
 | 未观测部位的多样性与文本响应 | [十次采样的条件多样性](../../docs/itm_rework/FOREARM_CONDITIONAL_MM_20261127.md)、[下肢编辑设计与回放](../../docs/itm_rework/FOREARM_LEG_EDITS_20261128.md)、[32 来源完整编辑结果](../../outputs/itm_rework/analysis/patent-forearm-leg-edits-20261128-v1/summary.json) |
 | 双前臂修正时机对照 | [157 来源四路对照、质量代价与同步回放](../../docs/itm_rework/FOREARM_FEEDBACK_TIMING_20261129.md)、[末步消融、限制重复平移及来源隔离测试](../../docs/itm_rework/FOREARM_SCHEDULE_ABLATION_20261129.md) |
