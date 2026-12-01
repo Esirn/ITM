@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>手臂指令与双前臂示范</title>
+<link rel="stylesheet" href="/static/experiment-review.css">
+<style>
+main {max-width:1150px;margin:auto;padding:1rem}
+#panels,#curves {display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.75rem}
+section {overflow:auto;margin:1.2rem 0} figure {margin:0} canvas {width:100%;background:#f1f5f5}
+td,th {padding:.4rem;text-align:right} td:first-child,th:first-child {text-align:left} nav a,label,button {margin-right:.8rem}
+</style>
+<header><a href="/">ITM</a><strong>手臂指令与双前臂示范</strong></header>
+<main>
+<h1>同一句手臂指令，加入前臂示范后怎样变化？</h1>
+<nav aria-label="选择文本"><a href="?task=a_raise">抬落 A</a><a href="?task=b_raise">抬落 B</a><a href="?task=a_side">静置 A</a><a href="?task=b_side">静置 B</a></nav>
+<p id="status" role="status"></p>
+<h2>同步回放</h2>
+<label>来源 <select id="source"></select></label>
+<label>视角 <select id="camera"><option value="-0.65">斜视</option><option value="0">正视</option><option value="1.571">侧视</option></select></label>
+<p id="caption"></p><p>左栏是合成双前臂 IMU 的来源动作。两个生成结果共享时长、文本和逐步噪声。半强度为整段去噪中的固定 IMU 引导系数 0.5。</p>
+<div id="panels"></div><button id="play">播放</button><label>时间 <input type="range" id="frame" value="0" min="0" max="0"></label><output id="time"></output>
+<section id="timeSeries" hidden><h2>左右腕相对胸部的高度</h2><p id="legend"></p><div id="curves"></div></section>
+<section><h2>当前来源</h2><div id="metrics"></div></section>
+<section><h2>32 个来源的均值</h2><div id="summary"></div><p>每侧至少两次抬腕峰记为重复。佩戴点误差在给定输入朝向下计算。左右误差取两侧 RMSE 的算术平均。</p></section>
+<section><h2>开启 IMU 的配对变化</h2><p>每个来源先平均两种英文表述，再计算半强度减关闭的差值。区间按 32 个来源配对重采样。</p><div id="effects"></div></section>
+<section id="tradeoffs" hidden><h2>哪些来源同时改善？</h2><p>按两种表述的均值比较每个来源。抬落用双腕重复率，静置用相对腕速。点击来源编号可回看对应动作。</p><div id="sourceGroups"></div></section>
+<footer><a href="/analysis-assets/arm-imu-pairing-20261201-v1/gpu0.log">GPU 0 日志</a> ·
+<a href="/analysis-assets/arm-imu-pairing-20261201-v1/gpu1.log">GPU 1 日志</a> ·
+<a href="/static/arm-text-probe.html?condition=squat_a&amp;mode=raise">上一批纯文本对照</a></footer>
+</main><script src="/static/review-geometry.js"></script><script src="/static/arm-text-curves.js"></script>
+<script src="/static/arm-imu-pairing.js"></script><script src="/static/forearm-feedback-timing.js?v=20261201-probe"></script></html>

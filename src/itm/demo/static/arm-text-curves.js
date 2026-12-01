@@ -24,7 +24,7 @@ function drawArmCurves(data, labels) {
     const figures=['左腕','右腕'].map((hand,index)=>{
         const figure=document.createElement('figure'),caption=document.createElement('figcaption'),canvas=document.createElement('canvas');
         caption.textContent=hand+'高度（米）';canvas.width=510;canvas.height=175;canvas.style.background='white';
-        canvas.setAttribute('aria-label',hand+'在三种指令下随时间变化的高度');
+        canvas.setAttribute('aria-label',hand+'在各条件下随时间变化的高度');
         const c=canvas.getContext('2d'),x=t=>45+448*t/duration,y=h=>144-128*(h-lo)/(hi-lo);
         c.font='12px sans-serif';c.fillStyle='#394750';
         for(let tick=lo;tick<=hi+.001;tick+=.25){
