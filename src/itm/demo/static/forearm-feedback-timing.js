@@ -57,11 +57,13 @@ async function select() {
     const token = ++version, mid = byId('source').value;
     playing=false;byId('play').textContent='播放';
     if (schedule?.reviewReady && !schedule.reviewReady(mid)) {
+        schedule.onSample?.(null);
         byId('caption').textContent=mid+' · 等待该来源的对照生成';sample=null;panels=[];byId('panels').replaceChildren();byId('metrics').replaceChildren();return;
     }
     const data=await load('review/'+mid+'.json',Boolean(schedule));
     if (token!==version) return;
     sample=data;
+    schedule?.onSample?.(data);
     if (!sample) {
         panels=[];byId('caption').textContent=mid+' · 等待该来源的对照生成';
         byId('panels').replaceChildren();byId('metrics').replaceChildren();return;

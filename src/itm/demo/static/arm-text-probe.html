@@ -1,0 +1,12 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>手臂文本可执行性</title><link rel="stylesheet" href="/static/experiment-review.css">
+<style>main{max-width:1200px;margin:auto;padding:1rem}#panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.5rem}figure{margin:0}canvas{width:100%;background:#f1f5f5}section{overflow:auto;margin:1.2rem 0}td,th{padding:.4rem;text-align:right}td:first-child,th:first-child{text-align:left}nav a,label,button{margin-right:.7rem}</style>
+<header><a href="/">ITM</a><strong>手臂文本可执行性</strong></header><main>
+<nav><a href="?condition=stand_a">站立 · 表述 A</a><a href="?condition=stand_b">站立 · 表述 B</a><a href="?condition=squat_a">下蹲 · 表述 A</a><a href="?condition=squat_b">下蹲 · 表述 B</a></nav><nav id="mode"><a href="?mode=main">三种手臂指令</a><a href="?mode=side">静置 · 子句顺序</a><a href="?mode=raise">抬落 · 子句顺序</a></nav>
+<h1 id="title"></h1><p id="status" role="status"></p><p>关闭 IMU，固定同一来源的时长和逐步噪声。左栏是来源动作，右侧三栏分别是不同文本生成的动作。</p><ul id="prompts"></ul>
+<section><h2>同步回放</h2><label>来源 <select id="source"></select></label><label>视角 <select id="camera"><option value="-0.65">斜视</option><option value="0">正视</option><option value="1.571">侧视</option></select></label>
+<p id="caption"></p><div id="panels"></div><button id="play">播放</button><label>时间 <input type="range" id="frame" value="0" min="0" max="0"></label><output id="time"></output><div id="metrics"></div></section>
+<section id="timeSeries" hidden><h2>双腕相对胸部的垂直运动</h2><p id="legend"></p><div id="curves" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem"></div></section>
+<section><h2>32 个来源的均值</h2><div id="summary"></div><p>高度和腕速在躯干坐标系中计算。双侧升降幅度取两腕垂直行程（P90−P10）中的较小值。峰数取双腕较少的一侧，峰突出度 8 厘米，峰间至少 0.3 秒。</p></section>
+<footer><a href="/analysis-assets/arm-text-probe-20261201-v1/gpu0.log">GPU 0 日志</a> · <a href="/analysis-assets/arm-text-probe-20261201-v1/gpu1.log">GPU 1 日志</a></footer></main>
+<script src="/static/review-geometry.js"></script><script src="/static/arm-text-curves.js"></script><script src="/static/arm-text-probe.js"></script><script src="/static/forearm-feedback-timing.js?v=20261201-probe"></script></html>
