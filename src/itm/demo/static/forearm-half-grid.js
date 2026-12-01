@@ -90,3 +90,39 @@ if(['head-absolute','head-controlnet'].includes(selectedView)){
         reviewReady:mid=>reviewIds.includes(mid)&&reviewIds.indexOf(mid)<count,
         metricColumns:{head_acceleration_RMSE_m_s2:'头部安装点 RMSE (m/s²)',matching:'Matching',jerk_absolute_m_s3:'全身 jerk (m/s³)',height_contact_coverage:'近地覆盖率',floor_penetration_mean_proxy_m:'穿透代理 (m)'}};
 }
+if(['window-raw','window-feedback','window-straight','window-squat','window-conflict'].includes(selectedView)){
+    const view=selectedView.slice(7),isEdit=['straight','squat','conflict'].includes(view);
+    const base=isEdit?'/analysis-assets/forearm-window-edits-20261201-v1/':'/analysis-assets/forearm-guidance-window-20261201-v1/';
+    const methods={full:'全程 100%',half:'全程 50%',early:'仅去噪前半程',late:'仅去噪后半程'};
+    el('title').textContent='IMU 引导时段 · '+(isEdit?titles[view]:(view==='raw'?'末端修正前':'末端修正后'));
+    el('design').textContent='157 个开发来源。去噪从 999 步开始，到 0 步结束。前半程和后半程各启用 500 步全强度 IMU；全程 50% 的引导系数总和相同。四组共享逐步噪声和文本强度。';
+    if(isEdit)el('design').textContent='时段主对照完成后自动运行。32 个开发来源固定双前臂示范、权重和噪声，比较更换文本后的膝屈角和腕速。';
+    document.querySelectorAll('footer a').forEach((a,i)=>{a.href=base+(i<2?'gpu'+i+'.log':'plan.json');});
+    document.querySelector('footer a:last-child').textContent='冻结计划';
+    const read=async path=>{const r=await fetch(base+path,{cache:'no-store'});if(!r.ok)throw Error(path+' HTTP '+r.status);return r.json();};
+    let reviews=[],counts=[0,0];
+    async function refreshWindow(){
+        if(!reviews.length)reviews=(await read('plan.json')).review_ids;
+        const cards=await Promise.all([0,1].map(i=>read((isEdit?'':view+'/')+i+'/progress.json')));
+        counts=cards.map(c=>c.done||0);
+        el('status').textContent=cards.map((c,i)=>'GPU '+i+' · '+c.done+'/'+c.total+' · '+(c.error || (c.status==='waiting'?'等待时段主对照':c.status==='completed'?'完成':'预计剩余 '+Math.ceil(c.eta_seconds/60)+' 分钟'))).join('　');
+        const complete=cards.every(c=>c.status==='completed');
+        const first=cards.every(c=>c.done>=(isEdit?96:32));
+        if(first){
+            const file=complete?'summary':isEdit || (cards[0].done>158 && cards[1].done>156)?'latest':'first32';
+            const response=await fetch(base+view+'/'+file+'.json',{cache:'no-store'});
+            if(response.ok){
+                const r=await response.json();el('coverage').textContent=r.n+' 个来源 × '+r.weight_draw_cells+' 组权重与噪声';
+                for(const key of Object.keys(methods))for(const f of ['contact_coverage','contact_speed_m_s'])r.means[key][f]=r.geometry[f].means?.[key];
+                el('summary').replaceChildren(table(r.means));
+                el('denominator').textContent='共同近地脚速分母为 '+r.geometry.contact_speed_m_s.n+' 个来源。';
+                if(r.generation)el('generation').replaceChildren(gridTable(['方法','FID','Matching','R@1'],Object.entries(methods).map(([k,label])=>[label,r.generation[k].FID,r.generation[k].Matching,r.generation[k].R1])));
+            }
+        }
+        return complete;
+    }
+    for(const a of document.querySelectorAll('nav a[href*="window-"]')){
+        a.addEventListener('click',()=>{const mid=el('source').value;if(mid){const u=new URL(a.href);u.searchParams.set('mid',mid);a.href=u.href;}});
+    }
+    window.forearmSchedule={root:base+view+'/',plan:base+'plan.json',methods,knee:isEdit,refresh:refreshWindow,reviewReady:mid=>{const n=reviews.indexOf(mid);return n>=0 && counts[n%2]>=(1+Math.floor(n/2))*(isEdit?6:2);}};
+}
