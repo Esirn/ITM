@@ -11,6 +11,7 @@ const names=baseView?captions:policyNames;
 const metricsLabels={bilateral_peaks:'双侧峰数',both_repeat:'双腕重复 (0–1)',both_once:'双腕各一次 (0–1)',
     overhead_fraction:'头上帧占比',mean_side_rmse:'左右 RMSE (m/s²)',jerk:'jerk (m/s³)',knee_p90_deg:'膝屈角 P90 (°)'};
 let priorityPlan,progressCards=[],gates,shownSources=0;
+let selectedPrioritySource=null,pairVersion=0,pairShown=false;
 const ui=id=>document.getElementById(id);
 function navUrl(task,seed,mid){
     const url=new URL(location.href);url.searchParams.set('task',task);url.searchParams.set('seed',seed);
@@ -36,6 +37,43 @@ function readyPriority(mid){
     const eligible=['count','height'].filter(f=>gates?.[f].passed).flatMap(f=>priorityPlan.families[f].slice(0,2));
     const i=eligible.indexOf(taskKey);
     return i>=0 && card.done>=128+3*(sourceIndex*eligible.length+i+1);
+}
+async function showSourcePair(){
+    const mid=selectedPrioritySource;
+    if(baseView || !mid || pairShown || !gates)return;
+    const ix=priorityPlan.ids.indexOf(mid);
+    const perSource=6*Object.values(gates).filter(g=>g.passed).length;
+    const current=progressCards[gpuIndex];
+    if(ix<0 || current.done<128+perSource*(ix+1)+(current.status==='completed'?0:1))return;
+    const family=['once','repeat'].includes(taskKey)?'count':'height';
+    const [a,b,field]=priorityPlan.families[family],scale=family==='height'?100:1;
+    const version=++pairVersion;
+    const [base,paired]=await Promise.all(['base','priority'].map(phase=>
+        readStudy(prioritySeed+'/records/'+phase+'/'+mid+'.json')));
+    if(version!==pairVersion || !selectedPrioritySource || mid!==selectedPrioritySource)return;
+    const grid=document.createElement('table'),head=grid.createTHead().insertRow();
+    for(const text of ['行为或误差','纯文本',...Object.values(policyNames)]){
+        const th=document.createElement('th');th.textContent=text;head.append(th);
+    }
+    const unit=family==='count'?' · 腕峰数':' · 过头帧 %';
+    const body=grid.createTBody();
+    for(const [label,get] of [[captions[a]+unit,(x,y)=>scale*x[field]],
+        [captions[b]+unit,(x,y)=>scale*y[field]],
+        ['正向减对照'+(family==='count'?' (个峰)':' (百分点)'),(x,y)=>scale*(x[field]-y[field])],
+        ['两句的平均佩戴点误差 (m/s²)',(x,y)=>(x.mean_side_rmse+y.mean_side_rmse)/2]]){
+        const tr=body.insertRow();tr.insertCell().textContent=label;
+        tr.insertCell().textContent=get(base.metrics[a],base.metrics[b]).toFixed(2);
+        for(const m of Object.keys(policyNames)){
+            tr.insertCell().textContent=get(paired.metrics[a][m],paired.metrics[b][m]).toFixed(2);
+        }
+    }
+    ui('pairedTable').replaceChildren(grid);ui('pairedSection').hidden=false;pairShown=true;
+}
+function showPrioritySample(data){
+    drawArmCurves(data && {motions:{gt:data.gt,...data.motions}},{gt:'来源示范',...names});
+    selectedPrioritySource=data?.mid ?? null;
+    pairVersion++;pairShown=false;ui('pairedSection').hidden=true;
+    showSourcePair().catch(error=>{ui('status').textContent=error.message;});
 }
 function fmtInterval(value,scale=1) {
     return (value.mean*scale).toFixed(2)+' ['+value.ci95.map(x=>(x*scale).toFixed(2)).join(', ')+']';
@@ -89,6 +127,7 @@ async function refreshPriority(){
     if(!baseView && gates && !gates[family].passed){
         ui('explain').textContent='此任务的纯文本判据未通过，因此没有三档优先级采样。请切换至纯文本正对照查看动作。';return true;
     }
+    if(!baseView)await showSourcePair();
     if(!finished){
         await showCompletedSources();return false;
     }
@@ -105,4 +144,4 @@ async function refreshPriority(){
 }
 window.forearmSchedule={root:studyRoot+prioritySeed+'/'+taskKey+'/',plan:studyRoot+'plan.json',methods:names,
     metricColumns:metricsLabels,refresh:refreshPriority,reviewReady:readyPriority,
-    onSample:data=>drawArmCurves(data && {motions:{gt:data.gt,...data.motions}},{gt:'来源示范',...names})};
+    onSample:showPrioritySample};
