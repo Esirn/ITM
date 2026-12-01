@@ -1,0 +1,19 @@
+<!doctype html><html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>双前臂控制优先级实验</title><link rel="stylesheet" href="/static/experiment-review.css">
+<style>main{max-width:1250px;margin:auto;padding:1rem}section{overflow:auto;margin:1.2rem 0}#panels,#curves{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:.7rem}figure{margin:0}canvas{width:100%;background:#f1f5f5}td,th{padding:.4rem;text-align:right}td:first-child,th:first-child{text-align:left}label,button,nav a{margin-right:.7rem}nav{line-height:2}</style>
+<header><a href="/">ITM</a><strong>双前臂控制优先级实验</strong></header><main>
+<h1>同一动作要求，示范优先级会改变什么？</h1>
+<nav id="views" aria-label="选择任务"></nav>
+<p id="status" role="status"></p><p id="rules">纯文本先检验“两腕反复抬落”和“两腕持续举过头”是否各自可以与对照指令区分。通过的任务自动进入三档双前臂 IMU 引导对照。</p>
+<div id="checks"></div>
+<section><h2>同步回放</h2>
+<label>来源 <select id="source"></select></label><label>采样种子 <select id="seed"><option>20261113</option><option>20261114</option></select></label>
+<label>视角 <select id="camera"><option value="-0.65">斜视</option><option value="0">正视</option><option value="1.571">侧视</option></select></label>
+<p id="caption"></p><p id="explain"></p><div id="panels"></div><button id="play">播放</button><label>时间 <input id="frame" type="range" value="0" min="0" max="0"></label><output id="time"></output>
+<div id="metrics"></div></section>
+<section id="timeSeries" hidden><h2>手腕相对胸部的高度</h2><p id="legend"></p><div id="curves"></div></section>
+<section><h2 id="summaryTitle">两次采样的来源均值</h2><div id="summary"></div><p>腕峰突出度至少 8 cm，同侧峰至少相隔 0.3 s。头上帧占比要求两侧手腕同时高于头部关节。加速度误差在给定输入朝向下恢复，左右取平均。</p></section>
+<section id="effectSection" hidden><h2>优先级相对半强度的配对变化</h2><div id="effects"></div></section>
+<footer><a href="/analysis-assets/arm-priority-20261201-v1/gpu0.log">GPU 0 日志</a> · <a href="/analysis-assets/arm-priority-20261201-v1/gpu1.log">GPU 1 日志</a> · <a href="/static/arm-imu-pairing.html">上一批 IMU 开关对照</a></footer>
+</main><script src="/static/review-geometry.js"></script><script src="/static/arm-text-curves.js?v=priority"></script><script src="/static/arm-priority.js"></script><script src="/static/forearm-feedback-timing.js?v=20261201-probe"></script></html>

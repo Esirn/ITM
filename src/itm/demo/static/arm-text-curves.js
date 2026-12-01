@@ -3,7 +3,7 @@ function drawArmCurves(data, labels) {
     const section=document.getElementById('timeSeries');
     section.hidden=!data;
     if(!data)return;
-    const palette=['#264477','#a74318','#087459'];
+    const palette=['#264477','#a74318','#087459','#7b4c9b','#815e14'];
     const series=Object.entries(labels).map(([key,label],n)=>{
         const heights=data.motions[key].map(frame=>{
             const up=frame[12].map((v,i)=>v-frame[0][i]);
