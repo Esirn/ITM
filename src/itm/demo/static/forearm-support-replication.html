@@ -6,11 +6,12 @@
 <h1>按示范选引导强度 · 独立来源复核</h1>
 <p id="status" role="status"></p><p>29 个独立来源，同一条反复抬臂指令、同一采样种子。加速度与朝向模型在生成前给每个来源选定一个档位。三个候选均实际采样，用于比较。</p>
 <section><h2>同步回放</h2>
-<label>来源 <select id="source"></select></label>
+<label>采样种子 <select id="draw"><option>20261112</option><option>20261114</option></select></label> <label>来源 <select id="source"></select></label>
 <label>视角 <select id="camera"><option value="-0.65">斜视</option><option value="0">正视</option><option value="1.571">侧视</option></select></label>
 <p id="caption"></p><p id="explain"></p><div id="panels"></div><button id="play">播放</button><label>时间 <input id="frame" type="range" value="0" min="0" max="0"></label><output id="time"></output>
 <div id="metrics"></div></section>
 <section id="timeSeries" hidden><h2>手腕相对胸部的高度</h2><p id="legend"></p><div id="curves"></div></section>
+<section id="pooledSection" hidden><h2>两次采样的来源配对结果</h2><div id="pooled"></div><p id="pooledEffect"></p></section>
 <section><h2 id="summaryTitle">29 个来源的配对结果</h2><div id="summary"></div><p id="policyEffect"></p></section>
-<footer><a href="/analysis-assets/arm-support-replication-20261202-v1/gpu1.log">GPU 1 日志</a> · <a id="sourceInput" href="/static/forearm-support.html">查看输入识别与示范曲线</a></footer>
+<footer><a id="gpuLog" href="/analysis-assets/arm-support-replication-20261202-v1/gpu1.log">GPU 日志</a> · <a id="sourceInput" href="/static/forearm-support.html">查看输入识别与示范曲线</a></footer>
 </main><script src="/static/review-geometry.js"></script><script src="/static/arm-text-curves.js?v=priority"></script><script src="/static/forearm-support-replication.js"></script><script src="/static/forearm-feedback-timing.js?v=20261201-probe"></script></html>

@@ -3,7 +3,7 @@ const path='/analysis-assets/arm-support-20261202-v1/';
 const el=id=>document.getElementById(id);
 const doseLabels={text:'文本优先 0.25',fixed:'固定 0.5',demo:'示范优先 1',selected:'按 IMU 选档',same_dose_mix:'相同档位比例、独立分配'};
 const methods={duration:'仅时长',acceleration:'加速度＋时长',orientation:'朝向＋时长',combined:'加速度、朝向＋时长'};
-let results,examples,replication,version=0;
+let results,examples,replication,ablation,version=0;
 async function get(url){const r=await fetch(url);if(!r.ok)throw Error('读取失败 '+url+' ('+r.status+')');return r.json();}
 function matrix(id,heads,rows){
     const t=document.createElement('table'),h=t.createTHead().insertRow();
@@ -36,6 +36,15 @@ async function render(){
     matrix('classification',['输入','AP','AUROC','Brier ↓','命中','误报','漏报'],Object.entries(methods).map(([k,name])=>{
         const v=fit[k][tag];return[name,v.ap.toFixed(3),v.auc.toFixed(3),v.brier.toFixed(3),v.tp,v.fp,v.fn];
     }));
+    el('bandSection').hidden=tag!=='repeat';
+    if(tag==='repeat'){
+        matrix('bandTable',['输入','特征数','AP','AUROC'],Object.entries({energy:'时长＋两侧加速度 RMS',no_band:'去掉频带能量',full:'全部特征'}).map(([key,label])=>{
+            const m=ablation.metric[key];return [label,m.features,m.ap.toFixed(3),m.auc.toFixed(3)];
+        }));
+        const v=ablation.paired_ap_delta.full_minus_no_band,w=ablation.paired_ap_delta.full_minus_energy;
+        const fmt=x=>x.mean.toFixed(3)+' ['+x.ci95.map(z=>z.toFixed(3)).join(', ')+']';
+        el('bandEffect').textContent='完整减去频带：AP 差 '+fmt(v)+'；完整减时长和加速度 RMS：'+fmt(w)+'。区间对验证来源进行配对重采样，保持正负例数。';
+    }
     const prob=sample.scores[tag],choice=prob<=.3?'text':prob>=.7?'demo':'fixed';
     const behavior=tag==='up'?'双腕同时在头上的帧占比':'双腕均至少两峰的动作比例';
     el('sourceResult').textContent=mid+' · 加速度＋朝向模型得分 '+prob.toFixed(3)+' · 参考骨架'+(sample.labels[tag]?'达到':'未达到')+'几何阈值 · 对应 '+doseLabels[choice]+'。';
@@ -59,7 +68,7 @@ async function render(){
     el('status').textContent='已完成 · 1280 个训练来源 · 157 个验证来源';
 }
 async function start(){
-    [results,examples,replication]=await Promise.all([get(path+'summary.json'),get(path+'validation.json'),get('/analysis-assets/arm-support-replication-20261202-v1/plan.json')]);
+    [results,examples,replication,ablation]=await Promise.all([get(path+'summary.json'),get(path+'validation.json'),get('/analysis-assets/arm-support-replication-20261202-v1/plan.json'),get('/analysis-assets/arm-repeat-features-20261202-v1/summary.json')]);
     const params=new URLSearchParams(location.search);
     el('target').value=params.get('task')==='up'?'up':'repeat';
     examples.forEach(s=>el('mid').add(new Option(s.mid,s.mid)));

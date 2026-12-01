@@ -6,6 +6,7 @@
 <label>任务 <select id="target"><option value="repeat">反复抬臂</option><option value="up">双腕持续举过头</option></select></label>
 <label>来源 <select id="mid"></select></label><p id="status" role="status"></p>
 <section><h2>157 个验证来源的识别结果</h2><p id="prevalence"></p><div id="classification"></div></section>
+<section id="bandSection" hidden><h2>重复识别依赖运动强度还是频率？</h2><div id="bandTable"></div><p id="bandEffect"></p></section>
 <section><h2>查看一条示范</h2><p id="sourceResult"></p><div id="plots"></div><p>蓝线为左前臂或左腕，橙线为右前臂或右腕。前两图来自 IMU，最后一图来自参考骨架，仅用于核对标签。</p><p id="replay"></p></section>
 <section><h2>按 IMU 分数选档后，生成动作怎样变化？</h2><p>在上一批 32 个来源上复用每档实际生成的动作，来源内平均两个种子。分数 ≤0.30 用 0.25，≥0.70 用 1.0，中间用 0.5。独立分配对照保持各档比例相同，计算与来源无关的分配期望。</p><div id="modes"></div><p id="paired"></p></section>
 <a href="/static/forearm-support-replication.html">查看另外 29 个来源的 GPU 复核、进度与同步回放</a>
