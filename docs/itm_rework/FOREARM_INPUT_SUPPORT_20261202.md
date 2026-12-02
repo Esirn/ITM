@@ -50,3 +50,7 @@ AP 是按模型得分从高到低检索阳性示范的平均精度。比较时�
 局域网页面提供日志、每完成 5 个来源的均值、每个来源三档骨架和腕高曲线。完成后自动发布最终配对区间，并独立读回 87 条特征、29 个回放与所有输入身份。[复核进度与结果](http://10.21.22.119:8001/static/forearm-support-replication.html?mid=011611) · [复核冻结计划](../../outputs/itm_rework/analysis/arm-support-replication-20261202-v1/plan.json) · [复核脚本](../../scripts/replicate_forearm_support_20261202.py)
 
 第一轮完成 6 个来源后追加第二次采样 20261114，并在生成该种子之前冻结复核规则。两次采样使用相同 29 个来源、三档和选档决定，各自保留独立记录。第二张卡先按首次种子的噪声重放来源 011611 的弱档输出。合并时先对来源内两次采样求均值，再按来源配对重采样，同时给出分种子结果。届时页面自动显示合并表。[第二次采样计划](../../outputs/itm_rework/analysis/arm-support-replication-draw2-20261202-v1/plan.json) · [跨卡重放](../../outputs/itm_rework/analysis/arm-support-replication-draw2-20261202-v1/replay.json) · [监看第二次采样](http://10.21.22.119:8001/static/forearm-support-replication.html?draw=20261114)
+
+## 复核结论
+
+174 个新动作已核验。按 IMU 选档相对等比例独立分配，双腕重复率从 45.2% 到 50.0%，差 +4.82 个百分点 [−1.61, +11.47]；佩戴点 RMSE 差 −0.21 [−0.93, +0.35] m/s²；全身 jerk 差 +15.06 [+1.97, +29.45] m/s³。预设的双项改善判据未通过。两批都观察到 jerk 增加。自动选档保留为探索性结果，用户显式指定引导强度的结果单独报告。[分种子数值和最终均值](../../outputs/itm_rework/analysis/arm-support-replication-draw2-20261202-v1/result.md) · [两批来源效果图](../../outputs/itm_rework/analysis/arm-support-replication-draw2-20261202-v1/cohort_effects.png)

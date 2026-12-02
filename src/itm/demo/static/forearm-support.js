@@ -3,7 +3,7 @@ const path='/analysis-assets/arm-support-20261202-v1/';
 const el=id=>document.getElementById(id);
 const doseLabels={text:'文本优先 0.25',fixed:'固定 0.5',demo:'示范优先 1',selected:'按 IMU 选档',same_dose_mix:'相同档位比例、独立分配'};
 const methods={duration:'仅时长',acceleration:'加速度＋时长',orientation:'朝向＋时长',combined:'加速度、朝向＋时长'};
-let results,examples,replication,ablation,version=0;
+let results,examples,replication,ablation,sourceCaptions,version=0;
 async function get(url){const r=await fetch(url);if(!r.ok)throw Error('读取失败 '+url+' ('+r.status+')');return r.json();}
 function matrix(id,heads,rows){
     const t=document.createElement('table'),h=t.createTHead().insertRow();
@@ -47,7 +47,7 @@ async function render(){
     }
     const prob=sample.scores[tag],choice=prob<=.3?'text':prob>=.7?'demo':'fixed';
     const behavior=tag==='up'?'双腕同时在头上的帧占比':'双腕均至少两峰的动作比例';
-    el('sourceResult').textContent=mid+' · 加速度＋朝向模型得分 '+prob.toFixed(3)+' · 参考骨架'+(sample.labels[tag]?'达到':'未达到')+'几何阈值 · 对应 '+doseLabels[choice]+'。';
+    el('sourceResult').textContent=mid+' · 加速度＋朝向模型得分 '+prob.toFixed(3)+' · 参考骨架'+(sample.labels[tag]?'达到':'未达到')+'几何阈值 · 对应 '+doseLabels[choice]+'。来源的原始标注：'+sourceCaptions.captions[mid];
     matrix('modes',['设置',behavior,'左右 RMSE (m/s²)','全身 jerk (m/s³)'],Object.entries(doseLabels).map(([k,name])=>{
         const v=pol.means[k];return[name,(100*v[0]).toFixed(1)+'%',v[1].toFixed(2),v[2].toFixed(1)];
     }));
@@ -68,7 +68,7 @@ async function render(){
     el('status').textContent='已完成 · 1280 个训练来源 · 157 个验证来源';
 }
 async function start(){
-    [results,examples,replication,ablation]=await Promise.all([get(path+'summary.json'),get(path+'validation.json'),get('/analysis-assets/arm-support-replication-20261202-v1/plan.json'),get('/analysis-assets/arm-repeat-features-20261202-v1/summary.json')]);
+    [results,examples,replication,ablation,sourceCaptions]=await Promise.all([get(path+'summary.json'),get(path+'validation.json'),get('/analysis-assets/arm-support-replication-20261202-v1/plan.json'),get('/analysis-assets/arm-repeat-features-20261202-v1/summary.json'),get(path+'source_captions.json')]);
     const params=new URLSearchParams(location.search);
     el('target').value=params.get('task')==='up'?'up':'repeat';
     examples.forEach(s=>el('mid').add(new Option(s.mid,s.mid)));
