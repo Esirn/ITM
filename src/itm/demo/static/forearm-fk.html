@@ -1,0 +1,14 @@
+<!doctype html><html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>双前臂旋转绑定复核</title><link rel="stylesheet" href="/static/experiment-review.css">
+<style>main{max-width:1250px;margin:auto;padding:1rem}section{overflow:auto;margin:1.2rem 0}#panels,#curves{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:.7rem}figure{margin:0}canvas{width:100%;background:#f1f5f5}td,th{padding:.4rem;text-align:right}td:first-child,th:first-child{text-align:left}label,button,nav a{margin-right:.7rem}nav{line-height:2}</style>
+<header><a href="/">ITM</a><strong>角色解码复核</strong></header><main><h1>同一条双前臂修正，位置通道与旋转绑定各保留多少？</h1><p id="status"></p><section><h2>同步回放</h2>
+<label>来源 <select id="source"></select></label><label>视角 <select id="camera"><option value="-0.65">斜视</option><option value="0">正视</option><option value="1.571">侧视</option></select></label>
+<p id="caption"></p><p id="explain"></p><div id="panels"></div><button id="play">播放</button><label>时间 <input id="frame" type="range" value="0" min="0" max="0"></label><output id="time"></output>
+<div id="metrics"></div></section>
+<section><h2>157 个来源均值</h2><div id="summary"></div></section></main>
+<script src="/static/review-geometry.js"></script><script>
+const base='/analysis-assets/forearm-fk-20261203-v2/';
+window.forearmSchedule={root:base,plan:base+'plan.json',methods:{pos_raw:'位置 · 修正前',pos_feedback:'位置 · 修正后',fk_raw:'旋转 FK · 修正前',fk_feedback:'旋转 FK · 修正后'},metricColumns:{rmse:'平均佩戴点 RMSE (m/s²)',jerk:'全身 jerk (m/s³)'},refresh:async()=>{
+const resp=await fetch(base+'summary.json');if(!resp.ok)return false;const report=await resp.json();document.getElementById('summary').replaceChildren(table(report.means));document.getElementById('status').textContent='已完成 · '+report.n+' 个开发来源 · 双前臂半强度引导';return true;}};
+</script><script src="/static/forearm-feedback-timing.js"></script></html>
