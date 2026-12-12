@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ITeM · 佩戴组合与旋转输出复核</title>
+<link rel="stylesheet" href="/static/experiment-review.css">
+<style>
+main { max-width: 1450px }
+nav, .tools { display: flex; gap: 1.2rem; align-items: center; flex-wrap: wrap; margin-bottom: 1rem }
+nav a[aria-current] { color: #153047; font-weight: bold; text-decoration-thickness: 2px }
+label { display: flex; align-items: center; gap: .5rem }
+#panels { display: grid; grid-template-columns: repeat(auto-fit,minmax(164px,1fr)); gap: 6px }
+figure { margin: 0; font-size: .87rem; text-align: center }
+canvas { width: 100%; background: #f3f6f7 }
+#scrub { flex: 1; min-width: 145px; white-space: nowrap }
+#frame { width: 100% }
+#metrics, #summary { overflow-x: auto }
+#summary tr:last-child { border-bottom: 1px solid #d9e3ea }
+</style>
+<header><a href="/">ITM</a><strong>动作回放</strong><span id="status"></span></header>
+<main>
+<nav>
+  <a href="?study=lever">安装点偏移</a>
+  <a href="?study=axis">前臂方向约束</a>
+  <a href="?study=reverse">旋转写回与反向对照</a>
+  <a href="?study=placement">左前臂与右小腿</a>
+  <a href="?study=rate">采样率</a>
+</nav>
+<section class="card">
+  <h1 id="title"></h1>
+  <div class="tools">
+    <label>片段 <select id="source"></select></label>
+    <label>视角 <select id="camera"><option value="-0.65">斜视</option><option value="0">正视</option><option value="1.571">侧视</option></select></label>
+    <span id="caption"></span>
+  </div>
+  <div id="panels"></div>
+  <div class="tools">
+    <button id="play">播放</button>
+    <label id="scrub">时间 <input id="frame" type="range" value="0" min="0" max="0"></label>
+    <output id="time"></output>
+  </div>
+  <h2>当前片段</h2>
+  <div id="metrics"></div>
+  <p class="muted" id="single"></p>
+</section>
+<section class="card">
+  <h2 id="population"></h2>
+  <div id="summary"></div>
+  <p id="note"></p>
+  <p class="muted" id="scope"></p>
+</section>
+</main>
+<script src="/static/review-geometry.js"></script>
+<script>
+const query = new URLSearchParams(location.search)
+const study = query.get('study') || 'axis'
+const placement = study === 'placement'
+const comparisons = {
+    rate: {
+        name:'末端反馈使用低采样率信号时，腕部跟随如何变化？',
+        folder:'forearm-rate-20261213-v1',
+        labels:{original:'20 Hz 原信号',hz10:'10 Hz 插值',hz2:'2 Hz 插值'},
+        note:'先固定 20 Hz 的生成动作，再改变末端反馈和前臂方向约束使用的信号。评分参照为原 20 Hz 观测与配对骨架。'
+    },
+    lever: {
+        name:'把肘中心当作传感器位置，反馈会发生什么变化？',
+        folder:'forearm-lever-20261213-v1',
+        labels:{base:'关闭位移反馈',joint_fixed:'肘中心 · 原容差',joint_refit:'肘中心 · 重标容差',mount:'模板安装点'},
+        note:'四路均在输出时校正前臂方向。两组肘中心近似在求解时去掉安装偏移。所有输出都按同一模板安装点评分，肘、腕另与配对参考骨架比较。'
+    },
+    axis: {
+        name:'校准前臂方向后，手腕是否更贴近示范？',
+        folder:'forearm-axis-20261213-v1',
+        labels:{root:'原反馈',writeback:'位置目标写回',axis_only:'仅校正前臂方向',combined:'肘部写回＋方向',offset10:'方向标定偏转 10°'},
+        note:'仅校正前臂方向时保留原反馈的肘部位置。偏转对照只改变输出阶段的方向标定。两种方向条件都在使用 IMU 的朝向。'
+    },
+    reverse: {
+        name:'同一份位置修正按相反方向写入，结果如何变化？',
+        folder:'forearm-writeback-grid-20261213-v1',
+        labels:{raw:'无反馈',root:'原反馈',writeback:'位置目标写回',reverse:'反向写回'},
+        note:'反向对照把肘腕相对骨盆的目标增量取负，所有方法都相对于原正向目标评分。'
+    },
+    placement: {
+        name:'分别移除左前臂或右小腿 IMU，哪一侧的误差会变化？',
+        folder:'asymmetric-forearm-leg-20261213-v1',
+        labels:{arm:'仅左前臂',leg:'仅右小腿',pair:'左前臂＋右小腿',six:'六部位全开'},
+        note:'橙色标示左前臂，青色标示右小腿。采用同一份六部位权重，沿用相同文本和采样噪声。各方法对相同的两处示范评分，未输入的部位仅用于评价。'
+    }
+}
+const choice = comparisons[study] || comparisons.axis
+const base = '/analysis-assets/' + choice.folder + '/'
+const elem = id => document.getElementById(id)
+const common = {jerk:'全身 jerk (m/s³)'}
+const columns = placement ?
+    {arm:'左前臂 RMSE (m/s²)',leg:'右小腿 RMSE (m/s²)',matching:'Matching',...common} :
+    {rmse:'佩戴点 RMSE (m/s²)',relative_rmse:'左右差 RMSE (m/s²)',wrist_rmse:'双腕 RMSE (m/s²)',axis_deg:'前臂夹角误差 (°)',residual_cm:'原目标残差 (cm)',...common}
+if (study === 'lever') {
+    delete columns.residual_cm
+    delete columns.axis_deg
+    columns.elbow_rmse = '双肘 RMSE (m/s²)'
+    columns.active = '反馈触发比例'
+}
+elem('title').textContent = choice.name
+elem('note').textContent = choice.note
+elem('population').textContent = placement ? '32 个开发来源均值' : '512 个测试来源均值 · 三份权重 × 三次采样'
+elem('single').textContent = placement ? '位置通道解码，训练种子 20261012，采样种子 20261112。' :
+    '旋转解码，半强度引导，训练种子 20261012，采样种子 20261112。原反馈仅在旋转解码时保留共同平移。'
+elem('scope').textContent = placement ? '安装点 RMSE 在给定示范朝向的条件下计算。Matching 为文本与生成动作的嵌入距离。' :
+    '佩戴点误差借用输入朝向。双腕加速度和肘腕连线夹角从两套骨架直接比较。原目标残差衡量对位置修正的传递。测试来源有历史使用记录。'
+if (study === 'lever') {
+    elem('scope').textContent = '反馈触发比例为七次末端检查中至少一侧超出容差的比例。两套容差都由 1,280 个训练来源估计。'
+    elem('single').textContent = '旋转解码，半强度引导，训练种子 20261012，采样种子 20261112。'
+}
+if (study === 'rate') {
+    delete columns.residual_cm
+    elem('population').textContent = '157 个开发来源均值'
+    elem('single').textContent = '统一截到最后一个有效 2 Hz 采样点。训练种子 20261012，采样种子 20261112。'
+    elem('scope').textContent = '合成数据，单纯抽取采样点后对加速度线性插值，对朝向球面插值。设备滤波、时延与佩戴方式需另行测量。'
+}
+document.querySelector('nav a[href="?study='+ (comparisons[study] ? study : 'axis') +'"]').setAttribute('aria-current','page')
+window.forearmSchedule = {
+    root:base, plan:base+'plan.json', methods:choice.labels, metricColumns:columns,
+    segmentColors:placement ? {20:'#bc5c27',8:'#137984'} : null,
+    refresh:async () => {
+        const response = await fetch(base+'summary.json',{cache:'no-store'})
+        if (response.status===404) {
+            const progress = await Promise.all([0,1].map(i=>load(i+'/progress.json',true)))
+            elem('status').textContent = progress.map((p,i)=>p ? 'GPU '+i+' · '+p.done+'/'+p.total+' · 约 '+Math.ceil(p.eta_seconds/60)+' 分钟' : '等待首批结果').join('　')
+            return false
+        }
+        if (!response.ok) throw Error('汇总读入失败')
+        const report = await response.json()
+        const summary = elem('summary')
+        if (report.half) {
+            for (const [key, title] of [['half','半强度'],['full','全强度']]) {
+                const h = document.createElement('h3')
+                h.textContent=title
+                summary.append(h,table(report[key].means))
+            }
+        } else summary.replaceChildren(table(report.means))
+        elem('status').textContent = '已完成 · '+report.n+' 个来源'
+        return true
+    }
+}
+</script>
+<script src="/static/forearm-feedback-timing.js"></script>
+</html>

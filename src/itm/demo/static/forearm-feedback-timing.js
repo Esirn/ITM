@@ -40,6 +40,7 @@ function fit() {
 }
 function draw() {
     const index = Number(byId('frame').value);
+    const colors = schedule?.segmentColors ?? (schedule?.head ? {15:'#bc5c27'} : {20:'#bc5c27',21:'#137984'});
     byId('time').value = (index/20).toFixed(2) + ' s';
     for (const {canvas,motion} of panels) {
         const ctx = canvas.getContext('2d'), pose = motion[index].map(j=>layout.point(project(j)));
@@ -47,7 +48,8 @@ function draw() {
         for (const chain of chains) {
             for (let k=1;k<chain.length;k++) {
                 const j=chain[k];
-                ctx.strokeStyle = schedule?.head ? (j===15?'#bc5c27':'#475866') : (j===20?'#bc5c27':j===21?'#137984':'#475866');ctx.lineWidth=2;
+                ctx.strokeStyle = colors[j] ?? '#475866';
+                ctx.lineWidth = 2;
                 ctx.beginPath();ctx.moveTo(...pose[chain[k-1]]);ctx.lineTo(...pose[j]);ctx.stroke();
             }
         }
